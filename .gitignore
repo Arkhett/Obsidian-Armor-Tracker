@@ -1,0 +1,21 @@
+﻿bin/
+obj/
+.vs/
+*.user
+*.bhm
+*.log
+
+# Runtime files the module writes next to itself
+state.json
+state.json.bad
+cache.json
+*.tmp
+
+# Dev files kept outside the repo; safety net
+PLAN.md
+PUBLISHING.md
+research/
+Tests/
+tools/
+dev.ps1
+__pycache__/

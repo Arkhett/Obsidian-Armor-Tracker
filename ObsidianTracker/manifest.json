@@ -1,0 +1,28 @@
+﻿{
+  "name": "Obsidian Armor Tracker",
+  "version": "0.1.0",
+  "namespace": "arkhett.obsidiantracker",
+  "package": "ObsidianTracker.dll",
+  "manifest_version": 1,
+
+  "description": "Tracks your progress toward a light, medium or heavy Obsidian legendary armor set: dailies, timegates, materials, pieces and map gifts.",
+  "dependencies": {
+    "bh.blishhud": ">=1.3.0"
+  },
+  "url": "https://github.com/Arkhett/Obsidian-Armor-Tracker",
+  "contributors": [
+    { "name": "Arkhett" }
+  ],
+
+  "directories": [ "obsidian-tracker" ],
+  "enable_without_gw2": false,
+
+  "api_permissions": {
+    "account":     { "optional": false, "details": "Map chests, masteries and legendary armory." },
+    "inventories": { "optional": false, "details": "Counts materials in your bank, material storage and shared slots." },
+    "characters":  { "optional": false, "details": "Counts materials in character bags and reads crafting levels." },
+    "progression": { "optional": false, "details": "Reads the achievements and masteries the armor needs." },
+    "unlocks":     { "optional": false, "details": "Reads your legendary armory to see which pieces are done." },
+    "wallet":      { "optional": false, "details": "Reads the currencies the recipes use." }
+  }
+}

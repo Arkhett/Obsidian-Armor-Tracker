@@ -1,0 +1,123 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using Blish_HUD;
+using Blish_HUD.Controls;
+using Microsoft.Xna.Framework;
+using ObsidianTracker.Core;
+
+namespace ObsidianTracker.UI
+{
+    /// <summary>
+    /// Materials shown like in-game items: icon, rarity colour, a tooltip with the count in each place,
+    /// icon click = chat link into chat, "TP" = item name to the clipboard for the trading post search, "Wiki" = wiki search,
+    /// "Guide" = our Guides tab at the topic that covers the material (only when one does).
+    /// Add-ons cannot open the bank, storage or trading post, or buy anything.
+    /// </summary>
+    internal static class ItemUi
+    {
+        public const int IconSize = 32, BtnW = 48, ButtonsW = 3 * BtnW + 2 * 6;
+
+        /// <summary>Set by the module: does a guide cover this material key, and open it (switches to the Guides tab).</summary>
+        public static Func<string, bool> HasGuide = key => false;
+        public static Action<string> OpenGuide = key => { };
+
+        /// <summary>The API item behind a material; null for wallet currencies and unknown ids.</summary>
+        public static ItemInfo ItemOf(TrackerModel M, MaterialRow m)
+        {
+            if (M?.Cat == null || m.Def.Kind == "wallet") return null;
+            if (m.Def.Kind == "name") return M.Cat.Items.Values.FirstOrDefault(i => i.Name == m.Def.Name);
+            return M.Cat.Items.Get(m.Def.Id);
+        }
+
+        public static string IconUrl(TrackerModel M, MaterialRow m) =>
+            m.Def.Kind == "wallet" ? M?.Cat?.CurrencyIcons.Get(m.Def.Id) : ItemOf(M, m)?.Icon;
+
+        public static Color RarityColor(string rarity) => Theme.Rarity(rarity);
+
+        /// <summary>Tooltip text: name, rarity, have / need, count per place, prices, what it is for and how to get it.</summary>
+        public static string Tip(TrackerModel M, MaterialRow m)
+        {
+            var item = ItemOf(M, m);
+            var lines = new List<string> { m.Name };
+            if (item?.Rarity != null) lines.Add(item.Rarity);
+            lines.Add("Have " + m.Have.ToString("N0") + " of " + m.Need.ToString("N0") + (m.Left > 0 ? " (" + m.Left.ToString("N0") + " left)" : " - done"));
+            if (m.Def.Kind == "wallet") lines.Add("  Wallet");
+            else if (item != null && M.Acc.Where.TryGetValue(item.Id, out var at))
+                lines.AddRange(at.OrderByDescending(p => p.Value).Select(p => "  " + p.Key + ": " + p.Value.ToString("N0")));
+            if (m.Tradable) lines.Add("Trading post: buy order " + Ui.Coin(m.Buy) + ", sell " + Ui.Coin(m.Sell));
+            if (!string.IsNullOrEmpty(m.Def.UsedFor)) lines.Add("Used for: " + m.Def.UsedFor);
+            if (!string.IsNullOrEmpty(m.Def.How)) lines.Add(m.Def.How);
+            if (!string.IsNullOrEmpty(m.Check)) lines.Add(m.Check);
+            if (item?.ChatLink != null) lines.Add("Click the icon to put its link in chat");
+            return string.Join("\n", lines);
+        }
+
+        /// <summary>A 32 px icon; a click puts the item's chat link into chat (items only).</summary>
+        public static void Icon(Container parent, TrackerModel M, MaterialRow m)
+        {
+            var url = IconUrl(M, m);
+            var img = new Image
+            {
+                Parent = parent, Size = new Point(IconSize, IconSize), BasicTooltipText = Tip(M, m),
+                Texture = string.IsNullOrEmpty(url) ? null : GameService.Content.GetRenderServiceTexture(url),
+            };
+            var link = ItemOf(M, m)?.ChatLink;
+            if (!string.IsNullOrEmpty(link)) img.Click += (s, e) => PasteLink(link, m.Name);
+        }
+
+        /// <summary>The item name in its rarity colour (with a shadow, like in game), with the item tooltip.</summary>
+        public static Label Name(Container parent, int width, TrackerModel M, MaterialRow m, string text = null)
+        {
+            var color = RarityColor(ItemOf(M, m)?.Rarity);
+            var l = Ui.Cell(parent, width, text ?? m.Name, color, Tip(M, m), big: true);
+            l.ShowShadow = true;
+            return l;
+        }
+
+        /// <summary>"TP" (copy the name for the trading post search), "Wiki" and, when a guide covers the material, "Guide" buttons.</summary>
+        public static void Buttons(Container parent, MaterialRow m)
+        {
+            var box = new FlowPanel { Parent = parent, Width = ButtonsW, HeightSizingMode = SizingMode.AutoSize, FlowDirection = ControlFlowDirection.SingleLeftToRight, ControlPadding = new Vector2(6, 0) };
+            if (m.Tradable)
+            {
+                var tp = new StandardButton { Parent = box, Text = "TP", Width = BtnW, BasicTooltipText = "Copies \"" + m.Name + "\" for the trading post search box" };
+                tp.Click += async (s, e) =>
+                {
+                    var ok = await ClipboardUtil.WindowsClipboardService.SetTextAsync(m.Name);
+                    ScreenNotification.ShowNotification(ok ? "Copied " + m.Name + ": paste it in the trading post search" : "Could not copy the name");
+                };
+            }
+            else new Panel { Parent = box, Width = BtnW, Height = 1 };
+            var wiki = new StandardButton { Parent = box, Text = "Wiki", Width = BtnW, BasicTooltipText = "Opens the wiki page in your browser" };
+            wiki.Click += (s, e) => TodayView.OpenLink("https://wiki.guildwars2.com/index.php?search=" + Uri.EscapeDataString(m.Name));
+            if (!HasGuide(m.Key)) return;
+            var guide = new StandardButton { Parent = box, Text = "Guide", Width = BtnW, BasicTooltipText = "Opens the guide for " + m.Name + " in the Guides tab" };
+            guide.Click += (s, e) => OpenGuide(m.Key);
+        }
+
+        /// <summary>Puts a chat link into the chat box (the user sends it); with the chat closed it only copies it.</summary>
+        internal static void PasteLink(string link, string name) => ToChat(link, name + " link");
+
+        /// <summary>
+        /// Copies a chat code and pastes it only when the chat box is already open. Blish's paste sends Enter and Ctrl+V
+        /// as keystrokes; with the chat closed they reach the game as movement keys (dodge, mount).
+        /// </summary>
+        internal static async void ToChat(string code, string what)
+        {
+            var ok = await ClipboardUtil.WindowsClipboardService.SetTextAsync(code);
+            if (!ok) { ScreenNotification.ShowNotification("Could not copy the " + what); return; }
+            if (GameService.GameIntegration.Gw2Instance.IsInGame && GameService.Gw2Mumble.UI.IsTextInputFocused)
+            {
+                try
+                {
+                    GameService.GameIntegration.Chat.Paste(code);
+                    ScreenNotification.ShowNotification(what + " in chat: press Enter, then click it");
+                    return;
+                }
+                catch (Exception) { /* fall back to the clipboard message */ }
+            }
+            ScreenNotification.ShowNotification("Copied the " + what + ": press Enter, Ctrl+V, Enter, then click it");
+        }
+    }
+}

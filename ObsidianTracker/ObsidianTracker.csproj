@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>ObsidianTracker</RootNamespace>
+    <AssemblyName>ObsidianTracker</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Targets per armor weight, read with Assembly.GetManifestResourceStream("ObsidianTracker.Data.req.light.json"). -->
+    <EmbeddedResource Include="Data\*.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Blish HUD provides these at runtime; only the build targets (which pack the .bhm) are used. -->
+    <PackageReference Include="BlishHUD" Version="1.3.0" ExcludeAssets="runtime;contentFiles;analyzers" />
+    <PackageReference Include="System.ComponentModel.Composition" Version="6.0.0" />
+  </ItemGroup>
+
+</Project>

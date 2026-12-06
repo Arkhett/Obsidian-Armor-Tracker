@@ -1,0 +1,4392 @@
+{
+ "_about": "Guides tab content. Text is our own summary of the linked sources; numbers checked against the GW2 wiki. Map images: official GW2 map tiles with our own markers. Item names and icons come from the public API. The images and icon data are made by dev scripts that are not included here.",
+ "notice": "Guide text: our own summaries; open the sources for the full guides. Maps and icons: official Guild Wars 2 map tiles and API icons, markers drawn by this module.\n© ArenaNet LLC. All rights reserved. NCSOFT, ArenaNet, Guild Wars, Guild Wars 2, GW2, Heart of Thorns, Path of Fire, End of Dragons, Secrets of the Obscure, Janthir Wilds, Visions of Eternity, and all associated logos, designs, and composite marks are trademarks or registered trademarks of NCSOFT Corporation. All other trademarks are the property of their respective owners.",
+ "topics": [
+  {
+   "id": "overview",
+   "title": "Obsidian armor",
+   "group": "Start here",
+   "summary": "6 pieces (head, shoulders, chest, gloves, legs, boots). Each piece = Arcanum + Gift of Expertise + Gift of Stormy Skies + Gift of Prosperity, crafted at Lyhr in the Wizard's Tower.",
+   "items": [
+    {
+     "id": 100930,
+     "name": "Amalgamated Rift Essence",
+     "icon": "https://render.guildwars2.com/file/41279A5101E4A871C0440FAA3F921DBC610C0D49/3123730.png",
+     "chat_link": "[&AgFCigEA]"
+    },
+    {
+     "id": 19675,
+     "name": "Mystic Clover",
+     "icon": "https://render.guildwars2.com/file/FE9DC3E10D4B2AE16DADEB07CF28A058570E2EF3/455855.png",
+     "chat_link": "[&AgHbTAAA]"
+    },
+    {
+     "id": 19925,
+     "name": "Obsidian Shard",
+     "icon": "https://render.guildwars2.com/file/AE16FCC326D80A3906B17B6A75E8A91980BE4670/434362.png",
+     "chat_link": "[&AgHVTQAA]"
+    },
+    {
+     "id": 23,
+     "kind": "currency",
+     "name": "Spirit Shard",
+     "icon": "https://render.guildwars2.com/file/0AD608DE7FDEE0B909905C0AF9401321CF65CD94/1010701.png"
+    },
+    {
+     "id": 71994,
+     "name": "Ball of Dark Energy",
+     "icon": "https://render.guildwars2.com/file/073D6BA90E2434B02CDEC736AEA252202FA0BA71/1200192.png",
+     "chat_link": "[&AgE6GQEA]"
+    },
+    {
+     "id": 73248,
+     "name": "Stabilizing Matrix",
+     "icon": "https://render.guildwars2.com/file/1995007E91F8EE320FBA5805AEF27EECCF9CD3A0/1200208.png",
+     "chat_link": "[&AgEgHgEA]"
+    },
+    {
+     "id": 88926,
+     "name": "1 Provisioner Token",
+     "icon": "https://render.guildwars2.com/file/5CF6FC0B62554EBECAC6752AAFA2B8D80F726077/1302745.png",
+     "chat_link": "[&AgFeWwEA]"
+    }
+   ],
+   "links": [
+    {
+     "site": "GuildJen",
+     "title": "Legendary Armor Guide - Open World",
+     "author": "Jen",
+     "updated": "2026-05-19",
+     "url": "https://guildjen.com/legendary-armor-guide-open-world/"
+    },
+    {
+     "site": "GuildJen",
+     "title": "Rift Hunting and Convergences Guide",
+     "author": "Jen",
+     "updated": "2026-09-26",
+     "url": "https://guildjen.com/rift-hunting-and-convergences-guide/"
+    },
+    {
+     "site": "Snow Crows",
+     "title": "Rift Hunting Guide",
+     "author": "Atriel",
+     "updated": "2026-03-08",
+     "url": "https://snowcrows.com/guides/open-world/rift-hunting-guide"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Obsidian Armor",
+     "url": "https://wiki.guildwars2.com/wiki/Obsidian_Armor"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Overview",
+     "sections": [
+      {
+       "title": "What one piece needs",
+       "text": "Head, shoulders and chest take the Magical Prosperity gift; gloves, legs and boots take the Mighty one. Add 10 ectoplasm if Lyhr crafts it for you.",
+       "steps": [
+        "Arcanum of Astral <slot>: one per piece, unlocked once.",
+        "Gift of Expertise: 12 Amalgamated Rift Essence, Eldritch Scroll, 50 Obsidian Shard, Cube of Stabilized Dark Energy.",
+        "Gift of Stormy Skies: Gift of the Astral Ward + 5 Case of Captured Lightning + 5 Pouch of Stardust + 5 Clot of Congealed Screams.",
+        "Gift of Prosperity: 9 Mystic Clover, Gift of Craftsmanship (50 Provisioner Tokens), Gift of Research, Gift of Condensed Might or Magic."
+       ],
+       "items": [
+        {
+         "id": 19675,
+         "name": "Mystic Clover",
+         "icon": "https://render.guildwars2.com/file/FE9DC3E10D4B2AE16DADEB07CF28A058570E2EF3/455855.png",
+         "chat_link": "[&AgHbTAAA]"
+        },
+        {
+         "id": 19925,
+         "name": "Obsidian Shard",
+         "icon": "https://render.guildwars2.com/file/AE16FCC326D80A3906B17B6A75E8A91980BE4670/434362.png",
+         "chat_link": "[&AgHVTQAA]"
+        },
+        {
+         "id": 100930,
+         "name": "Amalgamated Rift Essence",
+         "icon": "https://render.guildwars2.com/file/41279A5101E4A871C0440FAA3F921DBC610C0D49/3123730.png",
+         "chat_link": "[&AgFCigEA]"
+        },
+        {
+         "id": 100267,
+         "name": "Case of Captured Lightning",
+         "icon": "https://render.guildwars2.com/file/6EAC5C9D6C6DB841D446C5C973E312C7F85179F1/3123706.png",
+         "chat_link": "[&AgGrhwEA]"
+        },
+        {
+         "id": 99964,
+         "name": "Pouch of Stardust",
+         "icon": "https://render.guildwars2.com/file/E650550C0FA8A96D049B3CDFD561430259B969F1/3123704.png",
+         "chat_link": "[&AgF8hgEA]"
+        },
+        {
+         "id": 100098,
+         "name": "Clot of Congealed Screams",
+         "icon": "https://render.guildwars2.com/file/E24EF5010A08319050EDA370367DFC9F71F4290F/3188139.png",
+         "chat_link": "[&AgEChwEA]"
+        }
+       ],
+       "image": "guides/diag_obsidian_tree.png",
+       "image_note": "Full recipe tree for one piece."
+      },
+      {
+       "title": "The slow parts",
+       "text": "Astral Ward gift = Skywatch + Amnytas + Inner Nayos gifts + Gift of Persistence (250 each of Ancient Coin, Static Charge, Pinch, Gasp). Tokens, rifts and the weekly Mystic Clover limits are the time gates.",
+       "items": [
+        {
+         "id": 100544,
+         "name": "Gift of Skywatch Archipelago",
+         "icon": "https://render.guildwars2.com/file/170FBCEA0B2F2EB2BDCC80F01577134A9A5B1A9B/3122200.png",
+         "chat_link": "[&AgHAiAEA]"
+        },
+        {
+         "id": 100798,
+         "name": "Gift of Amnytas",
+         "icon": "https://render.guildwars2.com/file/9AB1077FA5C02961EB2537EE80BFC5A77BB63743/3122194.png",
+         "chat_link": "[&AgG+iQEA]"
+        },
+        {
+         "id": 101595,
+         "name": "Gift of Inner Nayos",
+         "icon": "https://render.guildwars2.com/file/39E830DF5892D30A09CDE2AAF80D75E071DA07D0/3122199.png",
+         "chat_link": "[&AgHbjAEA]"
+        }
+       ],
+       "collapsed": true
+      }
+     ]
+    },
+    {
+     "title": "Daily & weekly",
+     "sections": [
+      {
+       "title": "The loop",
+       "text": "Do the cheap daily things every day and the weekly caps once a week. Weekly reset: Monday 07:30 UTC.",
+       "image": "guides/diag_daily_weekly.png",
+       "image_note": "Daily and weekly loop."
+      },
+      {
+       "title": "Daily",
+       "steps": [
+        "17 Provisioner trades (Janthir, Skywatch, Tower, Amnytas, Nayos): about 17 tokens on materials, up to 5 each with exotic gear.",
+        "1 Convergence (10 min public window, every 3 h): daily choice chest (100 Fine / 40 Masterwork / 20 Rare essence), Rare Unid Gear, 1 Spirit Shard.",
+        "Arcane chests (1 a day each) and up to 100 Latent Magic orbs per map for Static Charge, Pinch and Gasp.",
+        "Gharr Leadclaw daily exchanges at the Tower Courtyard.",
+        "Treasure Mushrooms and other Spirit Shard sources."
+       ]
+      },
+      {
+       "title": "Weekly",
+       "steps": [
+        "Cities 7 trades per tab; HoT 105; Dugan 25; League Vendor 15 (+10 from emblem).",
+        "Mystic Clover: 10 at Miyani/Forge Attendants (shared), unlimited at Lyhr/Lucirae, 5 at Dugan, 5 at League Vendor, 15 at Manfred.",
+        "Rifts on the Kryptis weekly map list, right after a Convergence with Extractor up.",
+        "Convergence Extraction (3 per convergence) and Rift Extraction (4-8 per tier).",
+        "Map Bonus Rewards: 44 T6 (rotating maps), 4 ecto."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Crafting",
+     "sections": [
+      {
+       "title": "Lyhr: recipes and crafting",
+       "text": "Lyhr sells the 6 recipes and combines gifts for +10 ecto. Rend (tokens) and Gharr Leadclaw (exchanges) stand close. Second Hunter Kamilla crafts Amalgamated Essence (+10 ecto at Lyhr). Gharr is visible only after Wayfinder Mastery: next to the Jadebot station west of Empyrean Plaza.",
+       "image": "guides/overview_lyhr.jpg",
+       "image_note": "1 = Lyhr, 2 = Rend. Gharr and Kamilla are a few steps away.",
+       "map_image": {
+        "file": "guides/overview_lyhr.jpg",
+        "map": 1509,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Tower Courtyard Waypoint",
+         "code": "[&BB8OAAA=]",
+         "npc": "Lyhr",
+         "cost": "Recipes; crafts for +10 ecto",
+         "limit": "None",
+         "coord": [
+          24091,
+          22379
+         ],
+         "note": "Outer Ring; wiki coord"
+        },
+        {
+         "n": 2,
+         "name": "Tower Courtyard Waypoint",
+         "code": "[&BB8OAAA=]",
+         "npc": "Rend Scorchmaul",
+         "coord": [
+          24122,
+          22345
+         ],
+         "note": "Provisioner, no limit"
+        }
+       ]
+      },
+      {
+       "title": "Ward Crafter Lucirae",
+       "text": "Same crafting as Lyhr (Mystic Clover, Exotic Luck, assisted crafting at +5 ecto). Moon Camp Covert in Lowland Shore, next to the Moon Camp waypoint.",
+       "image": "guides/overview_lucirae.jpg",
+       "image_note": "1 = Moon Camp waypoint (NPC is beside it).",
+       "map_image": {
+        "file": "guides/overview_lucirae.jpg",
+        "map": 1550,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Astral Ward Moon Camp Waypoint",
+         "code": "[&BCcPAAA=]",
+         "npc": "Ward Crafter Lucirae",
+         "note": "Moon Camp Covert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Totals",
+     "sections": [
+      {
+       "title": "Per set of 6 pieces",
+       "steps": [
+        "Static Charge, Pinch, Gasp, Case/Pouch/Clot: 9,000 of each currency; Ancient Coin 1,500.",
+        "Amalgamated Rift Essence: 72 (84 with 12 for the first Arcanum): 21,000 Fine, 8,400 Masterwork, 4,200 Rare, 4,200 ecto.",
+        "Provisioner Tokens: 300. Obsidian Shard: 300. Mystic Clover: 54 (GJ: 66 with Arcanum).",
+        "Research Notes: 15,000 + 6,000 for Arcanum. Exotic Essence of Luck: 1,500.",
+        "Ball of Dark Energy: 6. Stabilizing Matrix: 450.",
+        "T6 gift materials: 300 of each T6 type per set (3 pieces use each of Might and Magic)."
+       ],
+       "items": [
+        {
+         "id": 88926,
+         "name": "1 Provisioner Token",
+         "icon": "https://render.guildwars2.com/file/5CF6FC0B62554EBECAC6752AAFA2B8D80F726077/1302745.png",
+         "chat_link": "[&AgFeWwEA]"
+        },
+        {
+         "id": 19925,
+         "name": "Obsidian Shard",
+         "icon": "https://render.guildwars2.com/file/AE16FCC326D80A3906B17B6A75E8A91980BE4670/434362.png",
+         "chat_link": "[&AgHVTQAA]"
+        },
+        {
+         "id": 19675,
+         "name": "Mystic Clover",
+         "icon": "https://render.guildwars2.com/file/FE9DC3E10D4B2AE16DADEB07CF28A058570E2EF3/455855.png",
+         "chat_link": "[&AgHbTAAA]"
+        },
+        {
+         "id": 71994,
+         "name": "Ball of Dark Energy",
+         "icon": "https://render.guildwars2.com/file/073D6BA90E2434B02CDEC736AEA252202FA0BA71/1200192.png",
+         "chat_link": "[&AgE6GQEA]"
+        },
+        {
+         "id": 73248,
+         "name": "Stabilizing Matrix",
+         "icon": "https://render.guildwars2.com/file/1995007E91F8EE320FBA5805AEF27EECCF9CD3A0/1200208.png",
+         "chat_link": "[&AgEgHgEA]"
+        }
+       ]
+      },
+      {
+       "title": "Per piece",
+       "text": "Divide by 6: 1,500 each map currency; 250 Ancient Coin; 12 Amalgamated; 50 tokens; 9 clovers; 75 Matrix; 1 Ball.",
+       "collapsed": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tokens",
+   "guide": {"tokens": ""},
+   "title": "Provisioner Tokens",
+   "group": "Time-gated",
+   "summary": "300 tokens for the set (50 per Gift of Craftsmanship). Fastest: one trade a day at each of the 17 Horn of Maguuma and Janthir vendors, plus the weekly city and HoT trades.",
+   "items": [
+    {
+     "id": 29,
+     "kind": "currency",
+     "name": "Provisioner Token",
+     "icon": "https://render.guildwars2.com/file/5CF6FC0B62554EBECAC6752AAFA2B8D80F726077/1302745.png"
+    }
+   ],
+   "links": [
+    {
+     "site": "GuildJen",
+     "title": "How to Get Provisioner Tokens in Guild Wars 2",
+     "author": "Jen",
+     "updated": "2026-07-14",
+     "url": "https://guildjen.com/how-to-get-provisioner-tokens-in-guild-wars-2/"
+    },
+    {
+     "site": "Snow Crows",
+     "title": "Best Ways to Get Provisioner Tokens",
+     "author": "Windy",
+     "updated": "2026-04-05",
+     "url": "https://snowcrows.com/guides/open-world/best-ways-to-get-provisioner-tokens"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Provisioner Token",
+     "url": "https://wiki.guildwars2.com/wiki/Provisioner_Token"
+    },
+    {
+     "site": "Fast Farming",
+     "title": "Provisioner Token conversions",
+     "url": "https://fast.farming-community.eu/conversions/provisioner-token"
+    },
+    {
+     "site": "GW2 Lunchbox",
+     "title": "Provisioner Helper",
+     "url": "https://www.gw2lunchbox.com/ProvisionerHelper.html"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Overview",
+     "sections": [
+      {
+       "title": "How provisioners work",
+       "text": "Faction Provisioners take an item and pay tokens into your account wallet. Horn of Maguuma and Janthir vendors: 1 trade a day each. Option A: 5 tokens for one fixed exotic piece. Option B: 1 token for one rotating material. Any trade locks that vendor until daily reset. Cities and HoT: 7 trades a week per item tab.",
+       "steps": [
+        "Rotating materials: 3 of these 10 a day: 500 Silk Scrap, 250 Mithril Ore, 250 Elder Wood Log, 250 Thick Leather, 100 Research Note, 100 Gossamer Scrap, 50 Orichalcum Ore, 50 Ancient Wood Log, 50 Hardened Leather, 5 ecto.",
+        "Only sources: provisioners, Dugan (WvW), League Vendor (PvP). None in PoF, EoD, VoE, fractals or Wizard's Vault."
+       ]
+      },
+      {
+       "title": "Map overview: cities and HoT",
+       "text": "Six city vendors and three HoT vendors (weekly).",
+       "image": "guides/tokens_overview_a.jpg",
+       "image_note": "Outlines of the nine maps.",
+       "map_image": {
+        "file": "guides/tokens_overview_a.jpg",
+        "map": 50,
+        "bounds": "map",
+        "overview": [
+         50,
+         18,
+         218,
+         326,
+         139,
+         91,
+         1052,
+         1043,
+         1045
+        ]
+       }
+      },
+      {
+       "title": "Map overview: Horn of Maguuma and Janthir",
+       "text": "Eight maps, 17 daily vendors.",
+       "image": "guides/tokens_overview_b.jpg",
+       "image_note": "Outlines of the eight maps.",
+       "map_image": {
+        "file": "guides/tokens_overview_b.jpg",
+        "map": 1509,
+        "bounds": "map",
+        "overview": [
+         1509,
+         1510,
+         1517,
+         1526,
+         1550,
+         1554,
+         1574,
+         1575
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "Daily route",
+     "sections": [
+      {
+       "title": "Janthir: Lowland Shore and Syntri (3 vendors)",
+       "text": "Start at the Moon Camp, then Autumn's Vale, then Forager's Hunt. Titanplate armor (wiki: Medium Shoulders are refused) or material.",
+       "image": "guides/tokens_janthir_a.jpg",
+       "image_note": "Numbers = the vendors below.",
+       "map_image": {
+        "file": "guides/tokens_janthir_a.jpg",
+        "map": 1550,
+        "bounds": "markers",
+        "route": true
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Astral Ward Moon Camp Waypoint",
+         "code": "[&BCcPAAA=]",
+         "npc": "Gaerlar Stormrider",
+         "cost": "5 tokens: exotic armor/weapon piece, or 1 token: today's material",
+         "limit": "1 trade a day",
+         "coord": [
+          42972,
+          23693
+         ]
+        },
+        {
+         "n": 2,
+         "name": "Autumn's Vale Waypoint",
+         "code": "[&BC4PAAA=]",
+         "npc": "Vignir the Storm",
+         "cost": "5 tokens: exotic armor/weapon piece, or 1 token: today's material",
+         "limit": "1 trade a day",
+         "coord": [
+          41881,
+          22618
+         ]
+        },
+        {
+         "n": 3,
+         "name": "Forager's Hunt Waypoint",
+         "code": "[&BLcOAAA=]",
+         "npc": "Shining Isle",
+         "cost": "5 tokens: exotic armor/weapon piece, or 1 token: today's material",
+         "limit": "1 trade a day",
+         "coord": [
+          40903,
+          16759
+         ],
+         "map": 1554
+        }
+       ]
+      },
+      {
+       "title": "Janthir: Mistburned Barrens and Bava Nisos (3 vendors)",
+       "text": "Brath takes True Sight armor. At Mantle's Arrival, Bones sells Lightborne weapons for 5 tokens (wiki 1/day; GuildJen and Snow Crows: 7/week); Viszay sells materials only.",
+       "image": "guides/tokens_janthir_b.jpg",
+       "image_note": "Numbers = the vendors below.",
+       "map_image": {
+        "file": "guides/tokens_janthir_b.jpg",
+        "map": 1575,
+        "bounds": "markers",
+        "route": true
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Alliance Staging Ground Waypoint",
+         "code": "[&BFAPAAA=]",
+         "npc": "Brath",
+         "cost": "5 tokens: True Sight armor, or 1 token: material",
+         "limit": "1 trade a day",
+         "coord": [
+          34312,
+          11775
+         ]
+        },
+        {
+         "n": 2,
+         "name": "Mantle's Arrival Waypoint",
+         "code": "[&BGEPAAA=]",
+         "npc": "Ward Member Bones",
+         "cost": "5 tokens: Lightborne weapon",
+         "limit": "wiki 1/day; GJ, SC 7/week",
+         "coord": [
+          35955,
+          11478
+         ],
+         "map": 1574
+        },
+        {
+         "n": 3,
+         "name": "Mantle's Arrival Waypoint",
+         "code": "[&BGEPAAA=]",
+         "npc": "Ward Member Viszay",
+         "cost": "1 token: material",
+         "limit": "1 trade a day",
+         "coord": [
+          35977,
+          11478
+         ],
+         "map": 1574
+        }
+       ]
+      },
+      {
+       "title": "Skywatch Archipelago (5 vendors)",
+       "text": "Same order for all five: Storm's Eye gear (5) or material (1).",
+       "image": "guides/tokens_skywatch.jpg",
+       "image_note": "Numbers = the vendors below.",
+       "map_image": {
+        "file": "guides/tokens_skywatch.jpg",
+        "map": 1510,
+        "bounds": "markers",
+        "route": true
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Droknar's Light Waypoint",
+         "code": "[&BL4NAAA=]",
+         "npc": "Deldrimor Dwarf",
+         "cost": "5 tokens: Storm's Eye gear, or 1: material",
+         "limit": "1 trade a day",
+         "coord": [
+          24290,
+          23520
+         ]
+        },
+        {
+         "n": 2,
+         "name": "Kestrel's Vow Waypoint",
+         "code": "[&BD8OAAA=]",
+         "npc": "Kestrel Watchkeeper",
+         "limit": "1 trade a day",
+         "coord": [
+          25372,
+          23890
+         ]
+        },
+        {
+         "n": 3,
+         "name": "Astral Ward Encampment Waypoint",
+         "code": "[&BA4OAAA=]",
+         "npc": "Zaishen Warrior",
+         "limit": "1 trade a day",
+         "coord": [
+          25490,
+          24405
+         ]
+        },
+        {
+         "n": 4,
+         "name": "Rata Novus Promenade Waypoint",
+         "code": "[&BOANAAA=]",
+         "npc": "Researcher",
+         "limit": "1 trade a day",
+         "coord": [
+          26291,
+          23144
+         ]
+        },
+        {
+         "n": 5,
+         "name": "Beacon of Ages Waypoint",
+         "code": "[&BCsOAAA=]",
+         "npc": "Astral Ward Protector",
+         "limit": "1 trade a day",
+         "coord": [
+          26810,
+          24613
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Wizard's Tower: Rend Scorchmaul",
+       "text": "No limit: 1 token for any one of Mithrillium, Elder Spirit Residue, Elonian Cord, Charged Quartz, or 300 Research Notes.",
+       "image": "guides/tokens_tower.jpg",
+       "image_note": "1 = Rend, beside Lyhr.",
+       "map_image": {
+        "file": "guides/tokens_tower.jpg",
+        "map": 1509,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Tower Courtyard Waypoint",
+         "code": "[&BB8OAAA=]",
+         "npc": "Rend Scorchmaul",
+         "cost": "1 token: one city-tab material, or 300 Research Notes",
+         "limit": "None",
+         "coord": [
+          24122,
+          22345
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Amnytas (5 vendors)",
+       "text": "Stormforged gear (5) or material (1).",
+       "image": "guides/tokens_amnytas.jpg",
+       "image_note": "Numbers = the vendors below.",
+       "map_image": {
+        "file": "guides/tokens_amnytas.jpg",
+        "map": 1517,
+        "bounds": "markers",
+        "route": true
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Bastion of the Natural Waypoint",
+         "code": "[&BDQOAAA=]",
+         "npc": "Astral Ward Mage",
+         "cost": "5 tokens: Stormforged gear, or 1: material",
+         "limit": "1 trade a day",
+         "coord": [
+          23867,
+          21109
+         ]
+        },
+        {
+         "n": 2,
+         "name": "Bastion of the Obscure Waypoint",
+         "code": "[&BEcOAAA=]",
+         "npc": "Astral Ward Protector",
+         "limit": "1 trade a day",
+         "coord": [
+          23090,
+          20562
+         ]
+        },
+        {
+         "n": 3,
+         "name": "Bastion of Balance Waypoint",
+         "code": "[&BD0OAAA=]",
+         "npc": "Astral Ward Mage",
+         "limit": "1 trade a day",
+         "coord": [
+          23773,
+          19559
+         ]
+        },
+        {
+         "n": 4,
+         "name": "Bastion of Strength Waypoint",
+         "code": "[&BNMNAAA=]",
+         "npc": "Astral Ward Skirmisher",
+         "limit": "1 trade a day",
+         "coord": [
+          25164,
+          20189
+         ]
+        },
+        {
+         "n": 5,
+         "name": "Bastion of Knowledge Waypoint",
+         "code": "[&BEIOAAA=]",
+         "npc": "Astral Ward Skirmisher",
+         "limit": "1 trade a day",
+         "coord": [
+          25141,
+          21056
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Inner Nayos (2 vendors)",
+       "text": "Grieving Consecrated Saryx gear (5) or material (1).",
+       "image": "guides/tokens_nayos.jpg",
+       "image_note": "Numbers = the vendors below.",
+       "map_image": {
+        "file": "guides/tokens_nayos.jpg",
+        "map": 1526,
+        "bounds": "markers",
+        "route": true
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Astral Ward Camp Waypoint",
+         "code": "[&BGYOAAA=]",
+         "npc": "Astral Ward Skirmisher",
+         "cost": "5 tokens: Saryx gear, or 1: material",
+         "limit": "1 trade a day",
+         "coord": [
+          22264,
+          23809
+         ]
+        },
+        {
+         "n": 2,
+         "name": "Forward Bivouac Waypoint",
+         "code": "[&BHYOAAA=]",
+         "npc": "Astral Ward Mage",
+         "limit": "1 trade a day",
+         "coord": [
+          21692,
+          22822
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Weekly",
+     "sections": [
+      {
+       "title": "Totals",
+       "text": "Cities: 7 per item, 6 maps. HoT: 105 a week. Weekly reset Monday 07:30 UTC."
+      },
+      {
+       "title": "Lion's Arch",
+       "text": "3 items, 7 trades a week each.",
+       "image": "guides/tokens_la.jpg",
+       "image_note": "1 = the vendor.",
+       "map_image": {
+        "file": "guides/tokens_la.jpg",
+        "map": 50,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Commodore's Quarter Waypoint",
+         "code": "[&BAwEAAA=]",
+         "npc": "Skritt Trader",
+         "cost": "1 token each: Mystic Forge Stone, 5 ecto, Sup. Rune of the Adventurer",
+         "limit": "7/week per item",
+         "coord": [
+          48609,
+          30851
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Black Citadel",
+       "text": "3 items, 7 trades a week each.",
+       "image": "guides/tokens_bc.jpg",
+       "image_note": "1 = the vendor.",
+       "map_image": {
+        "file": "guides/tokens_bc.jpg",
+        "map": 218,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Diessa Gate Waypoint",
+         "code": "[&BKgDAAA=]",
+         "npc": "Ash Legion Provisioner",
+         "cost": "1 token each: Obsidian Shard (no cap), 20 Large Skull, 12 Rune of the Citadel",
+         "limit": "7/week per item",
+         "coord": [
+          57016,
+          30157
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Divinity's Reach",
+       "text": "3 items, 7 trades a week each.",
+       "image": "guides/tokens_dr.jpg",
+       "image_note": "1 = the vendor.",
+       "map_image": {
+        "file": "guides/tokens_dr.jpg",
+        "map": 18,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Ministers Waypoint",
+         "code": "[&BP4EAAA=]",
+         "npc": "Temple Quartermaster",
+         "cost": "1 token each: Lump of Mithrillium (no cap), 34 Sigil of Justice, 4 Rune of Divinity",
+         "limit": "7/week per item",
+         "coord": [
+          44084,
+          27602
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Hoelbrak",
+       "text": "3 items, 7 trades a week each.",
+       "image": "guides/tokens_hoelbrak.jpg",
+       "image_note": "1 = the vendor.",
+       "map_image": {
+        "file": "guides/tokens_hoelbrak.jpg",
+        "map": 326,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Trade Commons Waypoint",
+         "code": "[&BIYDAAA=]",
+         "npc": "Aym",
+         "cost": "1 token each: Elonian Cord (no cap), 20 Icebrood Slaying sigils, 14 Hoelbrak runes",
+         "limit": "7/week per item",
+         "coord": [
+          53626,
+          30652
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Rata Sum",
+       "text": "3 items, 7 trades a week each.",
+       "image": "guides/tokens_ratasum.jpg",
+       "image_note": "1 = the vendor.",
+       "map_image": {
+        "file": "guides/tokens_ratasum.jpg",
+        "map": 139,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Accountancy Waypoint",
+         "code": "[&BLYEAAA=]",
+         "npc": "Synergetics Intern",
+         "cost": "1 token each: Charged Quartz Crystal (no cap), 24 Crystal Lodestone, 14 Rata Sum runes",
+         "limit": "7/week per item",
+         "coord": [
+          38757,
+          37074
+         ]
+        }
+       ]
+      },
+      {
+       "title": "The Grove",
+       "text": "3 items, 7 trades a week each.",
+       "image": "guides/tokens_grove.jpg",
+       "image_note": "1 = the vendor.",
+       "map_image": {
+        "file": "guides/tokens_grove.jpg",
+        "map": 91,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Reckoner's Waypoint",
+         "code": "[&BLsEAAA=]",
+         "npc": "Warden Eve",
+         "cost": "1 token each: Elder Spirit Residue (no cap), 3 Sheet of Ambrite, 14 Grove runes",
+         "limit": "7/week per item",
+         "coord": [
+          43290,
+          37407
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Verdant Brink (42 a week)",
+       "text": "1 token per item.",
+       "image": "guides/tokens_vb.jpg",
+       "image_note": "1 = the vendor.",
+       "map_image": {
+        "file": "guides/tokens_vb.jpg",
+        "map": 1052,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Shipwreck Peak Waypoint",
+         "code": "[&BN4HAAA=]",
+         "npc": "Quartermaster Natomi",
+         "cost": "6 tabs: Reclaimed Metal Plate + 5 faction tabs of crafted rare L80 gear",
+         "limit": "7/week per tab = 42",
+         "coord": [
+          36426,
+          31657
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Auric Basin (28 a week)",
+       "text": "1 token per item.",
+       "image": "guides/tokens_ab.jpg",
+       "image_note": "1 = the vendor.",
+       "map_image": {
+        "file": "guides/tokens_ab.jpg",
+        "map": 1043,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Wanderer's Waypoint",
+         "code": "[&BNYHAAA=]",
+         "npc": "Scavenger Rakatin",
+         "cost": "4 tabs: Auric Ingot + 3 faction tabs",
+         "limit": "7/week per tab = 28",
+         "coord": [
+          33695,
+          32811
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Tangled Depths (35 a week)",
+       "text": "1 token per item.",
+       "image": "guides/tokens_td.jpg",
+       "image_note": "1 = the vendor.",
+       "map_image": {
+        "file": "guides/tokens_td.jpg",
+        "map": 1045,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Ogre Camp Waypoint",
+         "code": "[&BMwHAAA=]",
+         "npc": "Supply Assistant",
+         "cost": "5 tabs: Chak Egg + 4 faction tabs",
+         "limit": "7/week per tab = 35",
+         "coord": [
+          36660,
+          35181
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "WvW & PvP",
+     "sections": [
+      {
+       "title": "Dugan (WvW)",
+       "text": "5 Skirmish Claim Ticket + 10 Badge of Honor + 5 Testimony of Castoran Heroics + 5 Memory of Battle = 1 token; 25 a week. Found in the start areas of WvW maps (e.g. Armistice Bastion, Eternal Battlegrounds). Hard to find; Armistice Mist Portals waypoint [&BMULAAA=] is the nearest known one. Seared Borderlands beta (until 2026-12-08) moves Dugan.",
+       "image": "guides/diag_daily_weekly.png",
+       "image_note": "Where WvW and PvP fit in the week.",
+       "wps": [
+        {
+         "n": 0,
+         "name": "WvW start area",
+         "npc": "Dugan",
+         "cost": "5 Skirmish Claim Ticket + 10 Badge of Honor + 5 Testimony of Castoran Heroics + 5 Memory of Battle: 1 token",
+         "limit": "25/week",
+         "note": "No waypoint code: use any WvW start area; Armistice Mist Portals is [&BMULAAA=]"
+        }
+       ]
+      },
+      {
+       "title": "League Vendor (PvP)",
+       "text": "5 League Ticket + 100 Shard of Glory = 1 token (15 a week). Emblem of Tournament Victory = 5 tokens (2 a week). Heart of the Mists, near the Market waypoint (Champion's Rest, Hall of Memories).",
+       "image": "guides/tokens_hotm.jpg",
+       "image_note": "1 = League Vendor.",
+       "map_image": {
+        "file": "guides/tokens_hotm.jpg",
+        "map": 350,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Market Waypoint",
+         "code": "[&BNgJAAA=]",
+         "npc": "League Vendor",
+         "cost": "5 League Ticket + 100 Shard of Glory: 1 token; Emblem of Tournament Victory: 5 tokens",
+         "limit": "15/week; emblem 2/week",
+         "coord": [
+          5554,
+          6732
+         ],
+         "note": "Waypoint code unconfirmed as the nearest"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Notes",
+     "sections": [
+      {
+       "title": "Where sources disagree",
+       "steps": [
+        "Bones: wiki 1/day; GuildJen and Snow Crows 7/week.",
+        "Warden Eve: wiki says Maker's Terrace, API names Reckoner's Waypoint (used here).",
+        "GuildJen lists WvW and PvP but not the Emblem trade; Snow Crows lists neither.",
+        "Wiki bug: Janthir vendors refuse Titanplate Medium Shoulders."
+       ]
+      },
+      {
+       "title": "Raid CM tokens are gone",
+       "text": "Raid Challenge Mode tokens (2 per boss, 26 a week) were removed on 2026-02-03. The wiki Raid and Currency pages still list them."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mapgifts",
+   "guide": {"static": "Skywatch", "lightning": "Skywatch", "stardust": "Amnytas", "pouch": "Amnytas", "gasp": "Inner Nayos", "clot": "Inner Nayos", "gift_sky": "Gift of Skywatch Archipelago", "gift_amn": "Gift of Amnytas", "gift_in": "Gift of Inner Nayos"},
+   "title": "Map currencies and gifts",
+   "group": "Time-gated",
+   "summary": "Each Secrets of the Obscure map pays its own currency (Static Charge, Pinch of Stardust, Calcified Gasp). 9,000 of each per set of 6 pieces, plus one map gift each and the Gift of Persistence. 250 currency buys one Case, Pouch or Clot.",
+   "items": [
+    {
+     "id": 72,
+     "kind": "currency",
+     "name": "Static Charge",
+     "icon": "https://render.guildwars2.com/file/314EF613F04029E9A8354FB8D79A72EDC36DDF10/3123702.png"
+    },
+    {
+     "id": 73,
+     "kind": "currency",
+     "name": "Pinch of Stardust",
+     "icon": "https://render.guildwars2.com/file/22DE50C72BCD2610345EA67F5E4032057EA2ABE5/3123701.png"
+    },
+    {
+     "id": 75,
+     "kind": "currency",
+     "name": "Calcified Gasp",
+     "icon": "https://render.guildwars2.com/file/0BF799CCA1DD262AE1F3B867900A002D080B56C3/3188140.png"
+    },
+    {
+     "id": 66,
+     "kind": "currency",
+     "name": "Ancient Coin",
+     "icon": "https://render.guildwars2.com/file/482B14330E349A01766C03412599B42DA103963D/3123700.png"
+    },
+    {
+     "id": 100267,
+     "name": "Case of Captured Lightning",
+     "icon": "https://render.guildwars2.com/file/6EAC5C9D6C6DB841D446C5C973E312C7F85179F1/3123706.png",
+     "chat_link": "[&AgGrhwEA]"
+    },
+    {
+     "id": 99964,
+     "name": "Pouch of Stardust",
+     "icon": "https://render.guildwars2.com/file/E650550C0FA8A96D049B3CDFD561430259B969F1/3123704.png",
+     "chat_link": "[&AgF8hgEA]"
+    },
+    {
+     "id": 100098,
+     "name": "Clot of Congealed Screams",
+     "icon": "https://render.guildwars2.com/file/E24EF5010A08319050EDA370367DFC9F71F4290F/3188139.png",
+     "chat_link": "[&AgEChwEA]"
+    }
+   ],
+   "links": [
+    {
+     "site": "GuildJen",
+     "title": "Legendary Armor Guide - Open World",
+     "author": "Jen",
+     "updated": "2026-05-19",
+     "url": "https://guildjen.com/legendary-armor-guide-open-world/"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Illuminating Inner Nayos",
+     "url": "https://wiki.guildwars2.com/wiki/Illuminating_Inner_Nayos"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Static Charge",
+     "url": "https://wiki.guildwars2.com/wiki/Static_Charge"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Gift of Persistence",
+     "url": "https://wiki.guildwars2.com/wiki/Gift_of_Persistence"
+    },
+    {
+     "site": "Fast Farming",
+     "title": "Static Charge conversions",
+     "url": "https://fast.farming-community.eu/conversions/static-charge"
+    },
+    {
+     "site": "Fast Farming",
+     "title": "Pinch of Stardust conversions",
+     "url": "https://fast.farming-community.eu/conversions/pinch-of-stardust"
+    },
+    {
+     "site": "Fast Farming",
+     "title": "Calcified Gasp conversions",
+     "url": "https://fast.farming-community.eu/conversions/calcified-gasp"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Overview",
+     "sections": [
+      {
+       "title": "What Stormy Skies needs",
+       "text": "Gift of Stormy Skies = Gift of the Astral Ward + 5 Case + 5 Pouch + 5 Clot. The Astral Ward gift = the three map gifts + Gift of Persistence. Per piece: 1,500 of each map currency (6 pieces: 9,000).",
+       "items": [
+        {
+         "id": 100267,
+         "name": "Case of Captured Lightning",
+         "icon": "https://render.guildwars2.com/file/6EAC5C9D6C6DB841D446C5C973E312C7F85179F1/3123706.png",
+         "chat_link": "[&AgGrhwEA]"
+        },
+        {
+         "id": 99964,
+         "name": "Pouch of Stardust",
+         "icon": "https://render.guildwars2.com/file/E650550C0FA8A96D049B3CDFD561430259B969F1/3123704.png",
+         "chat_link": "[&AgF8hgEA]"
+        },
+        {
+         "id": 100098,
+         "name": "Clot of Congealed Screams",
+         "icon": "https://render.guildwars2.com/file/E24EF5010A08319050EDA370367DFC9F71F4290F/3188139.png",
+         "chat_link": "[&AgEChwEA]"
+        },
+        {
+         "id": 100544,
+         "name": "Gift of Skywatch Archipelago",
+         "icon": "https://render.guildwars2.com/file/170FBCEA0B2F2EB2BDCC80F01577134A9A5B1A9B/3122200.png",
+         "chat_link": "[&AgHAiAEA]"
+        },
+        {
+         "id": 100798,
+         "name": "Gift of Amnytas",
+         "icon": "https://render.guildwars2.com/file/9AB1077FA5C02961EB2537EE80BFC5A77BB63743/3122194.png",
+         "chat_link": "[&AgG+iQEA]"
+        },
+        {
+         "id": 101595,
+         "name": "Gift of Inner Nayos",
+         "icon": "https://render.guildwars2.com/file/39E830DF5892D30A09CDE2AAF80D75E071DA07D0/3122199.png",
+         "chat_link": "[&AgHbjAEA]"
+        },
+        {
+         "id": 99962,
+         "name": "Gift of Persistence",
+         "icon": "https://render.guildwars2.com/file/40E82323BB45EA0BCEC5680A29F826BDAD20ADAA/3255341.png",
+         "chat_link": "[&AgF6hgEA]"
+        }
+       ],
+       "image": "guides/diag_stormy_skies.png",
+       "image_note": "Gift of Stormy Skies recipe tree."
+      },
+      {
+       "title": "Where the currency comes from",
+       "steps": [
+        "Map events.",
+        "Latent Magic orbs: 2-4 each. Cap: wiki says 100 Static Charge or Pinch a day; Calcified Gasp is capped at 100 orbs (200-400 Gasp).",
+        "Lesser Arcane Chest: 2-10. Greater Arcane Chest: 4-18, once a day per chest, needs the Greater Arcane Treasures mastery.",
+        "One-time Pinch nodes: 25. Large (5) and Extra-Large (10) packs from reward tracks and Gharr.",
+        "Hero's Choice Chest from map metas: a Case, 20 Large Static Charge, a gemstone or a weapon chest (similar on each map)."
+       ],
+       "items": [
+        {
+         "id": 72,
+         "kind": "currency",
+         "name": "Static Charge",
+         "icon": "https://render.guildwars2.com/file/314EF613F04029E9A8354FB8D79A72EDC36DDF10/3123702.png"
+        },
+        {
+         "id": 73,
+         "kind": "currency",
+         "name": "Pinch of Stardust",
+         "icon": "https://render.guildwars2.com/file/22DE50C72BCD2610345EA67F5E4032057EA2ABE5/3123701.png"
+        },
+        {
+         "id": 75,
+         "kind": "currency",
+         "name": "Calcified Gasp",
+         "icon": "https://render.guildwars2.com/file/0BF799CCA1DD262AE1F3B867900A002D080B56C3/3188140.png"
+        }
+       ]
+      },
+      {
+       "title": "Metas",
+       "steps": [
+        "Skywatch: Unlocking the Wizard's Tower. Odd UTC hours, 25 min, starts at Droknar's Light.",
+        "Amnytas: Defense of Amnytas. Even UTC hours, starts at Bastion of the Natural. Timing assumed from a 00:00 anchor.",
+        "Inner Nayos: Road to Heitor, then Fangs That Gnash. Progress-based; the first gives a Hero's Choice Chest, the second 100 Gasp.",
+        "Citadel of Zakiros: Into the Spider's Lair gives a choice of any container."
+       ],
+       "collapsed": true
+      }
+     ]
+    },
+    {
+     "title": "Skywatch",
+     "sections": [
+      {
+       "title": "Skywatch Archipelago: Static Charge",
+       "text": "250 Static Charge = 1 Case of Captured Lightning at any of 3 vendors. Greater chests also sit at Droknar's Light and Rata Novus (by vendors 2 and 3), plus Wizard's Ascent, Stargaze Ridge, Skyward Marches, Shattered Atoll, Southern Wizard's Tower, Primal Maguuma and Jade Mech Habitation Zone 03 (not marked: no codes).",
+       "items": [
+        {
+         "id": 72,
+         "kind": "currency",
+         "name": "Static Charge",
+         "icon": "https://render.guildwars2.com/file/314EF613F04029E9A8354FB8D79A72EDC36DDF10/3123702.png"
+        },
+        {
+         "id": 100267,
+         "name": "Case of Captured Lightning",
+         "icon": "https://render.guildwars2.com/file/6EAC5C9D6C6DB841D446C5C973E312C7F85179F1/3123706.png",
+         "chat_link": "[&AgGrhwEA]"
+        },
+        {
+         "id": 100544,
+         "name": "Gift of Skywatch Archipelago",
+         "icon": "https://render.guildwars2.com/file/170FBCEA0B2F2EB2BDCC80F01577134A9A5B1A9B/3122200.png",
+         "chat_link": "[&AgHAiAEA]"
+        }
+       ],
+       "image": "guides/mapgifts_skywatch.jpg",
+       "image_note": "1-3 = vendors, 4 = Greater chest at Garenhoff.",
+       "map_image": {
+        "file": "guides/mapgifts_skywatch.jpg",
+        "map": 1510,
+        "bounds": "map"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Beacon of Ages Waypoint",
+         "code": "[&BCsOAAA=]",
+         "npc": "Astral Ward Protector",
+         "cost": "250 Static Charge: 1 Case of Captured Lightning",
+         "limit": "None",
+         "coord": [
+          26810,
+          24613
+         ],
+         "map": 1510
+        },
+        {
+         "n": 2,
+         "name": "Droknar's Light Waypoint",
+         "code": "[&BL4NAAA=]",
+         "npc": "Deldrimor Dwarf",
+         "cost": "250 Static Charge: 1 Case of Captured Lightning",
+         "limit": "None",
+         "coord": [
+          24290,
+          23520
+         ]
+        },
+        {
+         "n": 3,
+         "name": "Rata Novus Promenade Waypoint",
+         "code": "[&BOANAAA=]",
+         "npc": "Researcher",
+         "cost": "250 Static Charge: 1 Case of Captured Lightning",
+         "limit": "None",
+         "coord": [
+          26291,
+          23144
+         ]
+        },
+        {
+         "n": 4,
+         "name": "Garenhoff Refugee Camp Waypoint",
+         "code": "[&BBUOAAA=]",
+         "note": "Greater Arcane Chest (Devastated Garenhoff)",
+         "limit": "1/day per chest"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Amnytas",
+     "sections": [
+      {
+       "title": "Amnytas: Pinch of Stardust",
+       "text": "250 Pinch = 1 Pouch of Stardust at 2 vendors. Greater chests: Bastion of Balance (by vendor 1), Strength and Celestial; each is one chest with several spawn spots.",
+       "items": [
+        {
+         "id": 73,
+         "kind": "currency",
+         "name": "Pinch of Stardust",
+         "icon": "https://render.guildwars2.com/file/22DE50C72BCD2610345EA67F5E4032057EA2ABE5/3123701.png"
+        },
+        {
+         "id": 99964,
+         "name": "Pouch of Stardust",
+         "icon": "https://render.guildwars2.com/file/E650550C0FA8A96D049B3CDFD561430259B969F1/3123704.png",
+         "chat_link": "[&AgF8hgEA]"
+        },
+        {
+         "id": 100798,
+         "name": "Gift of Amnytas",
+         "icon": "https://render.guildwars2.com/file/9AB1077FA5C02961EB2537EE80BFC5A77BB63743/3122194.png",
+         "chat_link": "[&AgG+iQEA]"
+        }
+       ],
+       "image": "guides/mapgifts_amnytas.jpg",
+       "image_note": "1-2 = vendors, 3-4 = Greater chests.",
+       "map_image": {
+        "file": "guides/mapgifts_amnytas.jpg",
+        "map": 1517,
+        "bounds": "map"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Bastion of Balance Waypoint",
+         "code": "[&BD0OAAA=]",
+         "npc": "Astral Ward Mage",
+         "cost": "250 Pinch of Stardust: 1 Pouch of Stardust",
+         "limit": "None",
+         "coord": [
+          23773,
+          19559
+         ]
+        },
+        {
+         "n": 2,
+         "name": "Bastion of Knowledge Waypoint",
+         "code": "[&BEIOAAA=]",
+         "npc": "Astral Ward Skirmisher",
+         "cost": "250 Pinch of Stardust: 1 Pouch of Stardust",
+         "limit": "None",
+         "coord": [
+          25141,
+          21056
+         ]
+        },
+        {
+         "n": 3,
+         "name": "Bastion of Strength Waypoint",
+         "code": "[&BNMNAAA=]",
+         "note": "Greater Arcane Chest",
+         "limit": "1/day per chest"
+        },
+        {
+         "n": 4,
+         "name": "Bastion of the Celestial Waypoint",
+         "code": "[&BAoOAAA=]",
+         "note": "Greater Arcane Chest",
+         "limit": "1/day per chest"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Inner Nayos",
+     "sections": [
+      {
+       "title": "Inner Nayos: Calcified Gasp",
+       "text": "250 Gasp = 1 Clot of Congealed Screams at 2 vendors. Greater chests: The Bleeding Wastes, Defiled Cradle, Nyedra, The Commons and The Old Settlement (not marked: no codes found).",
+       "items": [
+        {
+         "id": 75,
+         "kind": "currency",
+         "name": "Calcified Gasp",
+         "icon": "https://render.guildwars2.com/file/0BF799CCA1DD262AE1F3B867900A002D080B56C3/3188140.png"
+        },
+        {
+         "id": 100098,
+         "name": "Clot of Congealed Screams",
+         "icon": "https://render.guildwars2.com/file/E24EF5010A08319050EDA370367DFC9F71F4290F/3188139.png",
+         "chat_link": "[&AgEChwEA]"
+        },
+        {
+         "id": 101595,
+         "name": "Gift of Inner Nayos",
+         "icon": "https://render.guildwars2.com/file/39E830DF5892D30A09CDE2AAF80D75E071DA07D0/3122199.png",
+         "chat_link": "[&AgHbjAEA]"
+        }
+       ],
+       "image": "guides/mapgifts_nayos.jpg",
+       "image_note": "1-2 = vendors.",
+       "map_image": {
+        "file": "guides/mapgifts_nayos.jpg",
+        "map": 1526,
+        "bounds": "map"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Astral Ward Camp Waypoint",
+         "code": "[&BGYOAAA=]",
+         "npc": "Astral Ward Skirmisher",
+         "cost": "250 Calcified Gasp: 1 Clot of Congealed Screams",
+         "limit": "None",
+         "coord": [
+          22264,
+          23809
+         ],
+         "note": "Memory's Hollow"
+        },
+        {
+         "n": 2,
+         "name": "Forward Bivouac Waypoint",
+         "code": "[&BHYOAAA=]",
+         "npc": "Astral Ward Mage",
+         "cost": "250 Calcified Gasp: 1 Clot of Congealed Screams",
+         "limit": "None",
+         "coord": [
+          21692,
+          22822
+         ],
+         "note": "The Commons"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Gifts",
+     "sections": [
+      {
+       "title": "Gift of Skywatch Archipelago",
+       "text": "Map completion, or the repeatable Illuminating Skywatch Archipelago (57 lanterns, reward Chest of the Obscure). Lanterns show only after you complete the map; re-enter the map after finishing to relight them. Easiest to reach by griffon or skyscale from Wizard's Tower South Gate.",
+       "items": [
+        {
+         "id": 100544,
+         "name": "Gift of Skywatch Archipelago",
+         "icon": "https://render.guildwars2.com/file/170FBCEA0B2F2EB2BDCC80F01577134A9A5B1A9B/3122200.png",
+         "chat_link": "[&AgHAiAEA]"
+        }
+       ]
+      },
+      {
+       "title": "Gift of Amnytas",
+       "text": "Map completion, or Illuminating Amnytas (55 lanterns, same rules and chest).",
+       "items": [
+        {
+         "id": 100798,
+         "name": "Gift of Amnytas",
+         "icon": "https://render.guildwars2.com/file/9AB1077FA5C02961EB2537EE80BFC5A77BB63743/3122194.png",
+         "chat_link": "[&AgG+iQEA]"
+        }
+       ]
+      },
+      {
+       "title": "Gift of Inner Nayos",
+       "text": "No map completion gift. Light all 43 lanterns (Illuminating Inner Nayos; no completion needed) or finish the Realm of Dreams / Nyedra Surrounds achievements. Repeatable; re-enter the map to relight.",
+       "items": [
+        {
+         "id": 101595,
+         "name": "Gift of Inner Nayos",
+         "icon": "https://render.guildwars2.com/file/39E830DF5892D30A09CDE2AAF80D75E071DA07D0/3122199.png",
+         "chat_link": "[&AgHbjAEA]"
+        }
+       ]
+      },
+      {
+       "title": "Gift of Persistence",
+       "text": "Lyhr sells it for 250 each of Ancient Coin, Static Charge, Pinch of Stardust and Calcified Gasp. One per Astral Ward gift.",
+       "items": [
+        {
+         "id": 99962,
+         "name": "Gift of Persistence",
+         "icon": "https://render.guildwars2.com/file/40E82323BB45EA0BCEC5680A29F826BDAD20ADAA/3255341.png",
+         "chat_link": "[&AgF6hgEA]"
+        },
+        {
+         "id": 66,
+         "kind": "currency",
+         "name": "Ancient Coin",
+         "icon": "https://render.guildwars2.com/file/482B14330E349A01766C03412599B42DA103963D/3123700.png"
+        },
+        {
+         "id": 72,
+         "kind": "currency",
+         "name": "Static Charge",
+         "icon": "https://render.guildwars2.com/file/314EF613F04029E9A8354FB8D79A72EDC36DDF10/3123702.png"
+        },
+        {
+         "id": 73,
+         "kind": "currency",
+         "name": "Pinch of Stardust",
+         "icon": "https://render.guildwars2.com/file/22DE50C72BCD2610345EA67F5E4032057EA2ABE5/3123701.png"
+        },
+        {
+         "id": 75,
+         "kind": "currency",
+         "name": "Calcified Gasp",
+         "icon": "https://render.guildwars2.com/file/0BF799CCA1DD262AE1F3B867900A002D080B56C3/3188140.png"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Nayos lanterns",
+     "sections": [
+      {
+       "title": "43-lantern route",
+       "text": "Wiki pathing order, from Forward Bivouac round the map. 21 sits by the Astral Ward Camp Waypoint and 22 in the camp. Numbers are the order; names are the closest landmark.",
+       "image": "guides/mapgifts_nayos_lanterns.jpg",
+       "image_note": "Lines follow 1 to 43.",
+       "map_image": {
+        "file": "guides/mapgifts_nayos_lanterns.jpg",
+        "map": 1526,
+        "bounds": "map",
+        "route": true
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Forward Bivouac Waypoint",
+         "code": "[&BHYOAAA=]"
+        },
+        {
+         "n": 2,
+         "name": "Grove of the First Kryptis",
+         "code": "[&BIUOAAA=]"
+        },
+        {
+         "n": 3,
+         "name": "Pool of Lost Dreams",
+         "code": "[&BIcOAAA=]"
+        },
+        {
+         "n": 4,
+         "name": "Tree of Mourning",
+         "code": "[&BFkOAAA=]"
+        },
+        {
+         "n": 5,
+         "name": "The Pool of Whispers",
+         "code": "[&BG4OAAA=]"
+        },
+        {
+         "n": 6,
+         "name": "Sky King's Aerie",
+         "code": "[&BGwOAAA=]"
+        },
+        {
+         "n": 7,
+         "name": "The Ascending Dream",
+         "code": "[&BGgOAAA=]"
+        },
+        {
+         "n": 8,
+         "name": "The Northern Extractor",
+         "code": "[&BGsOAAA=]"
+        },
+        {
+         "n": 9,
+         "name": "The Rot",
+         "code": "[&BFoOAAA=]"
+        },
+        {
+         "n": 10,
+         "name": "The Southern Extractor",
+         "code": "[&BGoOAAA=]"
+        },
+        {
+         "n": 11,
+         "name": "Heitor's Gate",
+         "code": "[&BF4OAAA=]"
+        },
+        {
+         "n": 12,
+         "name": "The Wailing Chasm",
+         "code": "[&BF0OAAA=]"
+        },
+        {
+         "n": 13,
+         "name": "The Divide",
+         "code": "[&BGkOAAA=]"
+        },
+        {
+         "n": 14,
+         "name": "Seething Embrace",
+         "code": "[&BFcOAAA=]"
+        },
+        {
+         "n": 15,
+         "name": "Heitor's Maw",
+         "code": "[&BFwOAAA=]"
+        },
+        {
+         "n": 16,
+         "name": "The Waters of Regret",
+         "code": "[&BG0OAAA=]"
+        },
+        {
+         "n": 17,
+         "name": "Sullen Cliffside",
+         "code": "[&BGIOAAA=]"
+        },
+        {
+         "n": 18,
+         "name": "Hollow of the Covetous",
+         "code": "[&BGMOAAA=]"
+        },
+        {
+         "n": 19,
+         "name": "Tree of Many Faces",
+         "code": "[&BFsOAAA=]"
+        },
+        {
+         "n": 20,
+         "name": "The Pillars of Mosyn",
+         "code": "[&BGQOAAA=]"
+        },
+        {
+         "n": 21,
+         "name": "Astral Ward Camp Waypoint",
+         "code": "[&BGYOAAA=]"
+        },
+        {
+         "n": 22,
+         "name": "Astral Ward Camp",
+         "code": "[&BGUOAAA=]"
+        },
+        {
+         "n": 23,
+         "name": "Mere of Everlasting Night",
+         "code": "[&BFgOAAA=]"
+        },
+        {
+         "n": 24,
+         "name": "Lost Altar",
+         "code": "[&BGcOAAA=]"
+        },
+        {
+         "n": 25,
+         "name": "Isolated Grasslands",
+         "code": "[&BHUOAAA=]"
+        },
+        {
+         "n": 26,
+         "name": "The Gathering Grounds",
+         "code": "[&BIIOAAA=]"
+        },
+        {
+         "n": 27,
+         "name": "The Burrows",
+         "code": "[&BHkOAAA=]"
+        },
+        {
+         "n": 28,
+         "name": "Coliseum of the Midnight King",
+         "code": "[&BIQOAAA=]"
+        },
+        {
+         "n": 29,
+         "name": "The Queen's Procession",
+         "code": "[&BHQOAAA=]"
+        },
+        {
+         "n": 30,
+         "name": "Archway of the Fallen Heroes",
+         "code": "[&BHsOAAA=]"
+        },
+        {
+         "n": 31,
+         "name": "Waters of the First Dream",
+         "code": "[&BHIOAAA=]"
+        },
+        {
+         "n": 32,
+         "name": "Temple of Charybda",
+         "code": "[&BHAOAAA=]"
+        },
+        {
+         "n": 33,
+         "name": "Secondary Extractors",
+         "code": "[&BH8OAAA=]"
+        },
+        {
+         "n": 34,
+         "name": "The Blighted Pillar",
+         "code": "[&BHcOAAA=]"
+        },
+        {
+         "n": 35,
+         "name": "Eventide's March",
+         "code": "[&BIEOAAA=]"
+        },
+        {
+         "n": 36,
+         "name": "Well of Anguish",
+         "code": "[&BIMOAAA=]"
+        },
+        {
+         "n": 37,
+         "name": "Mosyn's Repose",
+         "code": "[&BHMOAAA=]"
+        },
+        {
+         "n": 38,
+         "name": "Bridge of Sighs",
+         "code": "[&BG8OAAA=]"
+        },
+        {
+         "n": 39,
+         "name": "The Lamented Courtyard",
+         "code": "[&BIAOAAA=]"
+        },
+        {
+         "n": 40,
+         "name": "Path of the Ancients",
+         "code": "[&BHwOAAA=]"
+        },
+        {
+         "n": 41,
+         "name": "Fortress of the Founding",
+         "code": "[&BH0OAAA=]"
+        },
+        {
+         "n": 42,
+         "name": "River Hideaway",
+         "code": "[&BHgOAAA=]"
+        },
+        {
+         "n": 43,
+         "name": "Secluded Pond",
+         "code": "[&BIkOAAA=]"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Gharr",
+     "sections": [
+      {
+       "title": "Gharr Leadclaw and Lyhr",
+       "text": "Gharr shows only after Wayfinder Mastery, next to the Jadebot station west of Empyrean Plaza (Outer Ring). Daily tab: 25 of one map currency for an Extra-Large pack of another or a bag, one buy a day. Bulk tab: Case, Pouch, Clot and Large (20) / Extra-Large (10) packs for 1 chest item each (cost item unconfirmed).",
+       "items": [
+        {
+         "id": 72,
+         "kind": "currency",
+         "name": "Static Charge",
+         "icon": "https://render.guildwars2.com/file/314EF613F04029E9A8354FB8D79A72EDC36DDF10/3123702.png"
+        },
+        {
+         "id": 73,
+         "kind": "currency",
+         "name": "Pinch of Stardust",
+         "icon": "https://render.guildwars2.com/file/22DE50C72BCD2610345EA67F5E4032057EA2ABE5/3123701.png"
+        },
+        {
+         "id": 75,
+         "kind": "currency",
+         "name": "Calcified Gasp",
+         "icon": "https://render.guildwars2.com/file/0BF799CCA1DD262AE1F3B867900A002D080B56C3/3188140.png"
+        }
+       ],
+       "image": "guides/mapgifts_gharr.jpg",
+       "image_note": "1 = Gharr Leadclaw, 2 = Lyhr (Gift of Persistence).",
+       "map_image": {
+        "file": "guides/mapgifts_gharr.jpg",
+        "map": 1509,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Tower Courtyard Waypoint",
+         "code": "[&BB8OAAA=]",
+         "npc": "Gharr Leadclaw",
+         "cost": "Daily and bulk map-currency exchanges",
+         "limit": "Daily tab: 1/day",
+         "coord": [
+          23903,
+          22341
+         ],
+         "note": "Needs Wayfinder Mastery"
+        },
+        {
+         "n": 2,
+         "name": "Tower Courtyard Waypoint",
+         "code": "[&BB8OAAA=]",
+         "npc": "Lyhr",
+         "cost": "Gift of Persistence: 250 each Ancient Coin, Static Charge, Pinch, Gasp",
+         "limit": "None",
+         "coord": [
+          24091,
+          22379
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rifts",
+   "guide": {"fine_rift": "", "mw_rift": "", "rare_rift": "", "amalg": "What you need"},
+   "title": "Rift essences and convergences",
+   "group": "Time-gated",
+   "summary": "72 Amalgamated Rift Essences for the set (84 with the first Arcanum): 21,000 Fine, 8,400 Masterwork, 4,200 Rare. Fastest: one convergence a day, always with a motivation and the Extractor buff.",
+   "items": [
+    {
+     "id": 78,
+     "kind": "currency",
+     "name": "Fine Rift Essence",
+     "icon": "https://render.guildwars2.com/file/41D633F8F0CCFAD7FDADEF7CE84BF7C312AA1B49/3630022.png"
+    },
+    {
+     "id": 80,
+     "kind": "currency",
+     "name": "Masterwork Rift Essence",
+     "icon": "https://render.guildwars2.com/file/E0A96441F8405ABEF06114BE750154583CF3B1D2/3630023.png"
+    },
+    {
+     "id": 79,
+     "kind": "currency",
+     "name": "Rare Rift Essence",
+     "icon": "https://render.guildwars2.com/file/A6012206459C56680D1BD4D23E0B706F0B0AE40D/3630024.png"
+    },
+    {
+     "id": 100930,
+     "name": "Amalgamated Rift Essence",
+     "icon": "https://render.guildwars2.com/file/41279A5101E4A871C0440FAA3F921DBC610C0D49/3123730.png",
+     "chat_link": "[&AgFCigEA]"
+    }
+   ],
+   "links": [
+    {
+     "site": "GuildJen",
+     "title": "Rift Hunting and Convergences Guide",
+     "author": "Jen",
+     "updated": "2026-09-26",
+     "url": "https://guildjen.com/rift-hunting-and-convergences-guide/"
+    },
+    {
+     "site": "Snow Crows",
+     "title": "Rift Hunting Guide",
+     "author": "Atriel",
+     "updated": "2026-03-08",
+     "url": "https://snowcrows.com/guides/open-world/rift-hunting-guide"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Rift Hunting",
+     "url": "https://wiki.guildwars2.com/wiki/Rift_Hunting"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Amalgamated Rift Essence",
+     "url": "https://wiki.guildwars2.com/wiki/Amalgamated_Rift_Essence"
+    },
+    {
+     "site": "Fast Farming",
+     "title": "Fine Rift Essence conversions",
+     "url": "https://fast.farming-community.eu/conversions/fine-rift-essence"
+    },
+    {
+     "site": "Fast Farming",
+     "title": "Masterwork Rift Essence conversions",
+     "url": "https://fast.farming-community.eu/conversions/masterwork-rift-essence"
+    },
+    {
+     "site": "Fast Farming",
+     "title": "Rare Rift Essence conversions",
+     "url": "https://fast.farming-community.eu/conversions/rare-rift-essence"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Overview",
+     "sections": [
+      {
+       "title": "What you need",
+       "text": "One Amalgamated Rift Essence = 250 Fine + 100 Masterwork + 50 Rare essence + 50 ecto. The set needs 72 (84 with the 12 for the first Arcanum): 21,000 Fine, 8,400 Masterwork, 4,200 Rare, 4,200 ecto.",
+       "items": [
+        {
+         "id": 78,
+         "kind": "currency",
+         "name": "Fine Rift Essence",
+         "icon": "https://render.guildwars2.com/file/41D633F8F0CCFAD7FDADEF7CE84BF7C312AA1B49/3630022.png"
+        },
+        {
+         "id": 80,
+         "kind": "currency",
+         "name": "Masterwork Rift Essence",
+         "icon": "https://render.guildwars2.com/file/E0A96441F8405ABEF06114BE750154583CF3B1D2/3630023.png"
+        },
+        {
+         "id": 79,
+         "kind": "currency",
+         "name": "Rare Rift Essence",
+         "icon": "https://render.guildwars2.com/file/A6012206459C56680D1BD4D23E0B706F0B0AE40D/3630024.png"
+        },
+        {
+         "id": 100930,
+         "name": "Amalgamated Rift Essence",
+         "icon": "https://render.guildwars2.com/file/41279A5101E4A871C0440FAA3F921DBC610C0D49/3123730.png",
+         "chat_link": "[&AgFCigEA]"
+        },
+        {
+         "id": 19721,
+         "name": "Glob of Ectoplasm",
+         "icon": "https://render.guildwars2.com/file/18CE5D78317265000CF3C23ED76AB3CEE86BA60E/65941.png",
+         "chat_link": "[&AgEJTQAA]"
+        }
+       ],
+       "image": "guides/diag_amalgamated.png",
+       "image_note": "Amalgamated recipe: where each part comes from."
+      },
+      {
+       "title": "Where essence comes from",
+       "steps": [
+        "Rift pre-event: 3-7 essence.",
+        "Rift boss, no motivation: 3-7 (6-14 with Rift Mastery).",
+        "Rift boss with a motivation: 25-42; 42-55 with the Extractor buff (GuildJen says 17-32).",
+        "Convergence: 12-25 Fine, 5-10 Masterwork, 2-5 Rare (doubled by mastery).",
+        "Daily convergence choice chest: 100 Fine, or 40 Masterwork, or 20 Rare (1 a day per account).",
+        "Weekly Convergence Extraction (3 per convergence) and Rift Extraction (4-8 per tier).",
+        "Overcharged rifts: Castora; elsewhere via Overcharge Tyria."
+       ]
+      },
+      {
+       "title": "Unlock",
+       "text": "Scan for Rift needs Rift Guidance, unlocked after the story chapter Hell Breaks Loose. Each map instance has one rift of each tier."
+      }
+     ]
+    },
+    {
+     "title": "Rift maps",
+     "sections": [
+      {
+       "title": "Always-on maps: Horn and Janthir",
+       "text": "Seven maps always have rifts: Skywatch (1510), Amnytas (1517), Inner Nayos (1526), Lowland Shore (1550), Janthir Syntri (1554), Bava Nisos (1574), Mistburned Barrens (1575).",
+       "image": "guides/rifts_maps_horn.jpg",
+       "image_note": "Outlines of the seven always-on maps.",
+       "map_image": {
+        "file": "guides/rifts_maps_horn.jpg",
+        "map": 1510,
+        "bounds": "map",
+        "overview": [
+         1510,
+         1517,
+         1526,
+         1550,
+         1554,
+         1574,
+         1575
+        ]
+       }
+      },
+      {
+       "title": "Always-on maps: Castora",
+       "text": "Four Castora maps: Shipwreck Strand (1595), Starlit Weald (1593), Eternity's Garden (1622), Leyspring Hollows (1633).",
+       "image": "guides/rifts_maps_castora.jpg",
+       "image_note": "Outlines of the four Castora maps.",
+       "map_image": {
+        "file": "guides/rifts_maps_castora.jpg",
+        "map": 1633,
+        "bounds": "map",
+        "overview": [
+         1595,
+         1593,
+         1622,
+         1633
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "Convergences",
+     "sections": [
+      {
+       "title": "How they work",
+       "text": "Squad instance, 10 minute public window. Anyone can join a public group; a squad can also start one at any time with an Unstable Rift Motivation. Daily reward: choice chest, 3 Rare Unidentified Gear, 1 Spirit Shard. Times are UTC and repeat every 3 hours.",
+       "steps": [
+        "Extractor buff: lasts 6 h after a convergence boss; repeats stack up to 24 h. Use it for your weekly rifts.",
+        "Gold chest multiplier: Demon Knight, Dreadwing, Decima 2x; Hell Sister, Sorrow, Ura 4x; Umbriel, Greer 6x."
+       ]
+      },
+      {
+       "title": "Outer Nayos (Secrets of the Obscure)",
+       "text": "Portal in the Rift Hunter Lounge, 2nd floor of the Wizard's Tower. 01:30, 04:30, 07:30, 10:30, 13:30, 16:30, 19:30, 22:30 UTC (every 3 h at :30). Weekly bosses alternate: Dreadwing, Hell Sister, Umbriel one week; Demon Knight, Sorrow, Umbriel the next (rotation around Tuesday 00:10-01:30 UTC).",
+       "image": "guides/rifts_conv_nayos.jpg",
+       "image_note": "1 = portal (wiki coord), next to Tower Courtyard.",
+       "map_image": {
+        "file": "guides/rifts_conv_nayos.jpg",
+        "map": 1509,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Tower Courtyard Waypoint",
+         "code": "[&BB8OAAA=]",
+         "npc": "Convergence: Outer Nayos portal",
+         "limit": "Every 3 h at :30, from 01:30 UTC",
+         "coord": [
+          24045,
+          22415
+         ],
+         "map": 1509,
+         "note": "Rift Hunter Lounge, 2nd floor"
+        }
+       ]
+      },
+      {
+       "title": "Mount Balrior (Janthir Wilds)",
+       "text": "Portal inside the Bonfire Lodge, Harvest Den, Lowland Shore. 00:00, 03:00, 06:00, 09:00, 12:00, 15:00, 18:00, 21:00 UTC. Bosses rotate weekly: Ura, Decima, Greer.",
+       "image": "guides/rifts_conv_balrior.jpg",
+       "image_note": "1 = portal in the Bonfire Lodge.",
+       "map_image": {
+        "file": "guides/rifts_conv_balrior.jpg",
+        "map": 1550,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Harvest Den Waypoint",
+         "code": "[&BK4OAAA=]",
+         "npc": "Convergence: Mount Balrior portal",
+         "limit": "Every 3 h from 00:00 UTC",
+         "coord": [
+          43002,
+          22693
+         ],
+         "map": 1550,
+         "note": "Bonfire Lodge"
+        }
+       ]
+      },
+      {
+       "title": "Nexus of Eternity (Visions of Eternity, since 2026-09-15)",
+       "text": "Portal south of the Cannulae in the Rooted Sanctuary, Leyspring Hollows. 01:00, 04:00, 07:00, 10:00, 13:00, 16:00, 19:00, 22:00 UTC. Nearest waypoint: Doyen's Adytum (about 980 units away); Hall of Assemblage [&BDYQAAA=] is farther.",
+       "image": "guides/rifts_conv_nexus.jpg",
+       "image_note": "1 = portal; 2 = Doyen's Adytum waypoint.",
+       "map_image": {
+        "file": "guides/rifts_conv_nexus.jpg",
+        "map": 1633,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Doyen's Adytum Waypoint",
+         "code": "[&BB8QAAA=]",
+         "npc": "Convergence: Nexus of Eternity portal",
+         "limit": "Every 3 h from 01:00 UTC",
+         "coord": [
+          4640,
+          58062
+         ],
+         "map": 1633,
+         "note": "Wiki coord; check in game"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Motivations",
+     "sections": [
+      {
+       "title": "Why",
+       "text": "A motivation lures a stronger rift boss (tiers 2 and 3 need a group). Always use one: 25-42 essence a boss against 3-7 without.",
+       "items": [
+        {
+         "id": 100060,
+         "name": "Fine Rift Motivation",
+         "icon": "https://render.guildwars2.com/file/25C141FE2F065F145DFCCBC400C52D98FC0D0C4F/3122096.png",
+         "chat_link": "[&AgHchgEA]"
+        },
+        {
+         "id": 100364,
+         "name": "Masterwork Rift Motivation",
+         "icon": "https://render.guildwars2.com/file/932DF85D0C270BBBE931520D47360A1C229BC5E3/3122097.png",
+         "chat_link": "[&AgEMiAEA]"
+        },
+        {
+         "id": 100941,
+         "name": "Rare Rift Motivation",
+         "icon": "https://render.guildwars2.com/file/0EC15FF7A255D7F12C2026DADE351C6C9DBA9807/3122098.png",
+         "chat_link": "[&AgFNigEA]"
+        }
+       ],
+       "image": "guides/diag_motivations.png",
+       "image_note": "Fine -> Masterwork -> Rare motivation chain."
+      },
+      {
+       "title": "Recipes",
+       "steps": [
+        "Fine Rift Motivation: 5 Incandescent Dust, 5 Large Bone, 5 ecto, 5 Research Notes.",
+        "Masterwork Rift Motivation: 25 Fine Rift Essence, 25 Large Claw, 1 Fine Motivation, 25 Research Notes.",
+        "Rare Rift Motivation: 25 Masterwork Rift Essence, 25 Potent Blood, 1 Masterwork Motivation, 50 Research Notes.",
+        "Recipes cost 50 silver each from Kamilla or Lyhr (wiki: Fine and Masterwork list Astral Craft, Rare lists Emotion Control)."
+       ],
+       "items": [
+        {
+         "id": 24276,
+         "name": "Pile of Incandescent Dust",
+         "icon": "https://render.guildwars2.com/file/3501C2BBADF95BE5F14E31484850E851EFCA33CB/434536.png",
+         "chat_link": "[&AgHUXgAA]"
+        },
+        {
+         "id": 24341,
+         "name": "Large Bone",
+         "icon": "https://render.guildwars2.com/file/13F077BA5D5C6324CFCB0A2E39050F24A441190B/66987.png",
+         "chat_link": "[&AgEVXwAA]"
+        },
+        {
+         "id": 24351,
+         "name": "Vicious Claw",
+         "icon": "https://render.guildwars2.com/file/043E2BBA270F381870F1B45E7C09C098CAFE3D14/66996.png",
+         "chat_link": "[&AgEfXwAA]"
+        },
+        {
+         "id": 24294,
+         "name": "Vial of Potent Blood",
+         "icon": "https://render.guildwars2.com/file/99AAE49EABF9A2415940FDB83CA1CE5E6E256020/66949.png",
+         "chat_link": "[&AgHmXgAA]"
+        }
+       ]
+      },
+      {
+       "title": "Second Hunter Kamilla",
+       "text": "Sells the Amalgamated and motivation recipes and crafts Amalgamated Essence (crafting 400, recipe 50 silver). Lyhr crafts it for +10 ecto, Lucirae +5 (assisted).",
+       "image": "guides/rifts_kamilla.jpg",
+       "image_note": "1 = Kamilla, next to the Bastion of the Natural waypoint.",
+       "map_image": {
+        "file": "guides/rifts_kamilla.jpg",
+        "map": 1517,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Bastion of the Natural Waypoint",
+         "code": "[&BDQOAAA=]",
+         "npc": "Second Hunter Kamilla",
+         "cost": "Recipes 50 silver each",
+         "limit": "None",
+         "coord": [
+          23872,
+          21019
+         ],
+         "map": 1517,
+         "note": "Amnytas"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Weekly",
+     "sections": [
+      {
+       "title": "Route",
+       "steps": [
+        "Do 1 public convergence a day, more if you can.",
+        "Hoard the choice chests; take Masterwork and Rare when short.",
+        "Do the weekly rifts right after a convergence, with the Extractor buff up.",
+        "One rift per tier per map instance counts for the weekly."
+       ]
+      },
+      {
+       "title": "Weekly rift maps (11-week rotation)",
+       "text": "Reset Monday 00:00 UTC. Week 7 starts 2026-11-30. Three maps a week.",
+       "steps": [
+        "1: Straits of Devastation, Elon Riverlands, Domain of Istan",
+        "2: Sparkfly Fen, Tangled Depths, Sandswept Isles",
+        "3: Bloodtide Coast, Lake Doric, Domain of Vabbi",
+        "4: Frostgorge Sound, Ember Bay, Seitung Province",
+        "5: Iron Marches, Verdant Brink, Bitterfrost Frontier",
+        "6: Mount Maelstrom, Jahai Bluffs, New Kaineng City",
+        "7: Malchor's Leap, Bloodstone Fen, Desert Highlands",
+        "8: Fireheart Rise, Dry Top, Auric Basin",
+        "9: Cursed Shore, Southsun Cove, Crystal Oasis",
+        "10: Mount Maelstrom, Lake Doric, Domain of Vabbi",
+        "11: Timberline Falls, Thunderhead Peaks, Echovald Wilds"
+       ],
+       "collapsed": true
+      },
+      {
+       "title": "Weekly chests",
+       "text": "Convergence Extraction: 3 per convergence, 250 Fine / 100 Masterwork / 50 Rare each. Rift Extraction: 4-8 per tier. Challenge Mode chests: Bronze 12-25 Fine up to Gold 72-150 Fine.",
+       "collapsed": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clovers",
+   "guide": {"clover": ""},
+   "title": "Mystic Clovers",
+   "group": "Time-gated",
+   "summary": "9 per piece, 54 for the set (GuildJen: 66 with the 12 for Arcanum). Fastest: Lyhr or Lucirae with no limit (3 coins each), then fill the weekly vendors for the cheaper 2-coin price.",
+   "items": [
+    {
+     "id": 19675,
+     "name": "Mystic Clover",
+     "icon": "https://render.guildwars2.com/file/FE9DC3E10D4B2AE16DADEB07CF28A058570E2EF3/455855.png",
+     "chat_link": "[&AgHbTAAA]"
+    },
+    {
+     "id": 19976,
+     "name": "Mystic Coin",
+     "icon": "https://render.guildwars2.com/file/AB0317DF5B0E1BA47436A5420248660765154C08/62864.png",
+     "chat_link": "[&AgEITgAA]"
+    },
+    {
+     "id": 19925,
+     "name": "Obsidian Shard",
+     "icon": "https://render.guildwars2.com/file/AE16FCC326D80A3906B17B6A75E8A91980BE4670/434362.png",
+     "chat_link": "[&AgHVTQAA]"
+    },
+    {
+     "id": 19721,
+     "name": "Glob of Ectoplasm",
+     "icon": "https://render.guildwars2.com/file/18CE5D78317265000CF3C23ED76AB3CEE86BA60E/65941.png",
+     "chat_link": "[&AgEJTQAA]"
+    },
+    {
+     "id": 23,
+     "kind": "currency",
+     "name": "Spirit Shard",
+     "icon": "https://render.guildwars2.com/file/0AD608DE7FDEE0B909905C0AF9401321CF65CD94/1010701.png"
+    }
+   ],
+   "links": [
+    {
+     "site": "Snow Crows",
+     "title": "How to Get Mystic Clovers",
+     "author": "Windy",
+     "updated": "2026-03-06",
+     "url": "https://snowcrows.com/guides/open-world/how-to-get-mystic-clovers"
+    },
+    {
+     "site": "GuildJen",
+     "title": "Legendary Armor Guide - Open World",
+     "author": "Jen",
+     "updated": "2026-05-19",
+     "url": "https://guildjen.com/legendary-armor-guide-open-world/"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Mystic Clover",
+     "url": "https://wiki.guildwars2.com/wiki/Mystic_Clover"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Overview",
+     "sections": [
+      {
+       "title": "Sources per week",
+       "text": "Weekly limits reset Monday 07:30 UTC. Wizard's Vault limit is per season. Lyhr and Lucirae have no limit.",
+       "items": [
+        {
+         "id": 19675,
+         "name": "Mystic Clover",
+         "icon": "https://render.guildwars2.com/file/FE9DC3E10D4B2AE16DADEB07CF28A058570E2EF3/455855.png",
+         "chat_link": "[&AgHbTAAA]"
+        }
+       ],
+       "image": "guides/diag_clover.png",
+       "image_note": "Clover sources per week."
+      },
+      {
+       "title": "Mystic Forge (gamble)",
+       "text": "Forge 1 Obsidian Shard + 1 Mystic Coin + 1 ecto + 6 Philosopher's Stone: about 31% give a clover. A failed forge can return 5-50 coins. The 10x version uses 10 Mystic Crystal instead of the stones.",
+       "items": [
+        {
+         "id": 19925,
+         "name": "Obsidian Shard",
+         "icon": "https://render.guildwars2.com/file/AE16FCC326D80A3906B17B6A75E8A91980BE4670/434362.png",
+         "chat_link": "[&AgHVTQAA]"
+        },
+        {
+         "id": 19976,
+         "name": "Mystic Coin",
+         "icon": "https://render.guildwars2.com/file/AB0317DF5B0E1BA47436A5420248660765154C08/62864.png",
+         "chat_link": "[&AgEITgAA]"
+        },
+        {
+         "id": 19721,
+         "name": "Glob of Ectoplasm",
+         "icon": "https://render.guildwars2.com/file/18CE5D78317265000CF3C23ED76AB3CEE86BA60E/65941.png",
+         "chat_link": "[&AgEJTQAA]"
+        },
+        {
+         "id": 20796,
+         "name": "Philosopher's Stone",
+         "icon": "https://render.guildwars2.com/file/68FF9617BA1BE1AD58E83E4209AEF0FB58950702/434425.png",
+         "chat_link": "[&AgE8UQAA]"
+        }
+       ]
+      },
+      {
+       "title": "Reward tracks",
+       "text": "Repeatable PvP and WvW tracks give 2 each; one-off tracks give 2-14. Wizard's Vault and Skirmish track Mist-Warped Bundle also pay clovers.",
+       "collapsed": true
+      }
+     ]
+    },
+    {
+     "title": "Vendors",
+     "sections": [
+      {
+       "title": "Lion's Arch: Miyani",
+       "text": "Same price as the Forge Attendants. The 10/week limit is shared with them (Attendants stand in Divinity's Reach, EBG, Gendarran Fields, Verdant Brink, Silverwastes, Ember Bay, Crystal Oasis, Wizard's Tower).",
+       "items": [
+        {
+         "id": 23,
+         "kind": "currency",
+         "name": "Spirit Shard",
+         "icon": "https://render.guildwars2.com/file/0AD608DE7FDEE0B909905C0AF9401321CF65CD94/1010701.png"
+        }
+       ],
+       "image": "guides/clovers_la.jpg",
+       "image_note": "1 = Miyani, Trader's Forum.",
+       "map_image": {
+        "file": "guides/clovers_la.jpg",
+        "map": 50,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Trader's Forum Waypoint",
+         "code": "[&BBAEAAA=]",
+         "npc": "Miyani",
+         "cost": "3 Mystic Coin + 3 Obsidian Shard + 3 Spirit Shard + 5 ecto",
+         "limit": "10/week (shared with Attendants)",
+         "note": "Mystic Forge Attendants: same offer, same shared limit"
+        }
+       ]
+      },
+      {
+       "title": "Lion's Arch Aerodrome: Manfred Njallson",
+       "text": "Cheaper mix, paid in Magnetite Shards.",
+       "items": [
+        {
+         "id": 28,
+         "kind": "currency",
+         "name": "Magnetite Shard",
+         "icon": "https://render.guildwars2.com/file/95F8F70D97186780CE45B54600B90BE356D8EA7C/1302741.png"
+        }
+       ],
+       "image": "guides/clovers_aerodrome.jpg",
+       "image_note": "1 = Manfred.",
+       "map_image": {
+        "file": "guides/clovers_aerodrome.jpg",
+        "map": 1155,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Aerodrome Waypoint",
+         "code": "[&BCAJAAA=]",
+         "npc": "Manfred Njallson",
+         "cost": "2 Mystic Coin + 2 ecto + 2 Spirit Shard + 30 Magnetite Shard",
+         "limit": "15/week"
+        }
+       ]
+      },
+      {
+       "title": "Mistlock Sanctuary: BUY-4373",
+       "text": "North end of the Mistlock Observatory. No waypoint code found for the spot.",
+       "items": [
+        {
+         "id": 7,
+         "kind": "currency",
+         "name": "Fractal Relic",
+         "icon": "https://render.guildwars2.com/file/0204DAD0D40674035F9F5F5270043C3207EEA7E8/619320.png"
+        }
+       ],
+       "wps": [
+        {
+         "n": 0,
+         "name": "Mistlock Observatory",
+         "npc": "BUY-4373",
+         "cost": "2 Mystic Coin + 2 ecto + 2 Spirit Shard + 150 Fractal Relic",
+         "limit": "wiki: 10/week; GuildJen: 2/day",
+         "note": "Reach it with the Mistlock Sanctuary waypoint; no code found"
+        }
+       ]
+      },
+      {
+       "title": "Heart of the Mists: League Vendor",
+       "text": "Near the Market waypoint (Champion's Rest, Hall of Memories).",
+       "image": "guides/clovers_hotm.jpg",
+       "image_note": "1 = League Vendor.",
+       "map_image": {
+        "file": "guides/clovers_hotm.jpg",
+        "map": 350,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Market Waypoint",
+         "code": "[&BNgJAAA=]",
+         "npc": "League Vendor",
+         "cost": "Emblem of Tournament Victory, or 5 League Ticket; + 2 Mystic Coin + 2 ecto + 2 Spirit Shard",
+         "limit": "5/week",
+         "coord": [
+          5554,
+          6732
+         ],
+         "note": "Nearest waypoint unconfirmed"
+        }
+       ]
+      },
+      {
+       "title": "Wizard's Tower: Lyhr",
+       "text": "Outer Ring, Forge of Timelessness. No limit.",
+       "image": "guides/clovers_tower.jpg",
+       "image_note": "1 = Lyhr.",
+       "map_image": {
+        "file": "guides/clovers_tower.jpg",
+        "map": 1509,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Tower Courtyard Waypoint",
+         "code": "[&BB8OAAA=]",
+         "npc": "Lyhr",
+         "cost": "3 Mystic Coin + 3 Obsidian Shard + 3 Spirit Shard + 5 ecto",
+         "limit": "None",
+         "coord": [
+          24091,
+          22379
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Lowland Shore: Ward Crafter Lucirae",
+       "text": "Moon Camp Covert, next to the waypoint. No limit.",
+       "image": "guides/clovers_lowland.jpg",
+       "image_note": "1 = Moon Camp waypoint; Lucirae is beside it.",
+       "map_image": {
+        "file": "guides/clovers_lowland.jpg",
+        "map": 1550,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Astral Ward Moon Camp Waypoint",
+         "code": "[&BCcPAAA=]",
+         "npc": "Ward Crafter Lucirae",
+         "cost": "3 Mystic Coin + 3 Obsidian Shard + 3 Spirit Shard + 5 ecto",
+         "limit": "None"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Other",
+     "sections": [
+      {
+       "title": "WvW, vault and festival",
+       "text": "No waypoint code for WvW or the Vault; Dugan is in a WvW start area (Seared Borderlands beta until 2026-12-08 moves him).",
+       "items": [
+        {
+         "id": 15,
+         "kind": "currency",
+         "name": "Badge of Honor",
+         "icon": "https://render.guildwars2.com/file/AC3178E7BD066BC597F9D4247848E6033A047EDE/699004.png"
+        },
+        {
+         "id": 26,
+         "kind": "currency",
+         "name": "WvW Skirmish Claim Ticket",
+         "icon": "https://render.guildwars2.com/file/0F911F55FF800FC0589970FF9137BF050699392F/1010702.png"
+        }
+       ],
+       "image": "guides/diag_clover.png",
+       "image_note": "All sources and limits.",
+       "wps": [
+        {
+         "n": 0,
+         "name": "WvW start area",
+         "npc": "Dugan",
+         "cost": "2 Mystic Coin + 2 ecto + 10 Badge of Honor + 20 Skirmish Claim Ticket (no Spirit Shard)",
+         "limit": "5/week",
+         "note": "Enter WvW from the Mists; Armistice Bastion and EBG start areas"
+        },
+        {
+         "n": 0,
+         "name": "Wizard's Vault",
+         "npc": "Vault shop",
+         "cost": "60 Astral Acclaim",
+         "limit": "20/season",
+         "note": "Open the Vault from the Hero panel"
+        },
+        {
+         "n": 0,
+         "name": "Crown Pavilion Waypoint, Divinity's Reach",
+         "code": "[&BCwDAAA=]",
+         "npc": "New Year Rewards",
+         "cost": "10 Exotic Essence of Luck",
+         "limit": "1/week, Lunar New Year only"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ancient",
+   "guide": {"coins": ""},
+   "title": "Ancient Coins",
+   "group": "Time-gated",
+   "summary": "1,500 Ancient Coins per set (250 per Gift of Persistence). They drop from hidden chests in Cantha, Horn of Maguuma and Janthir; Unusual Coins from Castora swap 1:1 at the vendors below.",
+   "items": [
+    {
+     "id": 66,
+     "kind": "currency",
+     "name": "Ancient Coin",
+     "icon": "https://render.guildwars2.com/file/482B14330E349A01766C03412599B42DA103963D/3123700.png"
+    },
+    {
+     "id": 62,
+     "kind": "currency",
+     "name": "Unusual Coin",
+     "icon": "https://render.guildwars2.com/file/662D371A6C145EDDDA2DE6B53BC05F5F08CE386F/2596977.png"
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Ancient Coin",
+     "url": "https://wiki.guildwars2.com/wiki/Ancient_Coin"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Unusual Coin",
+     "url": "https://wiki.guildwars2.com/wiki/Unusual_Coin"
+    },
+    {
+     "site": "Fast Farming",
+     "title": "Ancient Coin conversions",
+     "url": "https://fast.farming-community.eu/conversions/ancient-coin"
+    },
+    {
+     "site": "GuildJen",
+     "title": "Legendary Armor Guide - Open World",
+     "author": "Jen",
+     "updated": "2026-05-19",
+     "url": "https://guildjen.com/legendary-armor-guide-open-world/"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Overview",
+     "sections": [
+      {
+       "title": "Chests that pay coins",
+       "steps": [
+        "Greater Arcane Chest (Horn): 7-10. Lesser Arcane Chest: 4-6.",
+        "Wizard's Trial Magnificent Chest: 7.",
+        "Cantha: Echovald Wilds and Cantha Darkness Magnificent Chests: 7-10; Old Kaineng Vault: 7-10.",
+        "Janthir: Kodan Caches: 2-20 (more with Lowland Expertise stacks).",
+        "Skywatch has about 10 Greater chests, Amnytas 3, Nayos 5: roughly 126-180 coins a day if you open all (estimate)."
+       ],
+       "items": [
+        {
+         "id": 66,
+         "kind": "currency",
+         "name": "Ancient Coin",
+         "icon": "https://render.guildwars2.com/file/482B14330E349A01766C03412599B42DA103963D/3123700.png"
+        }
+       ]
+      },
+      {
+       "title": "Unusual Coin (Castora)",
+       "text": "Obscured Riches chests in Castora pay Unusual Coin (1-17 each). A new expansion turns old Unusual Coins into Ancient Coins; for now the vendors below trade 1 Unusual for 1 Ancient.",
+       "items": [
+        {
+         "id": 62,
+         "kind": "currency",
+         "name": "Unusual Coin",
+         "icon": "https://render.guildwars2.com/file/662D371A6C145EDDDA2DE6B53BC05F5F08CE386F/2596977.png"
+        },
+        {
+         "id": 66,
+         "kind": "currency",
+         "name": "Ancient Coin",
+         "icon": "https://render.guildwars2.com/file/482B14330E349A01766C03412599B42DA103963D/3123700.png"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Maps",
+     "sections": [
+      {
+       "title": "Skywatch Greater chests",
+       "text": "7-10 coins each, once a day per chest. Marked are the three chest areas with a waypoint code; the rest are Wizard's Ascent, Stargaze Ridge, Skyward Marches, Shattered Atoll, Southern Wizard's Tower, Primal Maguuma and Jade Mech Habitation Zone 03.",
+       "image": "guides/ancient_skywatch_chests.jpg",
+       "image_note": "Markers = chest areas at waypoints.",
+       "map_image": {
+        "file": "guides/ancient_skywatch_chests.jpg",
+        "map": 1510,
+        "bounds": "map"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Droknar's Light Waypoint",
+         "code": "[&BL4NAAA=]",
+         "note": "Greater Arcane Chest",
+         "limit": "1/day per chest"
+        },
+        {
+         "n": 2,
+         "name": "Rata Novus Promenade Waypoint",
+         "code": "[&BOANAAA=]",
+         "note": "Greater Arcane Chest",
+         "limit": "1/day per chest"
+        },
+        {
+         "n": 3,
+         "name": "Garenhoff Refugee Camp Waypoint",
+         "code": "[&BBUOAAA=]",
+         "note": "Greater Arcane Chest",
+         "limit": "1/day per chest"
+        }
+       ]
+      },
+      {
+       "title": "Castora: Alliance Field Quartermaster",
+       "text": "Unusual Coin to Ancient Coin, 1:1. Quartermasters stand by waypoints in all four Castora maps; codes found only for Leyspring Hollows.",
+       "image": "guides/ancient_castora.jpg",
+       "image_note": "Waypoints in Leyspring Hollows with a quartermaster.",
+       "map_image": {
+        "file": "guides/ancient_castora.jpg",
+        "map": 1633,
+        "bounds": "map"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Doyen's Adytum Waypoint",
+         "code": "[&BB8QAAA=]",
+         "npc": "Alliance Field Quartermaster",
+         "cost": "1 Unusual Coin: 1 Ancient Coin",
+         "limit": "None",
+         "map": 1633
+        },
+        {
+         "n": 2,
+         "name": "Hall of Assemblage Waypoint",
+         "code": "[&BDYQAAA=]",
+         "npc": "Alliance Field Quartermaster",
+         "cost": "1 Unusual Coin: 1 Ancient Coin",
+         "limit": "None",
+         "map": 1633
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Vendors",
+     "sections": [
+      {
+       "title": "Other 1:1 vendors",
+       "steps": [
+        "Skywatch: Astral Ward Protector (Beacon of Ages), Deldrimor Dwarf (Droknar's Light), Researcher (Rata Novus Promenade), Zaishen Warrior (Astral Ward Encampment). Same NPCs as the Provisioner Tokens guide.",
+        "Wizard's Tower: Lyhr and Rend Scorchmaul at the Tower Courtyard Waypoint [&BB8OAAA=].",
+        "Seitung Province: Chin-Hwa in Daigo Ward (waypoint code not researched)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shards",
+   "guide": {"obsidian": ""},
+   "title": "Obsidian Shards",
+   "group": "Currencies",
+   "summary": "300 for the set (50 per Gift of Expertise, plus clovers if forged). Best value: Guild Trader at 0.2 commendation each; fastest per hour: Laurel Merchants at 1 laurel each.",
+   "items": [
+    {
+     "id": 19925,
+     "name": "Obsidian Shard",
+     "icon": "https://render.guildwars2.com/file/AE16FCC326D80A3906B17B6A75E8A91980BE4670/434362.png",
+     "chat_link": "[&AgHVTQAA]"
+    },
+    {
+     "id": 3,
+     "kind": "currency",
+     "name": "Laurel",
+     "icon": "https://render.guildwars2.com/file/A1BD345AD9192C3A585BE2F6CB0617C5A797A1E2/619317.png"
+    },
+    {
+     "id": 2,
+     "kind": "currency",
+     "name": "Karma",
+     "icon": "https://render.guildwars2.com/file/94953FA23D3E0D23559624015DFEA4CFAA07F0E5/155026.png"
+    },
+    {
+     "id": 16,
+     "kind": "currency",
+     "name": "Guild Commendation",
+     "icon": "https://render.guildwars2.com/file/1DB12CF3E9D8D3CF77DA805B2008D417EA32C172/699005.png"
+    }
+   ],
+   "links": [
+    {
+     "site": "GuildJen",
+     "title": "Legendary Armor Guide - Open World",
+     "author": "Jen",
+     "updated": "2026-05-19",
+     "url": "https://guildjen.com/legendary-armor-guide-open-world/"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Obsidian Shard",
+     "url": "https://wiki.guildwars2.com/wiki/Obsidian_Shard"
+    },
+    {
+     "site": "Fast Farming",
+     "title": "Laurel conversions",
+     "url": "https://fast.farming-community.eu/conversions/laurel"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Overview",
+     "sections": [
+      {
+       "title": "Cheapest first",
+       "text": "Guild Trader (HoT guild hall, 5 commendations for 1 shard) is the best value. Laurel Merchants (1 laurel) are the easy route. Karma at Deathstrider: 2,100 karma (10 for 21,000). Black Citadel Provisioner also takes shards: 1 token each, unlimited.",
+       "items": [
+        {
+         "id": 16,
+         "kind": "currency",
+         "name": "Guild Commendation",
+         "icon": "https://render.guildwars2.com/file/1DB12CF3E9D8D3CF77DA805B2008D417EA32C172/699005.png"
+        }
+       ],
+       "image": "guides/diag_obsidian_tree.png",
+       "image_note": "Where shards enter the Obsidian recipe.",
+       "wps": [
+        {
+         "n": 0,
+         "name": "Guild hall (HoT)",
+         "npc": "Sigurlina Jonsdottir",
+         "cost": "0.2 Guild Commendation each (5 for 1)",
+         "note": "Guild Trader 1; no waypoint code: join your guild hall via the Guild panel"
+        },
+        {
+         "n": 0,
+         "name": "Wizard's Vault",
+         "npc": "Vault shop",
+         "cost": "30 Astral Acclaim",
+         "limit": "20/season"
+        },
+        {
+         "n": 0,
+         "name": "Fort Marriner, Lion's Arch (WvW)",
+         "code": "[&BDAEAAA=]",
+         "npc": "Lionguard / Skirmish Supervisor / Armistice Mercenary",
+         "cost": "15 shards for 20 Memory of Battle + 45 Skirmish Claim Ticket",
+         "map": 50,
+         "note": "Armistice Bastion WvW via Mist Portals [&BMULAAA=]"
+        }
+       ]
+      },
+      {
+       "title": "Also",
+       "text": "Large Bag of Obsidian, WvW Gift of Battle (track 4: tiers 1/4/7), Warclaw track 15, Map Bonus 4/week (rotating), festival tokens. The Forge recipe is not worth it.",
+       "collapsed": true
+      }
+     ]
+    },
+    {
+     "title": "Laurels",
+     "sections": [
+      {
+       "title": "City Laurel Merchants",
+       "text": "1 laurel = 1 shard. Same vendors in Heart of the Mists and Mistlock; also Varka (Ember Bay), Jale (Crystal Oasis), Kriss (Wizard's Tower).",
+       "items": [
+        {
+         "id": 3,
+         "kind": "currency",
+         "name": "Laurel",
+         "icon": "https://render.guildwars2.com/file/A1BD345AD9192C3A585BE2F6CB0617C5A797A1E2/619317.png"
+        }
+       ],
+       "image": "guides/shards_laurel_cities.jpg",
+       "image_note": "Numbers = the Laurel Merchant cities.",
+       "map_image": {
+        "file": "guides/shards_laurel_cities.jpg",
+        "map": 50,
+        "bounds": "map",
+        "overview": [
+         50,
+         18,
+         326,
+         139
+        ]
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Commodore's Quarter Waypoint",
+         "code": "[&BAwEAAA=]",
+         "npc": "Laurel Merchant",
+         "cost": "1 Laurel",
+         "limit": "None",
+         "map": 50,
+         "note": "also Fort Marriner [&BDAEAAA=]"
+        },
+        {
+         "n": 2,
+         "name": "Palace Waypoint",
+         "code": "[&BCkDAAA=]",
+         "npc": "Laurel Merchant",
+         "cost": "1 Laurel",
+         "limit": "None",
+         "map": 18,
+         "note": "Divinity's Reach"
+        },
+        {
+         "n": 3,
+         "name": "Trade Commons Waypoint",
+         "code": "[&BIYDAAA=]",
+         "npc": "Laurel Merchant",
+         "cost": "1 Laurel",
+         "limit": "None",
+         "map": 326,
+         "note": "Hoelbrak"
+        },
+        {
+         "n": 4,
+         "name": "Accountancy Waypoint",
+         "code": "[&BLYEAAA=]",
+         "npc": "Laurel Merchant",
+         "cost": "1 Laurel",
+         "limit": "None",
+         "map": 139,
+         "note": "Rata Sum"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Karma",
+     "sections": [
+      {
+       "title": "Straits: Tactician Deathstrider",
+       "text": "Inside the Cathedral of Glorious Victory (Pact holds the waypoint after the Temple of Balthazar meta). GuildJen recommends it.",
+       "items": [
+        {
+         "id": 2,
+         "kind": "currency",
+         "name": "Karma",
+         "icon": "https://render.guildwars2.com/file/94953FA23D3E0D23559624015DFEA4CFAA07F0E5/155026.png"
+        }
+       ],
+       "image": "guides/shards_straits.jpg",
+       "image_note": "1 = Glorious Victory waypoint; Deathstrider is inside the Cathedral beside it.",
+       "map_image": {
+        "file": "guides/shards_straits.jpg",
+        "map": 51,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Glorious Victory Waypoint",
+         "code": "[&BPoCAAA=]",
+         "npc": "Tactician Deathstrider",
+         "cost": "2,100 karma each (10 for 21,000)",
+         "limit": "None",
+         "map": 51
+        }
+       ]
+      },
+      {
+       "title": "HoT mastery vendors",
+       "text": "Need the language mastery. 1,050 karma + 25 map currency each.",
+       "image": "guides/shards_hot.jpg",
+       "image_note": "Numbers = the three HoT maps' vendors.",
+       "map_image": {
+        "file": "guides/shards_hot.jpg",
+        "map": 1052,
+        "bounds": "map",
+        "overview": [
+         1052,
+         1043,
+         1045
+        ]
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Jaka Itzel Waypoint",
+         "code": "[&BOAHAAA=]",
+         "npc": "Itzel vendor",
+         "cost": "1,050 karma + 25 map currency",
+         "limit": "None",
+         "map": 1052,
+         "note": "Verdant Brink"
+        },
+        {
+         "n": 2,
+         "name": "Forgotten City Waypoint",
+         "code": "[&BMYHAAA=]",
+         "npc": "Exalted vendor",
+         "cost": "1,050 karma + 25 map currency",
+         "limit": "None",
+         "map": 1043,
+         "note": "Auric Basin"
+        },
+        {
+         "n": 3,
+         "name": "Teku Nuhoch Waypoint",
+         "code": "[&BAwIAAA=]",
+         "npc": "Nuhoch vendor",
+         "cost": "1,050 karma + 25 map currency",
+         "limit": "None",
+         "map": 1045,
+         "note": "Tangled Depths; also Ley-Line Confluence [&BPUHAAA=]"
+        }
+       ]
+      },
+      {
+       "title": "Silverwastes",
+       "text": "Quartermasters and Priory Historian at Camp Resolve: 50 Bandit Crest + 96 copper.",
+       "items": [
+        {
+         "id": 27,
+         "kind": "currency",
+         "name": "Bandit Crest",
+         "icon": "https://render.guildwars2.com/file/B8E963AF6D4C66237D44194A6570A1492D1F5EE4/1010697.png"
+        }
+       ],
+       "image": "guides/shards_silverwastes.jpg",
+       "image_note": "1 = Camp Resolve.",
+       "map_image": {
+        "file": "guides/shards_silverwastes.jpg",
+        "map": 1015,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Camp Resolve Waypoint",
+         "code": "[&BH8HAAA=]",
+         "npc": "Quartermaster / Priory Historian",
+         "cost": "50 Bandit Crest + 96 copper",
+         "limit": "None"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Map magic",
+     "sections": [
+      {
+       "title": "Volatile Magic (PoF, LWS4)",
+       "text": "100 Volatile Magic + 96 copper each. Kynon (Thunderhead Peaks): waypoint code not confirmed.",
+       "items": [
+        {
+         "id": 45,
+         "kind": "currency",
+         "name": "Volatile Magic",
+         "icon": "https://render.guildwars2.com/file/57F51A1F62E3FBB7B5E02CBD7C9717371D1CC8F2/1894697.png"
+        }
+       ],
+       "image": "guides/shards_volatile.jpg",
+       "image_note": "Numbers = the vendors below.",
+       "map_image": {
+        "file": "guides/shards_volatile.jpg",
+        "map": 1263,
+        "bounds": "map",
+        "overview": [
+         1263,
+         1271,
+         1288,
+         1301,
+         1317,
+         1330
+        ]
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Chalon Docks Waypoint",
+         "code": "[&BAkLAAA=]",
+         "npc": "Alaleh",
+         "cost": "100 Volatile Magic + 96c",
+         "limit": "None",
+         "map": 1263,
+         "note": "Domain of Istan"
+        },
+        {
+         "n": 2,
+         "name": "Atholma Waypoint",
+         "code": "[&BEMLAAA=]",
+         "npc": "Ethall",
+         "cost": "100 Volatile Magic + 96c",
+         "limit": "None",
+         "map": 1271,
+         "note": "Sandswept Isles",
+         "coord": [
+          53594,
+          57578
+         ]
+        },
+        {
+         "n": 3,
+         "name": "Allied Encampment Waypoint",
+         "code": "[&BFcLAAA=]",
+         "npc": "Nalar",
+         "cost": "100 Volatile Magic + 96c",
+         "limit": "None",
+         "map": 1288,
+         "note": "Domain of Kourna"
+        },
+        {
+         "n": 4,
+         "name": "Yatendi Village Waypoint",
+         "code": "[&BH4LAAA=]",
+         "npc": "Trader Hyacinth",
+         "cost": "100 Volatile Magic + 96c",
+         "limit": "None",
+         "map": 1301,
+         "note": "Jahai Bluffs"
+        },
+        {
+         "n": 5,
+         "name": "Pact Command Waypoint",
+         "code": "[&BN4LAAA=]",
+         "npc": "Crystal Bloom Quartermaster",
+         "cost": "100 Volatile Magic + 96c",
+         "limit": "None",
+         "map": 1317,
+         "note": "Dragonfall"
+        },
+        {
+         "n": 6,
+         "name": "Blood Keep Waypoint",
+         "code": "[&BBsMAAA=]",
+         "npc": "Rally Provisioner",
+         "cost": "100 Volatile Magic + 96c",
+         "limit": "None",
+         "map": 1330,
+         "note": "Grothmar Valley"
+        }
+       ]
+      },
+      {
+       "title": "Unbound Magic (LWS3)",
+       "text": "100 Unbound Magic + 96 copper each. Natto (Bloodstone Fen): waypoint code not confirmed.",
+       "items": [
+        {
+         "id": 32,
+         "kind": "currency",
+         "name": "Unbound Magic",
+         "icon": "https://render.guildwars2.com/file/55CBF5154BC749F0BE7B01F9C75C04F2CD4BC561/1465799.png"
+        }
+       ],
+       "image": "guides/shards_unbound.jpg",
+       "image_note": "Numbers = the vendors below.",
+       "map_image": {
+        "file": "guides/shards_unbound.jpg",
+        "map": 1185,
+        "bounds": "map",
+        "overview": [
+         1178,
+         1203,
+         1185,
+         1195
+        ]
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Sorrow's Eclipse Waypoint",
+         "code": "[&BH0JAAA=]",
+         "npc": "Slooshoo",
+         "cost": "100 Unbound Magic + 96c",
+         "limit": "None",
+         "map": 1178,
+         "note": "Bitterfrost Frontier"
+        },
+        {
+         "n": 2,
+         "name": "Camp Reclamation Waypoint",
+         "code": "[&BO8JAAA=]",
+         "npc": "Anlana",
+         "cost": "100 Unbound Magic + 96c",
+         "limit": "None",
+         "map": 1203,
+         "note": "Siren's Landing"
+        },
+        {
+         "n": 3,
+         "name": "Doric's Landing Waypoint",
+         "code": "[&BK0JAAA=]",
+         "npc": "Hitchens",
+         "cost": "100 Unbound Magic + 96c",
+         "limit": "None",
+         "map": 1185,
+         "note": "Lake Doric"
+        },
+        {
+         "n": 4,
+         "name": "Mariner Landing Waypoint",
+         "code": "[&BL0JAAA=]",
+         "npc": "Hanjo",
+         "cost": "100 Unbound Magic + 96c",
+         "limit": "None",
+         "map": 1195,
+         "note": "Draconis Mons"
+        }
+       ]
+      },
+      {
+       "title": "Mistlock: BUY-4373",
+       "text": "30 Fractal Relic + 96 copper per shard. Same NPC as the clover trade; no waypoint code.",
+       "items": [
+        {
+         "id": 7,
+         "kind": "currency",
+         "name": "Fractal Relic",
+         "icon": "https://render.guildwars2.com/file/0204DAD0D40674035F9F5F5270043C3207EEA7E8/619320.png"
+        }
+       ],
+       "wps": [
+        {
+         "n": 0,
+         "name": "Mistlock Observatory",
+         "npc": "BUY-4373",
+         "cost": "30 Fractal Relic + 96c"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "coins",
+   "title": "Mystic Coins",
+   "group": "Currencies",
+   "summary": "Feed the clovers (2-3 each) and the forge. Easiest: Manfred (10 a week), the Wizard's Vault (60 a season) and the daily Ley-Line Anomaly event.",
+   "items": [
+    {
+     "id": 19976,
+     "name": "Mystic Coin",
+     "icon": "https://render.guildwars2.com/file/AB0317DF5B0E1BA47436A5420248660765154C08/62864.png",
+     "chat_link": "[&AgEITgAA]"
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Mystic Coin",
+     "url": "https://wiki.guildwars2.com/wiki/Mystic_Coin"
+    },
+    {
+     "site": "Fast Farming",
+     "title": "Mystic Coin conversions",
+     "url": "https://fast.farming-community.eu/conversions/mystic-coin"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Sources",
+     "sections": [
+      {
+       "title": "Weekly and daily",
+       "text": "Vault: 9 Astral Acclaim each (60 per season). Manfred: 1 Spirit Shard + 10 Magnetite each (10/week). SAB weekly 3. Daily Automated Tournament 1-5 (monthly 1-100). Event \"Defeat the Ley-Line Anomaly\": 1/day. Skirmish track: Gold 2, Diamond 4. Failed clover forges return 5-50.",
+       "items": [
+        {
+         "id": 23,
+         "kind": "currency",
+         "name": "Spirit Shard",
+         "icon": "https://render.guildwars2.com/file/0AD608DE7FDEE0B909905C0AF9401321CF65CD94/1010701.png"
+        },
+        {
+         "id": 28,
+         "kind": "currency",
+         "name": "Magnetite Shard",
+         "icon": "https://render.guildwars2.com/file/95F8F70D97186780CE45B54600B90BE356D8EA7C/1302741.png"
+        }
+       ],
+       "image": "guides/coins_aerodrome.jpg",
+       "image_note": "1 = Manfred Njallson.",
+       "map_image": {
+        "file": "guides/coins_aerodrome.jpg",
+        "map": 1155,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Aerodrome Waypoint",
+         "code": "[&BCAJAAA=]",
+         "npc": "Manfred Njallson",
+         "cost": "1 Spirit Shard + 10 Magnetite Shard",
+         "limit": "10/week"
+        },
+        {
+         "n": 0,
+         "name": "Wizard's Vault",
+         "npc": "Vault shop",
+         "cost": "9 Astral Acclaim",
+         "limit": "60/season",
+         "note": "Open the Vault from the Hero panel"
+        },
+        {
+         "n": 0,
+         "name": "Open world",
+         "npc": "Ley-Line Anomaly event",
+         "cost": "Defeat the event boss",
+         "limit": "1/day",
+         "note": "Event location and timer not confirmed"
+        }
+       ]
+      },
+      {
+       "title": "Achievements",
+       "text": "Daily Dismount, Return to ... achievements and some fractal chests also pay coins.",
+       "collapsed": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "laurels",
+   "title": "Laurels",
+   "group": "Currencies",
+   "summary": "Used for Obsidian Shards (1 each). Fastest: the Wizard's Vault Bag of Laurels, 150 per season.",
+   "items": [
+    {
+     "id": 3,
+     "kind": "currency",
+     "name": "Laurel",
+     "icon": "https://render.guildwars2.com/file/A1BD345AD9192C3A585BE2F6CB0617C5A797A1E2/619317.png"
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Laurel",
+     "url": "https://wiki.guildwars2.com/wiki/Laurel"
+    },
+    {
+     "site": "Fast Farming",
+     "title": "Laurel conversions",
+     "url": "https://fast.farming-community.eu/conversions/laurel"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Sources",
+     "sections": [
+      {
+       "title": "Earn",
+       "text": "Wizard's Vault Bag of Laurels: 10 Astral Acclaim for the bag, 150 laurels per season. Achievement point reward chests: 1-10 each.",
+       "steps": [
+        "Spend at a city or lounge Laurel Merchant (map below).",
+        "Other merchants: Azarr Softhoof (Dry Top), Youngblood (Lion's Arch), Hilina (Thunderhead Peaks): no codes found."
+       ]
+      },
+      {
+       "title": "City merchants",
+       "text": "Lion's Arch, Divinity's Reach, Hoelbrak, Rata Sum.",
+       "items": [
+        {
+         "id": 19925,
+         "name": "Obsidian Shard",
+         "icon": "https://render.guildwars2.com/file/AE16FCC326D80A3906B17B6A75E8A91980BE4670/434362.png",
+         "chat_link": "[&AgHVTQAA]"
+        }
+       ],
+       "image": "guides/shards_laurel_cities.jpg",
+       "image_note": "Numbers = the Laurel Merchant cities.",
+       "wps": [
+        {
+         "n": 1,
+         "name": "Commodore's Quarter Waypoint",
+         "code": "[&BAwEAAA=]",
+         "npc": "Laurel Merchant",
+         "map": 50,
+         "note": "Lion's Arch"
+        },
+        {
+         "n": 2,
+         "name": "Palace Waypoint",
+         "code": "[&BCkDAAA=]",
+         "npc": "Laurel Merchant",
+         "map": 18,
+         "note": "Divinity's Reach"
+        },
+        {
+         "n": 3,
+         "name": "Trade Commons Waypoint",
+         "code": "[&BIYDAAA=]",
+         "npc": "Laurel Merchant",
+         "map": 326,
+         "note": "Hoelbrak"
+        },
+        {
+         "n": 4,
+         "name": "Accountancy Waypoint",
+         "code": "[&BLYEAAA=]",
+         "npc": "Laurel Merchant",
+         "map": 139,
+         "note": "Rata Sum"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spirit",
+   "guide": {"spirit": ""},
+   "title": "Spirit Shards",
+   "group": "Currencies",
+   "summary": "Needed for clovers (2-3 each) and the Eldritch Scroll (50 per Gift of Expertise). No vendor sells them: get them from XP, mushrooms and a few chests.",
+   "items": [
+    {
+     "id": 23,
+     "kind": "currency",
+     "name": "Spirit Shard",
+     "icon": "https://render.guildwars2.com/file/0AD608DE7FDEE0B909905C0AF9401321CF65CD94/1010701.png"
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Spirit Shard",
+     "url": "https://wiki.guildwars2.com/wiki/Spirit_Shard"
+    },
+    {
+     "site": "Fast Farming",
+     "title": "Spirit Shard conversions",
+     "url": "https://fast.farming-community.eu/conversions/spirit-shard"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Sources",
+     "sections": [
+      {
+       "title": "Steady sources",
+       "text": "Level 80 XP: every 254,000 XP gives 1 once masteries are full. Treasure Mushrooms in HoT and Living World 3 maps: 1 a day. Convergence daily: 1. Dragon's Stand event: 3.",
+       "items": [
+        {
+         "id": 23,
+         "kind": "currency",
+         "name": "Spirit Shard",
+         "icon": "https://render.guildwars2.com/file/0AD608DE7FDEE0B909905C0AF9401321CF65CD94/1010701.png"
+        }
+       ],
+       "image": "guides/spirit_dragons_stand.jpg",
+       "image_note": "Dragon's Stand, where the event gives 3.",
+       "map_image": {
+        "file": "guides/spirit_dragons_stand.jpg",
+        "map": 1041,
+        "bounds": "map"
+       }
+      },
+      {
+       "title": "Other",
+       "text": "Bags, Scroll of Knowledge, Victor's Cache. Spirit Shards no longer drop from champion bags (removed 2021).",
+       "collapsed": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arcanum",
+   "guide": {"lvc": "Lesser Vision Crystal recipe"},
+   "title": "Arcanum and Lesser Vision Crystal",
+   "group": "Materials",
+   "summary": "6 Arcana, one per armor slot, bought once from Lyhr for 1 Lesser Vision Crystal each after you finish that slot's Astral collection. Do them once; every later set reuses them.",
+   "items": [
+    {
+     "id": 100706,
+     "name": "Arcanum of Astral Thought",
+     "icon": "https://render.guildwars2.com/file/65A9A8EB01E1D8FAB2B62016E737F2D91D54A300/3122193.png",
+     "chat_link": "[&AgFiiQEA]"
+    },
+    {
+     "id": 100524,
+     "name": "Arcanum of Astral Bearing",
+     "icon": "https://render.guildwars2.com/file/A0F5EE25B63DDA18D6E3C29B65BF0309C57FAF3C/3122188.png",
+     "chat_link": "[&AgGsiAEA]"
+    },
+    {
+     "id": 100946,
+     "name": "Arcanum of Astral Footprints",
+     "icon": "https://render.guildwars2.com/file/3D207F73B407B346E5C6E5B1587A0667BE5343A9/3122189.png",
+     "chat_link": "[&AgFSigEA]"
+    },
+    {
+     "id": 100050,
+     "name": "Arcanum of Astral Grasp",
+     "icon": "https://render.guildwars2.com/file/453C91B7BEF843DDC707D90E707D501955217623/3122190.png",
+     "chat_link": "[&AgHShgEA]"
+    },
+    {
+     "id": 100509,
+     "name": "Arcanum of Astral Heartbeat",
+     "icon": "https://render.guildwars2.com/file/AB9E50730EE8FCD9E4692555BDD6ED176A52DD4E/3122191.png",
+     "chat_link": "[&AgGdiAEA]"
+    },
+    {
+     "id": 100198,
+     "name": "Arcanum of Astral Stride",
+     "icon": "https://render.guildwars2.com/file/E804AD20FE92BF2F49270AC6BD9E534A9341CA29/3122192.png",
+     "chat_link": "[&AgFmhwEA]"
+    },
+    {
+     "id": 49523,
+     "name": "Lesser Vision Crystal",
+     "icon": "https://render.guildwars2.com/file/F304B2B4F078BBD2EBA347FBEC521C7047B672A9/1200199.png",
+     "chat_link": "[&AgFzwQAA]"
+    },
+    {
+     "id": 46752,
+     "name": "Augur's Stone",
+     "icon": "https://render.guildwars2.com/file/622C35BD7B48F77C07C94CA3C73F9D9ADBCA4403/631529.png",
+     "chat_link": "[&AgGgtgAA]"
+    }
+   ],
+   "links": [
+    {
+     "site": "GuildJen",
+     "title": "Legendary Armor Guide - Open World",
+     "author": "Jen",
+     "updated": "2026-05-19",
+     "url": "https://guildjen.com/legendary-armor-guide-open-world/"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Lesser Vision Crystal",
+     "url": "https://wiki.guildwars2.com/wiki/Lesser_Vision_Crystal"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Obsidian Armor",
+     "url": "https://wiki.guildwars2.com/wiki/Obsidian_Armor"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Astral Thought",
+     "url": "https://wiki.guildwars2.com/wiki/Astral_Thought"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Overview",
+     "sections": [
+      {
+       "title": "The six collections",
+       "text": "Each Arcanum needs its collection first: the slot's Astral Ward, Rift Hunter and Oneiros-Spun skins, plus its boss lifeblood.",
+       "items": [
+        {
+         "id": 100706,
+         "name": "Arcanum of Astral Thought",
+         "icon": "https://render.guildwars2.com/file/65A9A8EB01E1D8FAB2B62016E737F2D91D54A300/3122193.png",
+         "chat_link": "[&AgFiiQEA]"
+        },
+        {
+         "id": 100524,
+         "name": "Arcanum of Astral Bearing",
+         "icon": "https://render.guildwars2.com/file/A0F5EE25B63DDA18D6E3C29B65BF0309C57FAF3C/3122188.png",
+         "chat_link": "[&AgGsiAEA]"
+        },
+        {
+         "id": 100946,
+         "name": "Arcanum of Astral Footprints",
+         "icon": "https://render.guildwars2.com/file/3D207F73B407B346E5C6E5B1587A0667BE5343A9/3122189.png",
+         "chat_link": "[&AgFSigEA]"
+        },
+        {
+         "id": 100050,
+         "name": "Arcanum of Astral Grasp",
+         "icon": "https://render.guildwars2.com/file/453C91B7BEF843DDC707D90E707D501955217623/3122190.png",
+         "chat_link": "[&AgHShgEA]"
+        },
+        {
+         "id": 100509,
+         "name": "Arcanum of Astral Heartbeat",
+         "icon": "https://render.guildwars2.com/file/AB9E50730EE8FCD9E4692555BDD6ED176A52DD4E/3122191.png",
+         "chat_link": "[&AgGdiAEA]"
+        },
+        {
+         "id": 100198,
+         "name": "Arcanum of Astral Stride",
+         "icon": "https://render.guildwars2.com/file/E804AD20FE92BF2F49270AC6BD9E534A9341CA29/3122192.png",
+         "chat_link": "[&AgFmhwEA]"
+        }
+       ],
+       "image": "guides/diag_arcanum.png",
+       "image_note": "Arcanum collections."
+      },
+      {
+       "title": "Boss per slot",
+       "steps": [
+        "Astral Thought: Ignaxious.",
+        "Astral Bearing: Galene the Seething.",
+        "Astral Footprints: Myros the Spiteful.",
+        "Astral Grasp: Pherus the Subjugator.",
+        "Astral Heartbeat: Nourys, the Eyes of the Abyss.",
+        "Astral Stride: Knaebelag the Terror."
+       ]
+      },
+      {
+       "title": "Getting the skins",
+       "text": "Astral Ward and Oneiros-Spun: Wizard's Tower Outfitter (Astral Craft mastery). Each piece = 1 Purified Rift Essence + a Gift of a T6 type (varies by slot) + 2 Pouch or Case (Astral Ward) or 1 Clot (Oneiros-Spun) + 500 Research Notes. Rift Hunter: finish the Secrets of the Obscure story journal.",
+       "items": [
+        {
+         "id": 99964,
+         "name": "Pouch of Stardust",
+         "icon": "https://render.guildwars2.com/file/E650550C0FA8A96D049B3CDFD561430259B969F1/3123704.png",
+         "chat_link": "[&AgF8hgEA]"
+        },
+        {
+         "id": 100267,
+         "name": "Case of Captured Lightning",
+         "icon": "https://render.guildwars2.com/file/6EAC5C9D6C6DB841D446C5C973E312C7F85179F1/3123706.png",
+         "chat_link": "[&AgGrhwEA]"
+        },
+        {
+         "id": 100098,
+         "name": "Clot of Congealed Screams",
+         "icon": "https://render.guildwars2.com/file/E24EF5010A08319050EDA370367DFC9F71F4290F/3188139.png",
+         "chat_link": "[&AgEChwEA]"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Where",
+     "sections": [
+      {
+       "title": "Outfitter and Lyhr",
+       "text": "Both stand in the Outer Ring of the Wizard's Tower, beside the Tower Courtyard Waypoint.",
+       "image": "guides/arcanum_outfitter.jpg",
+       "image_note": "1 = Outfitter (skins), 2 = Lyhr (Arcana).",
+       "map_image": {
+        "file": "guides/arcanum_outfitter.jpg",
+        "map": 1509,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Tower Courtyard Waypoint",
+         "code": "[&BB8OAAA=]",
+         "npc": "Astral Ward Mage (Outfitter)",
+         "cost": "Astral Ward / Oneiros-Spun armor skins",
+         "limit": "None",
+         "coord": [
+          24057,
+          22374
+         ],
+         "note": "Needs Astral Craft mastery"
+        },
+        {
+         "n": 2,
+         "name": "Tower Courtyard Waypoint",
+         "code": "[&BB8OAAA=]",
+         "npc": "Lyhr",
+         "cost": "1 Lesser Vision Crystal per Arcanum",
+         "limit": "1 per slot, once",
+         "coord": [
+          24091,
+          22379
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Crystal",
+     "sections": [
+      {
+       "title": "Lesser Vision Crystal recipe",
+       "text": "Automatic recipe, rating 500 (armorsmith, leatherworker or tailor); Lyhr crafts it for +10 ectoplasm. Also drops 0-2 each when you salvage ascended armor (not chest or legs) with an Ascended Salvage Tool.",
+       "steps": [
+        "2 Bloodstone Brick",
+        "2 Dragonite Ingot",
+        "2 Empyreal Star",
+        "1 Augur's Stone"
+       ],
+       "items": [
+        {
+         "id": 49523,
+         "name": "Lesser Vision Crystal",
+         "icon": "https://render.guildwars2.com/file/F304B2B4F078BBD2EBA347FBEC521C7047B672A9/1200199.png",
+         "chat_link": "[&AgFzwQAA]"
+        },
+        {
+         "id": 46752,
+         "name": "Augur's Stone",
+         "icon": "https://render.guildwars2.com/file/622C35BD7B48F77C07C94CA3C73F9D9ADBCA4403/631529.png",
+         "chat_link": "[&AgGgtgAA]"
+        }
+       ]
+      },
+      {
+       "title": "Augur's Stone",
+       "text": "20 Spirit Shards at Miyani or any Mystic Forge Attendant. Miyani stands at the Trader's Forum, Lion's Arch.",
+       "items": [
+        {
+         "id": 46752,
+         "name": "Augur's Stone",
+         "icon": "https://render.guildwars2.com/file/622C35BD7B48F77C07C94CA3C73F9D9ADBCA4403/631529.png",
+         "chat_link": "[&AgGgtgAA]"
+        }
+       ],
+       "image": "guides/arcanum_miyani.jpg",
+       "image_note": "1 = Trader's Forum waypoint (Miyani is beside it).",
+       "map_image": {
+        "file": "guides/arcanum_miyani.jpg",
+        "map": 50,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Trader's Forum Waypoint",
+         "code": "[&BBAEAAA=]",
+         "npc": "Miyani",
+         "cost": "20 Spirit Shards: 1 Augur's Stone",
+         "note": "Waypoint name inferred from the clover vendor notes"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "notes",
+   "guide": {"notes": "", "thermo": "Reagents"},
+   "title": "Research Notes and reagents",
+   "group": "Materials",
+   "summary": "15,000 Research Notes per set, plus 6,000 for the Arcanum. Crafting with auto-research is the main source; Peer Reviewed Research gives 150 at once.",
+   "items": [
+    {
+     "id": 61,
+     "kind": "currency",
+     "name": "Research Note",
+     "icon": "https://render.guildwars2.com/file/BC2EACDA78BC950263F901E8EBA6E74D08E97E23/2596976.png"
+    },
+    {
+     "id": 95813,
+     "name": "Hydrocatalytic Reagent",
+     "icon": "https://render.guildwars2.com/file/FF0EDBF868E8E5D53BDD9F4CC00DAAD5B6ABAD78/2597019.png",
+     "chat_link": "[&AgFFdgEA]"
+    },
+    {
+     "id": 46747,
+     "name": "Thermocatalytic Reagent",
+     "icon": "https://render.guildwars2.com/file/090DF0E7AFD6AD9A6C9FC31CCE510A05663D0A0E/631495.png",
+     "chat_link": "[&AgGbtgAA]"
+    }
+   ],
+   "links": [
+    {
+     "site": "GuildJen",
+     "title": "Legendary Armor Guide - Open World",
+     "author": "Jen",
+     "updated": "2026-05-19",
+     "url": "https://guildjen.com/legendary-armor-guide-open-world/"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Research Note",
+     "url": "https://wiki.guildwars2.com/wiki/Research_Note"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Peer Reviewed Research",
+     "url": "https://wiki.guildwars2.com/wiki/Peer_Reviewed_Research"
+    },
+    {
+     "site": "Fast Farming",
+     "title": "Research Note conversions",
+     "url": "https://fast.farming-community.eu/conversions/research-note"
+    },
+    {
+     "site": "PEU Research Center",
+     "title": "Research calculators",
+     "url": "https://peuresearchcenter.com"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Overview",
+     "sections": [
+      {
+       "title": "What you need",
+       "text": "Gift of Research: 250 Thermocatalytic Reagent + 500 Hydrocatalytic Reagent + 250 Exotic Essence of Luck. 500 Hydrocatalytic = 2,500 notes; 250 Thermocatalytic = 37,400 copper. Per set: 15,000 notes, plus 6,000 for the Arcanum.",
+       "items": [
+        {
+         "id": 61,
+         "kind": "currency",
+         "name": "Research Note",
+         "icon": "https://render.guildwars2.com/file/BC2EACDA78BC950263F901E8EBA6E74D08E97E23/2596976.png"
+        },
+        {
+         "id": 95813,
+         "name": "Hydrocatalytic Reagent",
+         "icon": "https://render.guildwars2.com/file/FF0EDBF868E8E5D53BDD9F4CC00DAAD5B6ABAD78/2597019.png",
+         "chat_link": "[&AgFFdgEA]"
+        },
+        {
+         "id": 46747,
+         "name": "Thermocatalytic Reagent",
+         "icon": "https://render.guildwars2.com/file/090DF0E7AFD6AD9A6C9FC31CCE510A05663D0A0E/631495.png",
+         "chat_link": "[&AgGbtgAA]"
+        },
+        {
+         "id": 45178,
+         "name": "Exotic Essence of Luck",
+         "icon": "https://render.guildwars2.com/file/DAB46301D2175B2CAAC4BACBA02F6A0A2F1DBEB8/631151.png",
+         "chat_link": "[&AgF6sAAA]"
+        }
+       ],
+       "image": "guides/diag_research.png",
+       "image_note": "Gift of Research."
+      },
+      {
+       "title": "Sources of notes",
+       "steps": [
+        "Crafting: turn on auto-research in the crafting window (no kit needed). Stat-changed items give no notes since 2026-02-24.",
+        "Ascended crafting: 500 items give 213-500 notes each. Exotic level 80: 400 items give about 75-100.",
+        "Peer Reviewed Research: 150 notes, instant. Recipe: 40 Thick Leather, 20 Mithril Ingot, 30 Silk Scrap, 1 Amalgamated Gemstone (or the wood variant).",
+        "Rend Scorchmaul: 300 notes = 1 Provisioner Token (no limit)."
+       ],
+       "items": [
+        {
+         "id": 104934,
+         "name": "Peer Reviewed Research",
+         "icon": "https://render.guildwars2.com/file/A79203CF5D7739282BA9CF496647DDBEFE571D3A/3629401.png",
+         "chat_link": "[&AgHmmQEA]"
+        }
+       ]
+      },
+      {
+       "title": "Reagents",
+       "steps": [
+        "Hydrocatalytic Reagent: 10 for 50 notes, from master crafters or Research Merchants (names unconfirmed).",
+        "Thermocatalytic Reagent: 10 for 1,496 copper, same vendors."
+       ],
+       "items": [
+        {
+         "id": 95813,
+         "name": "Hydrocatalytic Reagent",
+         "icon": "https://render.guildwars2.com/file/FF0EDBF868E8E5D53BDD9F4CC00DAAD5B6ABAD78/2597019.png",
+         "chat_link": "[&AgFFdgEA]"
+        },
+        {
+         "id": 46747,
+         "name": "Thermocatalytic Reagent",
+         "icon": "https://render.guildwars2.com/file/090DF0E7AFD6AD9A6C9FC31CCE510A05663D0A0E/631495.png",
+         "chat_link": "[&AgGbtgAA]"
+        }
+       ],
+       "collapsed": true
+      }
+     ]
+    },
+    {
+     "title": "Vendors",
+     "sections": [
+      {
+       "title": "Rend Scorchmaul (token trade)",
+       "text": "300 Research Notes = 1 Provisioner Token, no limit. Beside Lyhr in the Wizard's Tower courtyard.",
+       "image": "guides/notes_tower.jpg",
+       "image_note": "1 = Rend Scorchmaul.",
+       "map_image": {
+        "file": "guides/notes_tower.jpg",
+        "map": 1509,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Tower Courtyard Waypoint",
+         "code": "[&BB8OAAA=]",
+         "npc": "Rend Scorchmaul",
+         "cost": "300 Research Notes: 1 Provisioner Token",
+         "limit": "None",
+         "coord": [
+          24122,
+          22345
+         ],
+         "map": 1509
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "luck",
+   "guide": {"eol": ""},
+   "title": "Exotic Essence of Luck",
+   "group": "Materials",
+   "summary": "1,500 Exotic Essence of Luck per set. Refine up the chain or buy 50 at a time from Lyhr or Lucirae for 100 Rare Essence of Luck + 1 ecto.",
+   "items": [
+    {
+     "id": 45178,
+     "name": "Exotic Essence of Luck",
+     "icon": "https://render.guildwars2.com/file/DAB46301D2175B2CAAC4BACBA02F6A0A2F1DBEB8/631151.png",
+     "chat_link": "[&AgF6sAAA]"
+    }
+   ],
+   "links": [
+    {
+     "site": "GuildJen",
+     "title": "Legendary Armor Guide - Open World",
+     "author": "Jen",
+     "updated": "2026-05-19",
+     "url": "https://guildjen.com/legendary-armor-guide-open-world/"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Exotic Essence of Luck",
+     "url": "https://wiki.guildwars2.com/wiki/Exotic_Essence_of_Luck"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Lyhr",
+     "url": "https://wiki.guildwars2.com/wiki/Lyhr"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Overview",
+     "sections": [
+      {
+       "title": "What you need",
+       "text": "1,500 Exotic Essence of Luck per set (250 per Gift of Research). Each Exotic is worth 200 luck.",
+       "items": [
+        {
+         "id": 45175,
+         "name": "Fine Essence of Luck",
+         "icon": "https://render.guildwars2.com/file/1BF5D192EE5DAF97A7F4090461C450DA00F8FFAC/631148.png",
+         "chat_link": "[&AgF3sAAA]"
+        },
+        {
+         "id": 45176,
+         "name": "Masterwork Essence of Luck",
+         "icon": "https://render.guildwars2.com/file/07450110280000435FBA2B4BE57DE6DCE86E22AC/631149.png",
+         "chat_link": "[&AgF4sAAA]"
+        },
+        {
+         "id": 45177,
+         "name": "Rare Essence of Luck",
+         "icon": "https://render.guildwars2.com/file/4FA2D6CEF9039B402F2695CF2E740B4CF6F50753/631150.png",
+         "chat_link": "[&AgF5sAAA]"
+        },
+        {
+         "id": 45178,
+         "name": "Exotic Essence of Luck",
+         "icon": "https://render.guildwars2.com/file/DAB46301D2175B2CAAC4BACBA02F6A0A2F1DBEB8/631151.png",
+         "chat_link": "[&AgF6sAAA]"
+        }
+       ],
+       "image": "guides/diag_luck.png",
+       "image_note": "Refine chain from Fine to Exotic."
+      },
+      {
+       "title": "Refine chain",
+       "steps": [
+        "5 Fine Essence -> 1 Masterwork Essence.",
+        "2 Masterwork -> 1 Rare.",
+        "2 Rare -> 1 Exotic (Artificer).",
+        "Salvage fine and masterwork gear, and ectoplasm, for the low tiers."
+       ],
+       "items": [
+        {
+         "id": 45175,
+         "name": "Fine Essence of Luck",
+         "icon": "https://render.guildwars2.com/file/1BF5D192EE5DAF97A7F4090461C450DA00F8FFAC/631148.png",
+         "chat_link": "[&AgF3sAAA]"
+        },
+        {
+         "id": 45176,
+         "name": "Masterwork Essence of Luck",
+         "icon": "https://render.guildwars2.com/file/07450110280000435FBA2B4BE57DE6DCE86E22AC/631149.png",
+         "chat_link": "[&AgF4sAAA]"
+        },
+        {
+         "id": 45177,
+         "name": "Rare Essence of Luck",
+         "icon": "https://render.guildwars2.com/file/4FA2D6CEF9039B402F2695CF2E740B4CF6F50753/631150.png",
+         "chat_link": "[&AgF5sAAA]"
+        },
+        {
+         "id": 45178,
+         "name": "Exotic Essence of Luck",
+         "icon": "https://render.guildwars2.com/file/DAB46301D2175B2CAAC4BACBA02F6A0A2F1DBEB8/631151.png",
+         "chat_link": "[&AgF6sAAA]"
+        }
+       ]
+      },
+      {
+       "title": "Buy it",
+       "text": "Lyhr and Ward Crafter Lucirae sell 50 Exotic for 100 Rare Essence + 1 ecto, no limit. Wizard's Vault: Legendary Essence of Luck (500 luck) for 20 Astral Acclaim.",
+       "items": [
+        {
+         "id": 45179,
+         "name": "Legendary Essence of Luck",
+         "icon": "https://render.guildwars2.com/file/DB6E0EFF01587F1C44DD131DCBB34BA7D27CC7EF/631152.png",
+         "chat_link": "[&AgF7sAAA]"
+        },
+        {
+         "id": 19721,
+         "name": "Glob of Ectoplasm",
+         "icon": "https://render.guildwars2.com/file/18CE5D78317265000CF3C23ED76AB3CEE86BA60E/65941.png",
+         "chat_link": "[&AgEJTQAA]"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Vendors",
+     "sections": [
+      {
+       "title": "Lyhr",
+       "text": "Outer Ring of the Wizard's Tower, next to the Tower Courtyard waypoint (GuildJen lists [&BA8OAAA=]; the API says this one).",
+       "image": "guides/luck_lyhr.jpg",
+       "image_note": "1 = Lyhr.",
+       "map_image": {
+        "file": "guides/luck_lyhr.jpg",
+        "map": 1509,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Tower Courtyard Waypoint",
+         "code": "[&BB8OAAA=]",
+         "npc": "Lyhr",
+         "cost": "100 Rare Essence of Luck + 1 ecto: 50 Exotic",
+         "limit": "None",
+         "coord": [
+          24091,
+          22379
+         ],
+         "map": 1509,
+         "note": "wiki coord"
+        }
+       ]
+      },
+      {
+       "title": "Ward Crafter Lucirae",
+       "text": "Moon Camp Covert, Lowland Shore, beside the Moon Camp waypoint (GuildJen lists [&BBEPAAA=]; the API says this one).",
+       "image": "guides/luck_lucirae.jpg",
+       "image_note": "1 = Moon Camp waypoint; Lucirae is beside it.",
+       "map_image": {
+        "file": "guides/luck_lucirae.jpg",
+        "map": 1550,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Astral Ward Moon Camp Waypoint",
+         "code": "[&BCcPAAA=]",
+         "npc": "Ward Crafter Lucirae",
+         "cost": "100 Rare Essence of Luck + 1 ecto: 50 Exotic",
+         "limit": "None",
+         "map": 1550,
+         "note": "Moon Camp Covert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bode",
+   "guide": {"dark_ball": "Ball of Dark Energy", "matrix": "Stabilizing Matrix"},
+   "title": "Dark Energy and Matrix",
+   "group": "Materials",
+   "summary": "6 Balls of Dark Energy and 450 Stabilizing Matrix per set. Cheapest Ball: buy ascended armor from Smoxxi and salvage it.",
+   "items": [
+    {
+     "id": 71994,
+     "name": "Ball of Dark Energy",
+     "icon": "https://render.guildwars2.com/file/073D6BA90E2434B02CDEC736AEA252202FA0BA71/1200192.png",
+     "chat_link": "[&AgE6GQEA]"
+    },
+    {
+     "id": 73248,
+     "name": "Stabilizing Matrix",
+     "icon": "https://render.guildwars2.com/file/1995007E91F8EE320FBA5805AEF27EECCF9CD3A0/1200208.png",
+     "chat_link": "[&AgEgHgEA]"
+    },
+    {
+     "id": 73137,
+     "name": "Cube of Stabilized Dark Energy",
+     "icon": "https://render.guildwars2.com/file/411E3F3A0B029113093E31530AAF022E7DDE241A/1200194.png",
+     "chat_link": "[&AgGxHQEA]"
+    }
+   ],
+   "links": [
+    {
+     "site": "GuildJen",
+     "title": "Legendary Armor Guide - Open World",
+     "author": "Jen",
+     "updated": "2026-05-19",
+     "url": "https://guildjen.com/legendary-armor-guide-open-world/"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Ball of Dark Energy",
+     "url": "https://wiki.guildwars2.com/wiki/Ball_of_Dark_Energy"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Stabilizing Matrix",
+     "url": "https://wiki.guildwars2.com/wiki/Stabilizing_Matrix"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Cube of Stabilized Dark Energy",
+     "url": "https://wiki.guildwars2.com/wiki/Cube_of_Stabilized_Dark_Energy"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Overview",
+     "sections": [
+      {
+       "title": "What you need",
+       "text": "One Cube of Stabilized Dark Energy per piece = 1 Ball of Dark Energy + 75 Stabilizing Matrix. Set: 6 Balls + 450 Matrix.",
+       "items": [
+        {
+         "id": 71994,
+         "name": "Ball of Dark Energy",
+         "icon": "https://render.guildwars2.com/file/073D6BA90E2434B02CDEC736AEA252202FA0BA71/1200192.png",
+         "chat_link": "[&AgE6GQEA]"
+        },
+        {
+         "id": 73248,
+         "name": "Stabilizing Matrix",
+         "icon": "https://render.guildwars2.com/file/1995007E91F8EE320FBA5805AEF27EECCF9CD3A0/1200208.png",
+         "chat_link": "[&AgEgHgEA]"
+        },
+        {
+         "id": 73137,
+         "name": "Cube of Stabilized Dark Energy",
+         "icon": "https://render.guildwars2.com/file/411E3F3A0B029113093E31530AAF022E7DDE241A/1200194.png",
+         "chat_link": "[&AgGxHQEA]"
+        }
+       ],
+       "image": "guides/diag_cube.png",
+       "image_note": "Cube of Stabilized Dark Energy."
+      },
+      {
+       "title": "Ball of Dark Energy",
+       "steps": [
+        "Salvage an ascended weapon or armor piece with an Ascended Salvage Tool (guaranteed). Trinkets: low chance. Some newer ascended pieces give none.",
+        "Cheapest: Smoxxi (Eye of the North) sells ascended armor for 150 Magnetite Shards + 5 gold (e.g. Defender's chest of boots)."
+       ],
+       "items": [
+        {
+         "id": 71994,
+         "name": "Ball of Dark Energy",
+         "icon": "https://render.guildwars2.com/file/073D6BA90E2434B02CDEC736AEA252202FA0BA71/1200192.png",
+         "chat_link": "[&AgE6GQEA]"
+        }
+       ]
+      },
+      {
+       "title": "Stabilizing Matrix",
+       "text": "No vendor. Salvage ascended rings; open fractal chests and Deepstone Packs; use Proofs (Finite Result 3, Upper Bound 5, Unbound 10).",
+       "items": [
+        {
+         "id": 73248,
+         "name": "Stabilizing Matrix",
+         "icon": "https://render.guildwars2.com/file/1995007E91F8EE320FBA5805AEF27EECCF9CD3A0/1200208.png",
+         "chat_link": "[&AgEgHgEA]"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Vendors",
+     "sections": [
+      {
+       "title": "Crystallographer Smoxxi",
+       "text": "Hall of Monuments, Eye of the North, near the Eye of the North waypoint. Wiki: needs Living World Season 5.",
+       "image": "guides/bode_smoxxi.jpg",
+       "image_note": "1 = Smoxxi.",
+       "map_image": {
+        "file": "guides/bode_smoxxi.jpg",
+        "map": 1370,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Eye of the North Waypoint",
+         "code": "[&BAkMAAA=]",
+         "npc": "Crystallographer Smoxxi",
+         "cost": "150 Magnetite Shard + 5 gold: ascended armor piece (salvage for a Ball)",
+         "limit": "None",
+         "coord": [
+          57807,
+          21809
+         ],
+         "map": 1370
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ecto",
+   "guide": {"ecto": ""},
+   "title": "Glob of Ectoplasm",
+   "group": "Materials",
+   "summary": "4,200 ecto go into the Amalgamated Essence for the set; more for Mystic Clovers and crafting. No vendor sells it: salvage rare and exotic gear or buy on the Trading Post.",
+   "items": [
+    {
+     "id": 19721,
+     "name": "Glob of Ectoplasm",
+     "icon": "https://render.guildwars2.com/file/18CE5D78317265000CF3C23ED76AB3CEE86BA60E/65941.png",
+     "chat_link": "[&AgEJTQAA]"
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Glob of Ectoplasm",
+     "url": "https://wiki.guildwars2.com/wiki/Glob_of_Ectoplasm"
+    },
+    {
+     "site": "GuildJen",
+     "title": "Legendary Armor Guide - Open World",
+     "author": "Jen",
+     "updated": "2026-05-19",
+     "url": "https://guildjen.com/legendary-armor-guide-open-world/"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Sources",
+     "sections": [
+      {
+       "title": "Overview",
+       "text": "Ecto only comes from salvage and a few chests.",
+       "image": "guides/diag_ecto.png",
+       "image_note": "Where ecto comes from."
+      },
+      {
+       "title": "Salvage",
+       "text": "Rare and exotic gear, level 68 and up: 0-3 ecto per item; about 0.9 per rare with a Master's or Mystic kit."
+      },
+      {
+       "title": "Chests and bags",
+       "steps": [
+        "Fractal chests.",
+        "Black Lion material bags.",
+        "Convergence Rare Unidentified Gear (daily, 3 pieces): salvage for ecto.",
+        "Weekly Map Bonus Rewards: 4 ecto (8-week rotation).",
+        "Candy Corn Vendor: 5 a week, Halloween only."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "guide": {"t6_*": "", "t5_*": "Promotion", "t4_*": "Promotion", "t3_*": "Promotion"},
+   "title": "T6 materials",
+   "group": "Materials",
+   "summary": "Each Gift of Condensed Might or Magic needs 100 T6 + 250 T5 + 50 T4 + 50 T3 of its four types: 300 of each T6 type per set. The Trading Post is the usual route; promotion and weekly bonuses fill the gap.",
+   "items": [
+    {
+     "id": 24357,
+     "name": "Vicious Fang",
+     "icon": "https://render.guildwars2.com/file/F2050EE1A7A43EDCDCB1E971FDA608AD0566E4DA/66998.png",
+     "chat_link": "[&AgElXwAA]"
+    },
+    {
+     "id": 24358,
+     "name": "Ancient Bone",
+     "icon": "https://render.guildwars2.com/file/0EE45FBB1E1A004600E9BAA7097830B2DE08587D/66828.png",
+     "chat_link": "[&AgEmXwAA]"
+    },
+    {
+     "id": 24351,
+     "name": "Vicious Claw",
+     "icon": "https://render.guildwars2.com/file/043E2BBA270F381870F1B45E7C09C098CAFE3D14/66996.png",
+     "chat_link": "[&AgEfXwAA]"
+    },
+    {
+     "id": 24289,
+     "name": "Armored Scale",
+     "icon": "https://render.guildwars2.com/file/7061C82F4F9D0C585742F545C40A0F06BE0154DC/66527.png",
+     "chat_link": "[&AgHhXgAA]"
+    },
+    {
+     "id": 24295,
+     "name": "Vial of Powerful Blood",
+     "icon": "https://render.guildwars2.com/file/1A930A6A7B5B01EAB4CB36E79014C12B500BF6B3/66950.png",
+     "chat_link": "[&AgHnXgAA]"
+    },
+    {
+     "id": 24300,
+     "name": "Elaborate Totem",
+     "icon": "https://render.guildwars2.com/file/C1ABF9082901FC3CEABC3138CBCCA1DAD5D41812/66955.png",
+     "chat_link": "[&AgHsXgAA]"
+    },
+    {
+     "id": 24283,
+     "name": "Powerful Venom Sac",
+     "icon": "https://render.guildwars2.com/file/543EC37900EA2A57E77FA891193A48D66AA224AB/66939.png",
+     "chat_link": "[&AgHbXgAA]"
+    },
+    {
+     "id": 24277,
+     "name": "Pile of Crystalline Dust",
+     "icon": "https://render.guildwars2.com/file/080D00670558CD9E580D5662030394B2206E92A6/434537.png",
+     "chat_link": "[&AgHVXgAA]"
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Material promotion",
+     "url": "https://wiki.guildwars2.com/wiki/Material_Promotion"
+    },
+    {
+     "site": "GuildJen",
+     "title": "Legendary Armor Guide - Open World",
+     "author": "Jen",
+     "updated": "2026-05-19",
+     "url": "https://guildjen.com/legendary-armor-guide-open-world/"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Overview",
+     "sections": [
+      {
+       "title": "What you need",
+       "text": "Might: Vicious Fang, Ancient Bone, Vicious Claw, Armored Scale. Magic: Vial of Powerful Blood, Elaborate Totem, Powerful Venom Sac, Pile of Crystalline Dust. 3 pieces use each gift type.",
+       "items": [
+        {
+         "id": 24357,
+         "name": "Vicious Fang",
+         "icon": "https://render.guildwars2.com/file/F2050EE1A7A43EDCDCB1E971FDA608AD0566E4DA/66998.png",
+         "chat_link": "[&AgElXwAA]"
+        },
+        {
+         "id": 24358,
+         "name": "Ancient Bone",
+         "icon": "https://render.guildwars2.com/file/0EE45FBB1E1A004600E9BAA7097830B2DE08587D/66828.png",
+         "chat_link": "[&AgEmXwAA]"
+        },
+        {
+         "id": 24351,
+         "name": "Vicious Claw",
+         "icon": "https://render.guildwars2.com/file/043E2BBA270F381870F1B45E7C09C098CAFE3D14/66996.png",
+         "chat_link": "[&AgEfXwAA]"
+        },
+        {
+         "id": 24289,
+         "name": "Armored Scale",
+         "icon": "https://render.guildwars2.com/file/7061C82F4F9D0C585742F545C40A0F06BE0154DC/66527.png",
+         "chat_link": "[&AgHhXgAA]"
+        },
+        {
+         "id": 24295,
+         "name": "Vial of Powerful Blood",
+         "icon": "https://render.guildwars2.com/file/1A930A6A7B5B01EAB4CB36E79014C12B500BF6B3/66950.png",
+         "chat_link": "[&AgHnXgAA]"
+        },
+        {
+         "id": 24300,
+         "name": "Elaborate Totem",
+         "icon": "https://render.guildwars2.com/file/C1ABF9082901FC3CEABC3138CBCCA1DAD5D41812/66955.png",
+         "chat_link": "[&AgHsXgAA]"
+        },
+        {
+         "id": 24283,
+         "name": "Powerful Venom Sac",
+         "icon": "https://render.guildwars2.com/file/543EC37900EA2A57E77FA891193A48D66AA224AB/66939.png",
+         "chat_link": "[&AgHbXgAA]"
+        },
+        {
+         "id": 24277,
+         "name": "Pile of Crystalline Dust",
+         "icon": "https://render.guildwars2.com/file/080D00670558CD9E580D5662030394B2206E92A6/434537.png",
+         "chat_link": "[&AgHVXgAA]"
+        }
+       ],
+       "image": "guides/diag_t6.png",
+       "image_note": "T6 promotion and the gifts."
+      },
+      {
+       "title": "Promotion",
+       "steps": [
+        "Mystic Forge: 50 T5 + 1 T6 + 5 Pile of Crystalline Dust + 5 Philosopher's Stone -> 5-12 T6.",
+        "Crystalline Dust: 250 Pile of Incandescent Dust + 1 Crystalline Dust + 5 Mystic Crystal + 5 Philosopher's Stone -> 6-40."
+       ],
+       "items": [
+        {
+         "id": 24277,
+         "name": "Pile of Crystalline Dust",
+         "icon": "https://render.guildwars2.com/file/080D00670558CD9E580D5662030394B2206E92A6/434537.png",
+         "chat_link": "[&AgHVXgAA]"
+        },
+        {
+         "id": 24276,
+         "name": "Pile of Incandescent Dust",
+         "icon": "https://render.guildwars2.com/file/3501C2BBADF95BE5F14E31484850E851EFCA33CB/434536.png",
+         "chat_link": "[&AgHUXgAA]"
+        },
+        {
+         "id": 20796,
+         "name": "Philosopher's Stone",
+         "icon": "https://render.guildwars2.com/file/68FF9617BA1BE1AD58E83E4209AEF0FB58950702/434425.png",
+         "chat_link": "[&AgE8UQAA]"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Weekly bonus",
+     "sections": [
+      {
+       "title": "Map Bonus Rewards",
+       "text": "44 T6 a week, from a rotating map list: Straits of Devastation, Frostgorge Sound, Malchor's Leap, Cursed Shore, Southsun Cove, Fireheart Rise, Mount Maelstrom. Check the current week in game. Reset Monday 07:30 UTC."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
