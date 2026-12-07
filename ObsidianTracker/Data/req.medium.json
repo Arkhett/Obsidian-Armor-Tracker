@@ -1076,7 +1076,7 @@
     }
    ],
    "wp": "[&BB8OAAA=]",
-   "wp_name": "Wizard's Tower WP - walk south to the Rift Hunter Lounge portal",
+   "wp_name": "Tower Courtyard WP (Wizard's Tower) - walk south to the Rift Hunter Lounge portal",
    "takes": "~25 min (portal open only 10 min)"
   },
   {
@@ -1127,7 +1127,7 @@
    "get": "Convergence Extractions: each = 250 Fine + 100 Masterwork + 50 Rare essence (= 1 Amalgamated Rift Essence)",
    "reward": "Convergence Extractions (rift essence)",
    "need_all": "NO, but do every one you own - each Convergence type (Outer Nayos, Mount Balrior, Nexus of Eternity) is a separate weekly with the SAME reward. This is your best essence source.",
-   "where": "Outer Nayos: Wizard's Tower portal. Mount Balrior: Janthir Wilds. Nexus of Eternity: Visions of Eternity.",
+   "where": "Outer Nayos: Rift Hunter Lounge portal, Wizard's Tower. Mount Balrior: Harvest Den portal, Lowland Shore (Janthir Wilds). Nexus of Eternity: Rooted Sanctuary portal, Leyspring Hollows (Visions of Eternity).",
    "how": "Complete the convergences listed below until each weekly is full. Resets Monday 07:30 UTC.",
    "link": "https://wiki.guildwars2.com/wiki/Convergences",
    "auto": {
@@ -1148,10 +1148,20 @@
      "start": "00:00",
      "every": 180,
      "window": 10
+    },
+    {
+     "name": "Nexus of Eternity",
+     "start": "01:00",
+     "every": 180,
+     "window": 10
     }
    ],
    "wp": "[&BB8OAAA=]",
-   "wp_name": "Outer Nayos: Wizard's Tower WP. Mount Balrior: Bonfire Lodge, Harvest Den, Lowland Shore",
+   "wp_name": "Outer Nayos: Tower Courtyard WP (Wizard's Tower)",
+   "wp2": "[&BK4OAAA=]",
+   "wp2_name": "Mount Balrior: Harvest Den WP (Lowland Shore)",
+   "wp3": "[&BB8QAAA=]",
+   "wp3_name": "Nexus of Eternity: Doyen's Adytum WP (Leyspring Hollows)",
    "takes": "~25-30 min each (portal open only 10 min)"
   },
   {

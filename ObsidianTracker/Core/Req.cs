@@ -66,7 +66,7 @@ namespace ObsidianTracker.Core
 
     public class TodayTask
     {
-        public string Id, Period, Task, Mat, Get, NeedAll, Where, How, Link, Takes, TimeNote, Wp, WpName, Wp2, Wp2Name;
+        public string Id, Period, Task, Mat, Get, NeedAll, Where, How, Link, Takes, TimeNote, Wp, WpName, Wp2, Wp2Name, Wp3, Wp3Name;
         /// <summary>Short reward line for the Today tab; <see cref="Get"/> is the long form shown in the tooltip.</summary>
         public string Reward;
         public TaskAuto Auto;

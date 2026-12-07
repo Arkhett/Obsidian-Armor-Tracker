@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.1.1
+
+**Changed**
+- The module now reads the GW2 API only through Blish HUD's own API client, so it shares Blish HUD's cache and rate limit.
+- The Refresh button is renamed **Update**.
+- Under the Update button: how old the shown data is, and when the GW2 API will next renew the parts it caches (character bags every 5 min; legendary armory and map chests every hour). Updating before then shows the same numbers for those parts. Hover for the full list.
+
+**Fixed**
+- After the daily reset, a failed update is retried once a minute instead of every second.
+- If security software blocks the module folder, Blish HUD now shows its message on how to allow it.
+- If the GW2 API is busy, the message says so instead of a generic error.
+
+**Today tab**
+- Weekly Convergences: one waypoint button per convergence map (Outer Nayos, Mount Balrior, Nexus of Eternity), and the countdown now includes Nexus of Eternity.
+- Outer Nayos waypoint renamed to its in-game name, Tower Courtyard WP.
+
 ## 0.1.0 - first release
 
 Tracks one Obsidian armor set: light, medium or heavy, picked under Armor weight in the module settings.

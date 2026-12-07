@@ -3,7 +3,6 @@ using System.Collections.Generic;
 using System.ComponentModel.Composition;
 using System.IO;
 using System.Linq;
-using BindingFlags = System.Reflection.BindingFlags;
 using System.Threading;
 using System.Threading.Tasks;
 using Blish_HUD;
@@ -23,17 +22,19 @@ using Rectangle = Microsoft.Xna.Framework.Rectangle;
 
 namespace ObsidianTracker
 {
-    /// <summary>
-    /// Blish HUD entry point: reads the account through the subtoken, runs Core and shows the Today tab.
-    /// Refreshes on load, on subtoken change, on the Refresh button, every 5 minutes while the window is open, and at daily reset.
-    /// </summary>
+    /// <summary>The armor set the tracker follows, picked under Armor weight in the module settings.</summary>
     public enum ArmorWeight { Light, Medium, Heavy }
 
+    /// <summary>
+    /// Blish HUD entry point: reads the account through Blish HUD's Gw2Sharp client, runs Core and shows the tabs.
+    /// Updates on load, on subtoken change, on the Update button, every 5 minutes while the window is open, and at daily reset.
+    /// </summary>
     [Export(typeof(Module))]
     public class ObsidianTrackerModule : Module
     {
         private static readonly Logger Logger = Logger.GetLogger<ObsidianTrackerModule>();
         private static readonly TimeSpan AutoRefresh = TimeSpan.FromMinutes(5);
+        private static readonly TimeSpan DayRetry = TimeSpan.FromMinutes(1);
         private static readonly TokenPermission[] Needed =
         {
             TokenPermission.Account, TokenPermission.Inventories, TokenPermission.Characters,
@@ -64,7 +65,7 @@ namespace ObsidianTracker
             "https://render.guildwars2.com/file/B0051EB5FF730C9EF7C2A3781D3F9B732D4D1A55/455857.png",
             "https://render.guildwars2.com/file/1932B731E2F70F2F1E3D453A4B7C26B24CF647C0/603246.png",
         };
-        private const int NavW = 230, NavGap = 12, FooterH = 128, TitleH = 44;
+        private const int NavW = 230, NavGap = 12, FooterH = 164, TitleH = 44;
         private readonly List<MenuItem> _menuItems = new List<MenuItem>();
         private readonly List<Panel> _tabPanels = new List<Panel>();
         // Tabs 0-4 show account data for the picked weight; each has a body and a note shown instead while there is no model.
@@ -78,7 +79,6 @@ namespace ObsidianTracker
 
         // Null when the picked weight has no data yet; set on the UI thread, read by refreshes.
         private volatile Req _req;
-        private ApiClient _api;
         private string _statePath, _cachePath;
         private TrackerState _state;
         // Guards _state: refreshes write it on a worker thread, ticks on the UI thread.
@@ -89,7 +89,16 @@ namespace ObsidianTracker
         private TrackerModel _model;
         // Set by a worker thread, picked up by Update on the UI thread.
         private volatile TrackerModel _pendingModel;
+        // The pending model's API times (data age, renewals); picked up with it.
+        private volatile AccountSnapshot _pendingTimes;
+        // UI thread: when the API made the shown account data, and the parts it renews only every few minutes.
+        private DateTime _dataUtc;
+        private List<Renewal> _renewals = new List<Renewal>();
         private volatile string _pendingMessage;
+        // A refresh failed while older numbers are shown; Update tells the user on the UI thread.
+        private volatile bool _pendingFailNotice;
+        // Set in Unload: a refresh still running must not start another one or write files.
+        private volatile bool _unloaded;
         // Bumped on every weight change: a refresh that started before the change drops its model.
         private int _weightGen;
         // Set when a refresh is asked for while one runs (weight change); the running one starts another when it ends.
@@ -210,7 +219,6 @@ namespace ObsidianTracker
             _statePath = Path.Combine(dir, "state.json");
             _cachePath = Path.Combine(dir, "cache.json");
             _state = StateStore.Load(_statePath);
-            _api = new ApiClient();
 
             _window = new StandardWindow(
                 AsyncTexture2D.FromAssetId(155985),
@@ -279,7 +287,7 @@ namespace ObsidianTracker
 
         /// <summary>
         /// The left column: a bordered menu (icon + name per tab, Guides with one sub-item per topic group),
-        /// and under it the reset timers, "updated" time and the Refresh button with a spinner while it runs.
+        /// and under it the reset timers, "updated" time and the Update button with a spinner while it runs.
         /// </summary>
         private void BuildNav(GuideBook book)
         {
@@ -307,9 +315,9 @@ namespace ObsidianTracker
                 FlowDirection = ControlFlowDirection.SingleTopToBottom, ControlPadding = new Vector2(0, 6), OuterControlPadding = new Vector2(8, 4),
             };
             _resets = new Label { Parent = foot, Width = NavW - 16, AutoSizeHeight = true, WrapText = true, Font = Theme.SmallFont, TextColor = Theme.Muted, Text = "" };
-            _updated = new Label { Parent = foot, Width = NavW - 16, AutoSizeHeight = true, Font = Theme.SmallFont, TextColor = Theme.Muted, Text = "Not read yet" };
+            _updated = new Label { Parent = foot, Width = NavW - 16, AutoSizeHeight = true, WrapText = true, Font = Theme.SmallFont, TextColor = Theme.Muted, Text = "Not read yet" };
             var line = new FlowPanel { Parent = foot, Width = NavW - 16, Height = 34, FlowDirection = ControlFlowDirection.SingleLeftToRight, ControlPadding = new Vector2(8, 0) };
-            _refresh = new StandardButton { Text = "Refresh", Width = 120, Parent = line, BasicTooltipText = "Read your account again now (it also refreshes every 5 minutes while this window is open)" };
+            _refresh = new StandardButton { Text = "Update", Width = 120, Parent = line, BasicTooltipText = "Reads your account again (also every 5 minutes while this window is open). The GW2 API renews account data only every few minutes, so new progress can take that long to show." };
             _refresh.Click += OnRefreshClick;
             _spinner = new LoadingSpinner { Parent = line, Size = new Point(30, 30), Visible = false };
         }
@@ -319,7 +327,8 @@ namespace ObsidianTracker
         {
             _resets.Text = "Daily reset in " + Text.Until((Time.NextDailyReset(now) - now).TotalMilliseconds) +
                            "\nWeekly reset in " + Text.Until((Time.NextWeeklyReset(now) - now).TotalMilliseconds);
-            _updated.Text = _model == null ? "Not read yet" : "Updated " + Ago(now - _lastRefreshUtc);
+            _updated.Text = _model == null ? "Not read yet" : "Updated " + Ago(now - _dataUtc) + RenewText(now);
+            _updated.BasicTooltipText = _model == null ? null : RenewTooltip(now);
             _spinner.Visible = _refreshing == 1;
             if (_model == null) return;
             var (pending, now_) = _today.Counts(now);
@@ -334,6 +343,11 @@ namespace ObsidianTracker
             var msg = _pendingMessage;
             // Messages only replace the tabs while there is no model; with one, the old numbers stay (refresh failed, ...).
             if (msg != null) { _pendingMessage = null; if (_model == null) ShowMessage(msg); }
+            if (_pendingFailNotice)
+            {
+                _pendingFailNotice = false;
+                ScreenNotification.ShowNotification("Obsidian Armor Tracker: update failed, showing older data");
+            }
 
             var model = _pendingModel;
             if (model != null)
@@ -342,6 +356,8 @@ namespace ObsidianTracker
                 // A model of another weight can only come from a refresh that raced a weight change: drop it.
                 if (model.Req.Weight != _weight.Value.ToString()) return;
                 _model = model;
+                var times = _pendingTimes;
+                if (times != null) { _dataUtc = times.DataUtc; _renewals = times.Renewals; }
                 ShowModel(model);
             }
 
@@ -351,7 +367,8 @@ namespace ObsidianTracker
             _today.Tick(now);
             TickNav(now);
 
-            var newDay = _model != null && Time.UtcDay(now) != _model.Day;
+            // After the daily reset the model's day is stale until a refresh succeeds; retry once a minute, not every second.
+            var newDay = _model != null && Time.UtcDay(now) != _model.Day && now - _lastRefreshUtc > DayRetry;
             if (newDay || (_window.Visible && now - _lastRefreshUtc > AutoRefresh)) StartRefresh();
         }
 
@@ -367,6 +384,7 @@ namespace ObsidianTracker
         /// </summary>
         private void StartRefresh(bool rerun = false)
         {
+            if (_unloaded) return;
             if (rerun) Interlocked.Exchange(ref _rerun, 1);
             if (Interlocked.CompareExchange(ref _refreshing, 1, 0) != 0) return;
             Interlocked.Exchange(ref _rerun, 0);
@@ -407,9 +425,9 @@ namespace ObsidianTracker
             try
             {
                 if (_model == null) _pendingMessage = "Reading your account for " + req.Weight.ToLowerInvariant() + " armor...";
-                _api.Token = Subtoken();
                 var cache = StaticCache.Load(_cachePath, DateTime.UtcNow);
-                var snap = await new AccountReader(_api, cache).ReadAsync(req);
+                var snap = await new AccountReader(Gw2ApiManager.Gw2ApiClient, cache).ReadAsync(req);
+                if (_unloaded) return;
                 cache.Save();
 
                 TrackerModel model;
@@ -421,14 +439,24 @@ namespace ObsidianTracker
                 _lastRefreshUtc = DateTime.UtcNow;
                 // The weight changed while this ran: its model is for the old weight, and the rerun will read the new one.
                 if (gen != Volatile.Read(ref _weightGen)) return;
+                _pendingTimes = snap;
                 _pendingModel = model;
+            }
+            catch (UnauthorizedAccessException ex)
+            {
+                // Security software can block writes to the module folder; Blish tells the user how to allow it.
+                Logger.Warn(ex, "Could not save cache.json or state.json.");
+                Blish_HUD.Debug.Contingency.NotifyFileSaveAccessDenied(_statePath, "saving the tracker's progress");
+                _pendingMessage = "Could not save to the module folder: it is blocked (see the Blish HUD message).";
             }
             catch (Exception ex)
             {
                 // Warn, not Error: API outages must not reach Blish's error reporting.
-                Logger.Warn(ex, "Refresh failed.");
-                _pendingMessage = "Could not read the GW2 API. Try Refresh in a minute.";
-                if (_model != null) ScreenNotification.ShowNotification("Obsidian Armor Tracker: refresh failed, showing older data");
+                Logger.Warn(ex, "Update failed.");
+                _pendingMessage = ex is Gw2Sharp.WebApi.Exceptions.TooManyRequestsException
+                    ? "The GW2 API is busy. Try Update in a minute."
+                    : "Could not read the GW2 API. Try Update in a minute.";
+                if (_model != null) _pendingFailNotice = true;
             }
         }
 
@@ -441,24 +469,31 @@ namespace ObsidianTracker
                 _state.SetTick(_model.Day, taskId, value);
                 _model.Ticks = _state.TicksFor(_model.Day);
                 try { StateStore.Save(_statePath, _state); }
+                catch (UnauthorizedAccessException ex)
+                {
+                    Logger.Warn(ex, "Could not save state.json.");
+                    Blish_HUD.Debug.Contingency.NotifyFileSaveAccessDenied(_statePath, "saving the tracker's progress");
+                }
                 catch (Exception ex) { Logger.Warn(ex, "Could not save state.json."); }
             }
             _today.Show(_model, Today.Rows(_model));
         }
 
         /// <summary>
-        /// The subtoken Blish made for this module. It lives on the Gw2Sharp connection behind the V2 client, which
-        /// Gw2Sharp 1.7.4 does not expose publicly, so it is read by reflection.
+        /// Most account parts are read live on every update; a few the API renews only every few minutes, and Blish HUD keeps
+        /// those answers until then. The footer names the soonest one, the tooltip lists them all.
         /// </summary>
-        private string Subtoken()
+        private string RenewText(DateTime now) => _renewals.Count == 0 ? "" : "\n" + RenewLine(_renewals[0], now);
+
+        private string RenewTooltip(DateTime now) =>
+            _renewals.Count == 0 ? "Everything is read live on every update."
+                : "Read live on every update, except:\n" + string.Join("\n", _renewals.Select(r => RenewLine(r, now)));
+
+        private static string RenewLine(Renewal r, DateTime now)
         {
-            object v2 = Gw2ApiManager.Gw2ApiClient.V2;
-            for (var t = v2.GetType(); t != null; t = t.BaseType)
-            {
-                var p = t.GetProperty("Connection", BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.DeclaredOnly);
-                if (p?.GetValue(v2) is Gw2Sharp.IConnection c) return c.AccessToken;
-            }
-            throw new InvalidOperationException("Gw2Sharp connection not found; the module needs an update for this Blish HUD version.");
+            var left = r.NextUtc - now;
+            var next = left <= TimeSpan.Zero ? "new data is out" : left.TotalSeconds < 60 ? "next in less than a minute" : "next in about " + (int)Math.Ceiling(left.TotalMinutes) + " min";
+            return r.Name + ": the API renews it every " + Math.Max(1, (int)Math.Round(r.Every.TotalMinutes)) + " min, " + next;
         }
 
         private static string Ago(TimeSpan t) =>
@@ -466,6 +501,7 @@ namespace ObsidianTracker
 
         protected override void Unload()
         {
+            _unloaded = true;
             Gw2ApiManager.SubtokenUpdated -= OnSubtokenUpdated;
             if (_cornerIcon != null) _cornerIcon.Click -= OnCornerIconClick;
             if (_refresh != null) _refresh.Click -= OnRefreshClick;
@@ -480,7 +516,6 @@ namespace ObsidianTracker
             ItemUi.OpenGuide = key => { };
             _cornerIcon?.Dispose();
             _window?.Dispose();
-            _api?.Dispose();
         }
     }
 }

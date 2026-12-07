@@ -84,7 +84,9 @@ namespace ObsidianTracker.UI
                 var tp = new StandardButton { Parent = box, Text = "TP", Width = BtnW, BasicTooltipText = "Copies \"" + m.Name + "\" for the trading post search box" };
                 tp.Click += async (s, e) =>
                 {
-                    var ok = await ClipboardUtil.WindowsClipboardService.SetTextAsync(m.Name);
+                    var ok = false;
+                    try { ok = await ClipboardUtil.WindowsClipboardService.SetTextAsync(m.Name); }
+                    catch (Exception) { /* clipboard held by another program: reported below */ }
                     ScreenNotification.ShowNotification(ok ? "Copied " + m.Name + ": paste it in the trading post search" : "Could not copy the name");
                 };
             }
@@ -105,7 +107,9 @@ namespace ObsidianTracker.UI
         /// </summary>
         internal static async void ToChat(string code, string what)
         {
-            var ok = await ClipboardUtil.WindowsClipboardService.SetTextAsync(code);
+            var ok = false;
+            try { ok = await ClipboardUtil.WindowsClipboardService.SetTextAsync(code); }
+            catch (Exception) { /* clipboard held by another program: reported below */ }
             if (!ok) { ScreenNotification.ShowNotification("Could not copy the " + what); return; }
             if (GameService.GameIntegration.Gw2Instance.IsInGame && GameService.Gw2Mumble.UI.IsTextInputFocused)
             {

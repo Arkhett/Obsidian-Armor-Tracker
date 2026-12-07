@@ -2,7 +2,7 @@
 
 A [Blish HUD](https://blishhud.com) module for Guild Wars 2 that tracks your way to the **Obsidian legendary armor**: light, medium or heavy.
 
-It reads your account through Blish HUD's API access, so it needs an API key added in Blish HUD. It refreshes every 5 minutes while the window is open, or when you press Refresh.
+It reads your account through Blish HUD's API access, so it needs an API key added in Blish HUD. It updates every 5 minutes while the window is open, or when you press Update. The GW2 API renews account data only every few minutes, so new progress can take that long to show; the window says when the next renewal is.
 
 ## Screenshots
 

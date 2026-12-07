@@ -56,7 +56,7 @@ namespace ObsidianTracker.UI
                 CanScroll = true,
             };
 
-            // Columns inside a card: status | task + reward | next start | buttons (WP, Wiki, Done, Skip on one line).
+            // Columns inside a card: status | task + reward | next start | buttons (WP, Wiki, Done, Skip on one line; a task with more waypoints wraps to a second line).
             _rowW = _list.Width - ScrollW;
             _btnPanelW = 4 * BtnW + 3 * BtnGap;
             int free = _rowW - 2 * Inner - _btnPanelW - 3 * ColGap;
@@ -172,6 +172,7 @@ namespace ObsidianTracker.UI
             };
             AddWp(buttons, t.Wp, t.WpName);
             AddWp(buttons, t.Wp2, t.Wp2Name);
+            AddWp(buttons, t.Wp3, t.Wp3Name);
             if (!string.IsNullOrEmpty(t.Link)) Button(buttons, "Wiki", t.Link, () => OpenLink(t.Link));
 
             var tick = _model.Ticks != null && _model.Ticks.TryGetValue(t.Id, out var v) ? v : null;
