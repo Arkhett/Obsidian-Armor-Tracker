@@ -13,7 +13,8 @@ namespace ObsidianTracker.UI
     /// </summary>
     internal sealed class MaterialsView
     {
-        private static readonly string[] Groups = { "All", "Buy", "Farm", "Farm (time-gated)", "Craft" };
+        /// <summary>Filter buttons; History uses the same ones.</summary>
+        internal static readonly string[] Groups ={ "All", "Buy", "Farm", "Farm (time-gated)", "Craft" };
 
         private readonly FlowPanel _root;
         private readonly FlowPanel _summary;

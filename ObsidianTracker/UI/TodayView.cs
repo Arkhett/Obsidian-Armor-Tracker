@@ -11,7 +11,7 @@ namespace ObsidianTracker.UI
 {
     /// <summary>
     /// The Today tab: Daily and Weekly tasks as cards with a status pill, live next-start countdown coloured by how close it is
-    /// (green = on now, amber = within 30 min), waypoint to chat and Done/Skip ticks.
+    /// (green = on now, amber = within 30 min), a Notification ON/OFF toggle on timed tasks, waypoint to chat and Done/Skip ticks.
     /// Built on the UI thread from a finished <see cref="TrackerModel"/>; <see cref="Tick"/> only rewrites the countdowns.
     /// Each cell shows the short form; the long text (full status, reward, where/how) is in the tooltips.
     /// </summary>
@@ -24,6 +24,8 @@ namespace ObsidianTracker.UI
         private readonly Label _message;
         private readonly FlowPanel _list;
         private readonly Action<string, string> _onTick;
+        private readonly Func<string, bool> _notifyOn;
+        private readonly Action<string, bool> _onNotify;
         private readonly List<(TodayTask Task, Label Next)> _countdowns = new List<(TodayTask, Label)>();
         private readonly int _rowW, _statusW, _taskW, _nextW, _btnPanelW;
         private Badge _daily, _weekly, _nowBadge;
@@ -31,9 +33,13 @@ namespace ObsidianTracker.UI
         private List<TodayRow> _rows = new List<TodayRow>();
 
         /// <param name="onTick">Called with (task id, "Done" / "Skip" / null to clear) when a tick button is pressed.</param>
-        public TodayView(Container parent, Action<string, string> onTick)
+        /// <param name="notifyOn">Whether a task's notifications are on.</param>
+        /// <param name="onNotify">Called with (task id, new value) when a Notification toggle is pressed.</param>
+        public TodayView(Container parent, Action<string, string> onTick, Func<string, bool> notifyOn, Action<string, bool> onNotify)
         {
             _onTick = onTick;
+            _notifyOn = notifyOn;
+            _onNotify = onNotify;
             _root = new FlowPanel
             {
                 Parent = parent,
@@ -162,8 +168,10 @@ namespace ObsidianTracker.UI
             if (reward != "")
                 new Label { Parent = task, Width = _taskW, AutoSizeHeight = true, WrapText = true, Text = reward, Font = Theme.SmallFont, TextColor = done ? Theme.Muted : Theme.Accent, BasicTooltipText = tip };
 
-            var next = new Label { Parent = line, Width = _nextW, AutoSizeHeight = true, WrapText = true, Text = "", Font = Theme.BodyFont };
+            var nextCol = Column(line, _nextW);
+            var next = new Label { Parent = nextCol, Width = _nextW, AutoSizeHeight = true, WrapText = true, Text = "", Font = Theme.BodyFont };
             _countdowns.Add((t, next));
+            if (t.Schedule != null && t.Schedule.Count > 0) AddNotifyToggle(nextCol, t);
 
             var buttons = new FlowPanel
             {
@@ -195,6 +203,24 @@ namespace ObsidianTracker.UI
                     TextColor = s.Done ? Theme.Muted : Theme.Text,
                 };
             }
+        }
+
+        /// <summary>"Notification" + ON/OFF under the countdown of a timed task; ON shows an on-screen notice 5 min before each start and at the start.</summary>
+        private void AddNotifyToggle(Container parent, TodayTask t)
+        {
+            var on = _notifyOn(t.Id);
+            var row = new FlowPanel
+            {
+                Parent = parent, Width = _nextW, Height = 30,
+                FlowDirection = ControlFlowDirection.SingleLeftToRight, ControlPadding = new Vector2(6, 0),
+            };
+            new Label { Parent = row, Text = "Notification", AutoSizeWidth = true, Height = 30, VerticalAlignment = VerticalAlignment.Middle, Font = Theme.SmallFont, TextColor = Theme.Muted };
+            var b = new StandardButton
+            {
+                Parent = row, Text = on ? "ON" : "OFF", Width = 56,
+                BasicTooltipText = "On-screen notice 5 minutes before " + t.Task + " starts, and again when it starts",
+            };
+            b.Click += (s, e) => _onNotify(t.Id, !on);
         }
 
         private static FlowPanel Column(Container parent, int width) => new FlowPanel

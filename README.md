@@ -21,6 +21,7 @@ It reads your account through Blish HUD's API access, so it needs an API key add
 - **Materials**: have / need for every material, trading post prices and the gold still needed against your wallet. Hover an item for its count in each bag, bank or storage; click its icon to put its link in chat.
 - **Pieces**: the six pieces in craft order with the parts still missing.
 - **Map Gifts**: gifts per map, spare currency, lantern progress, vendor access and the next step.
+- **History**: one entry per day you play, with today updating live: progress towards the full set, each piece, your wallet and every material with its change since the day before, filtered by group. The top line shows the set progress gained since yesterday.
 - **Guides**: 16 short guides in four groups (Start here, Time-gated, Currencies, Materials) covering the armor itself, Provisioner Tokens, map currencies and gifts, Mystic Clovers, coins and laurels, rift essences and other materials, with annotated maps, vendor lists, waypoint buttons and links to the full guides.
 
 ## Install

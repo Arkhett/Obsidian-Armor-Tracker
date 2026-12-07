@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.1.2
+
+**New**
+- **History** tab, above Guides: one entry per day you play, with today updating live. Each day shows progress towards the full set, each piece, your wallet, and every material with how many you had, the change since the day before and the total needed. Filter the materials by Buy, Farm or Farm (time-gated).
+- At the top right of the History tab: **Progress towards full set since yesterday**. Hover it to see how it is counted.
+- Days are recorded from this version on and stay on this PC only.
+- Today tab: timed tasks (metas, convergences and other scheduled events) have a **Notification ON/OFF** toggle under their countdown. When ON, an on-screen notice appears 5 minutes before each start and again when it starts, also with the tracker window closed. The choice is saved.
+
+**Changed**
+- Under the Update button, a new line says that map and meta chests renew only once an hour, so the Today tab can take a while to show metas as done. Rewards still show on the next update.
+
 ## 0.1.1
 
 **Changed**

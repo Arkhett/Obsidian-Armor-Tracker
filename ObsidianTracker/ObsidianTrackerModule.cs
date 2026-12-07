@@ -53,9 +53,10 @@ namespace ObsidianTracker
         private MaterialsView _materials;
         private PiecesView _pieces;
         private MapGiftsView _mapGifts;
+        private HistoryView _history;
         private GuidesView _guides;
-        private static readonly string[] TabNames = { "Today", "Timegate Plan", "Materials", "Pieces", "Map Gifts", "Guides" };
-        // Menu icons: item icons from the render service (Mystic Coin, Mystic Clover, Obsidian Shard, Amalgamated Gemstone, Gift of Exploration, Tome of Knowledge).
+        private static readonly string[] TabNames = { "Today", "Timegate Plan", "Materials", "Pieces", "Map Gifts", "History", "Guides" };
+        // Menu icons: item icons from the render service (Mystic Coin, Mystic Clover, Obsidian Shard, Amalgamated Gemstone, Gift of Exploration, Coarse Book Cover, Tome of Knowledge).
         private static readonly string[] TabIcons =
         {
             "https://render.guildwars2.com/file/AB0317DF5B0E1BA47436A5420248660765154C08/62864.png",
@@ -63,13 +64,14 @@ namespace ObsidianTracker
             "https://render.guildwars2.com/file/AE16FCC326D80A3906B17B6A75E8A91980BE4670/434362.png",
             "https://render.guildwars2.com/file/35BC2D35511C806348730A5E63152B2E260D4A5C/919363.png",
             "https://render.guildwars2.com/file/B0051EB5FF730C9EF7C2A3781D3F9B732D4D1A55/455857.png",
+            "https://render.guildwars2.com/file/D90CB863E7F4E4BCD458DE0575CC5745570F9D04/1201865.png",
             "https://render.guildwars2.com/file/1932B731E2F70F2F1E3D453A4B7C26B24CF647C0/603246.png",
         };
-        private const int NavW = 230, NavGap = 12, FooterH = 164, TitleH = 44;
+        private const int NavW = 230, NavGap = 12, FooterH = 210, TitleH = 44;
         private readonly List<MenuItem> _menuItems = new List<MenuItem>();
         private readonly List<Panel> _tabPanels = new List<Panel>();
-        // Tabs 0-4 show account data for the picked weight; each has a body and a note shown instead while there is no model.
-        private const int AccountTabs = 5;
+        // Tabs 0-5 show account data for the picked weight; each has a body and a note shown instead while there is no model.
+        private const int AccountTabs = 6;
         private readonly List<Panel> _bodies = new List<Panel>();
         private readonly List<Label> _notes = new List<Label>();
         private Label _resets, _updated;
@@ -83,6 +85,7 @@ namespace ObsidianTracker
         private TrackerState _state;
         // Guards _state: refreshes write it on a worker thread, ticks on the UI thread.
         private readonly object _stateLock = new object();
+        private readonly EventNotifier _notifier = new EventNotifier();
 
         private int _refreshing;
         private DateTime _lastRefreshUtc = DateTime.MinValue, _lastSecond = DateTime.MinValue;
@@ -210,6 +213,7 @@ namespace ObsidianTracker
             _materials.Show(model);
             _pieces.Show(model);
             _mapGifts.Show(model);
+            _history.Show(model);
         }
 
         protected override Task LoadAsync()
@@ -257,12 +261,13 @@ namespace ObsidianTracker
                     TextColor = Theme.Text, Visible = false, Text = ""
                 });
             }
-            _today = new TodayView(bodies[0], OnTick);
+            _today = new TodayView(bodies[0], OnTick, NotifyOn, OnNotify);
             _timegates = new TimegateView(bodies[1]);
             _materials = new MaterialsView(bodies[2]);
             _pieces = new PiecesView(bodies[3]);
             _mapGifts = new MapGiftsView(bodies[4]);
-            _guides = new GuidesView(bodies[5], guideBook, path => ContentsManager.GetTexture(path));
+            _history = new HistoryView(bodies[5]);
+            _guides = new GuidesView(bodies[6], guideBook, path => ContentsManager.GetTexture(path));
             ItemUi.HasGuide = key => guideBook?.ForMaterial(key, out _) != null;
             ItemUi.OpenGuide = key => OpenGuide(guideBook, key);
             SelectTab(0);
@@ -365,6 +370,7 @@ namespace ObsidianTracker
             if ((now - _lastSecond).TotalSeconds < 1) return;
             _lastSecond = now;
             _today.Tick(now);
+            _notifier.Tick(_req?.Today, NotifyOn, now);
             TickNav(now);
 
             // After the daily reset the model's day is stale until a refresh succeeds; retry once a minute, not every second.
@@ -468,22 +474,52 @@ namespace ObsidianTracker
             {
                 _state.SetTick(_model.Day, taskId, value);
                 _model.Ticks = _state.TicksFor(_model.Day);
-                try { StateStore.Save(_statePath, _state); }
-                catch (UnauthorizedAccessException ex)
-                {
-                    Logger.Warn(ex, "Could not save state.json.");
-                    Blish_HUD.Debug.Contingency.NotifyFileSaveAccessDenied(_statePath, "saving the tracker's progress");
-                }
-                catch (Exception ex) { Logger.Warn(ex, "Could not save state.json."); }
+                SaveState();
             }
             _today.Show(_model, Today.Rows(_model));
+        }
+
+        /// <summary>Notification ON/OFF pressed: store it and redraw; <see cref="EventNotifier"/> reads it on the next second.</summary>
+        private void OnNotify(string taskId, bool on)
+        {
+            lock (_stateLock)
+            {
+                _state.SetNotify(taskId, on);
+                SaveState();
+            }
+            if (_model != null) _today.Show(_model, Today.Rows(_model));
+        }
+
+        // Read on the UI thread without the lock: only the UI thread changes Notify.
+        private bool NotifyOn(string taskId) => _state?.Notify != null && _state.Notify.Contains(taskId);
+
+        /// <summary>Saves state.json; call under <see cref="_stateLock"/>.</summary>
+        private void SaveState()
+        {
+            try { StateStore.Save(_statePath, _state); }
+            catch (UnauthorizedAccessException ex)
+            {
+                Logger.Warn(ex, "Could not save state.json.");
+                Blish_HUD.Debug.Contingency.NotifyFileSaveAccessDenied(_statePath, "saving the tracker's progress");
+            }
+            catch (Exception ex) { Logger.Warn(ex, "Could not save state.json."); }
         }
 
         /// <summary>
         /// Most account parts are read live on every update; a few the API renews only every few minutes, and Blish HUD keeps
         /// those answers until then. The footer names the soonest one, the tooltip lists them all.
         /// </summary>
-        private string RenewText(DateTime now) => _renewals.Count == 0 ? "" : "\n" + RenewLine(_renewals[0], now);
+        private string RenewText(DateTime now)
+        {
+            if (_renewals.Count == 0) return "";
+            var text = "\n" + RenewLine(_renewals[0], now);
+            // Meta tasks on Today are done once their chest is in the map chests list, which the API renews far less often.
+            var chests = _renewals.FirstOrDefault(r => r.Name.Contains("Map chests"));
+            if (chests != null && chests != _renewals[0])
+                text += "\nMap and meta chests renew every " + Math.Max(1, (int)Math.Round(chests.Every.TotalMinutes)) +
+                        " min, so Today can take a while to show them as done";
+            return text;
+        }
 
         private string RenewTooltip(DateTime now) =>
             _renewals.Count == 0 ? "Everything is read live on every update."
@@ -511,6 +547,7 @@ namespace ObsidianTracker
             _materials?.Dispose();
             _pieces?.Dispose();
             _mapGifts?.Dispose();
+            _history?.Dispose();
             _guides?.Dispose();
             ItemUi.HasGuide = key => false;   // static hooks: drop this instance's window
             ItemUi.OpenGuide = key => { };

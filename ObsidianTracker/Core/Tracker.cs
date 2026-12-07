@@ -57,6 +57,8 @@ namespace ObsidianTracker.Core
         /// <summary>Counts of the items and currencies that "since reset" tasks watch, keyed "item:ID" / "wallet:ID".</summary>
         public Dictionary<string, long> Snapshot = new Dictionary<string, long>();
         public int AstralWardTrained, HeartOfObscureTrained;
+        /// <summary>This weight's day snapshots, newest first; the first is today's (this update).</summary>
+        public List<DaySnapshot> Days = new List<DaySnapshot>();
     }
 
     public static class Tracker
@@ -143,9 +145,12 @@ namespace ObsidianTracker.Core
             M.Snapshot = Snapshot(acc, req);
             state.Record(M.Day, M.Snapshot, M.Mats, Text.Gold(acc.Wallet.Get(1)), nowUtc);
             M.Ticks = state.TicksFor(M.Day);
-
             M.AstralWardTrained = acc.Masteries.TryGetValue(37, out var aw) ? aw + 1 : 0;
             M.HeartOfObscureTrained = acc.Masteries.TryGetValue(38, out var hoo) ? hoo + 1 : 0;
+
+            // day snapshot for the History tab; the model keeps its own list, so the UI never reads the state while an update writes it
+            state.RecordDay(History.Snapshot(M));
+            M.Days = History.Days(state.Daily, req.Weight);
             return M;
         }
 
