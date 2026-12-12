@@ -1,0 +1,29 @@
+﻿{
+  "name": "Legendary Legend of Legendary Armors",
+  "version": "0.3.0",
+  "namespace": "arkhett.obsidiantracker",
+  "package": "LLLA.dll",
+  "manifest_version": 1,
+
+  "description": "Tracks your path to a legendary armor set (Obsidian, Perfected Envoy, Ardent Glorious, Triumphant Hero's): dailies, timegates, materials, pieces and guides.",
+  "dependencies": {
+    "bh.blishhud": ">=1.3.0"
+  },
+  "url": "https://github.com/Arkhett/LLLA-Legendary-Legend-of-Legendary-Armors",
+  "contributors": [
+    { "name": "Arkhett" }
+  ],
+
+  "directories": [ "llla" ],
+  "enable_without_gw2": false,
+
+  "api_permissions": {
+    "account":     { "optional": false, "details": "Map chests, masteries and legendary armory." },
+    "inventories": { "optional": false, "details": "Counts materials in your bank, material storage and shared slots." },
+    "characters":  { "optional": false, "details": "Counts materials in character bags and reads crafting levels." },
+    "progression": { "optional": false, "details": "Reads the achievements and masteries the armor needs." },
+    "unlocks":     { "optional": false, "details": "Reads your legendary armory to see which pieces are done." },
+    "wallet":      { "optional": false, "details": "Reads the currencies the recipes use." },
+    "pvp":         { "optional": true,  "details": "Ardent Glorious only: shows your ranked league pips." }
+  }
+}

@@ -1,0 +1,544 @@
+{
+ "_about": "Crafting and Mystic Forge recipes for the Obsidian armor materials, by item id. Compiled from public game data (GW2 API and wiki).",
+ "items": {
+  "19663": "Bottle of Elonian Wine",
+  "19675": "Mystic Clover",
+  "19721": "Glob of Ectoplasm",
+  "19925": "Obsidian Shard",
+  "19976": "Mystic Coin",
+  "20796": "Philosopher's Stone",
+  "20799": "Mystic Crystal",
+  "24274": "Pile of Radiant Dust",
+  "24275": "Pile of Luminous Dust",
+  "24276": "Pile of Incandescent Dust",
+  "24277": "Pile of Crystalline Dust",
+  "24331": "Pile of Soiled Essence",
+  "24332": "Pile of Foul Essence",
+  "24333": "Pile of Filthy Essence",
+  "24334": "Pile of Vile Essence",
+  "24335": "Pile of Putrid Essence",
+  "39090": "Mini Risen Priest of Balthazar",
+  "39125": "Mystic Binding Agent",
+  "45175": "Fine Essence of Luck",
+  "45176": "Masterwork Essence of Luck",
+  "45177": "Rare Essence of Luck",
+  "45178": "Exotic Essence of Luck",
+  "46730": "Bloodstone Brick",
+  "46731": "Pile of Bloodstone Dust",
+  "46732": "Dragonite Ingot",
+  "46733": "Dragonite Ore",
+  "46734": "Empyreal Star",
+  "46735": "Empyreal Fragment",
+  "46747": "Thermocatalytic Reagent",
+  "46752": "Augur's Stone",
+  "49523": "Lesser Vision Crystal",
+  "71994": "Ball of Dark Energy",
+  "73248": "Stabilizing Matrix",
+  "99964": "Pouch of Stardust",
+  "100055": "Rare Rift Essence",
+  "100078": "Fine Rift Essence",
+  "100098": "Clot of Congealed Screams",
+  "100267": "Case of Captured Lightning",
+  "100414": "Masterwork Rift Essence",
+  "100544": "Gift of Skywatch Archipelago",
+  "100798": "Gift of Amnytas",
+  "100930": "Amalgamated Rift Essence",
+  "101595": "Gift of Inner Nayos"
+ },
+ "recipes": [
+  {
+   "out": 100930,
+   "source": "Crafting",
+   "disciplines": "armorsmith, chef, artificer, huntsman, jeweler, leatherworker, tailor, weaponsmith, scribe",
+   "rating": 400,
+   "qty": 1,
+   "upper": 0,
+   "sheet": "Recipe: Amalgamated Rift Essence",
+   "ings": [
+    [
+     100078,
+     250
+    ],
+    [
+     100414,
+     100
+    ],
+    [
+     100055,
+     50
+    ],
+    [
+     19721,
+     50
+    ]
+   ]
+  },
+  {
+   "out": 45178,
+   "source": "Crafting",
+   "disciplines": "artificer",
+   "rating": 0,
+   "qty": 1,
+   "upper": 0,
+   "sheet": "",
+   "ings": [
+    [
+     45177,
+     2
+    ]
+   ]
+  },
+  {
+   "out": 19675,
+   "source": "Mystic Forge",
+   "disciplines": "",
+   "rating": 0,
+   "qty": 1,
+   "upper": 0,
+   "chance": 0.31,
+   "sheet": "",
+   "ings": [
+    [
+     19925,
+     1
+    ],
+    [
+     19976,
+     1
+    ],
+    [
+     19721,
+     1
+    ],
+    [
+     20796,
+     6
+    ]
+   ]
+  },
+  {
+   "out": 19675,
+   "source": "Mystic Forge",
+   "disciplines": "",
+   "rating": 0,
+   "qty": 10,
+   "upper": 0,
+   "chance": 0.31,
+   "sheet": "",
+   "ings": [
+    [
+     19925,
+     10
+    ],
+    [
+     19976,
+     10
+    ],
+    [
+     19721,
+     10
+    ],
+    [
+     20799,
+     10
+    ]
+   ]
+  },
+  {
+   "out": 19925,
+   "source": "Mystic Forge",
+   "disciplines": "",
+   "rating": 0,
+   "qty": 3,
+   "upper": 15,
+   "sheet": "",
+   "ings": [
+    [
+     19925,
+     1
+    ],
+    [
+     19976,
+     1
+    ],
+    [
+     24335,
+     1
+    ],
+    [
+     39090,
+     1
+    ]
+   ]
+  },
+  {
+   "out": 49523,
+   "source": "Crafting",
+   "disciplines": "armorsmith, leatherworker, tailor",
+   "rating": 500,
+   "qty": 1,
+   "upper": 0,
+   "sheet": "",
+   "ings": [
+    [
+     46730,
+     2
+    ],
+    [
+     46732,
+     2
+    ],
+    [
+     46734,
+     2
+    ],
+    [
+     46752,
+     1
+    ]
+   ]
+  },
+  {
+   "out": 45177,
+   "source": "Crafting",
+   "disciplines": "artificer",
+   "rating": 0,
+   "qty": 1,
+   "upper": 0,
+   "sheet": "",
+   "ings": [
+    [
+     45176,
+     2
+    ]
+   ]
+  },
+  {
+   "out": 24335,
+   "source": "Mystic Forge",
+   "disciplines": "",
+   "rating": 0,
+   "qty": 1,
+   "upper": 0,
+   "sheet": "",
+   "ings": [
+    [
+     24334,
+     2
+    ],
+    [
+     19663,
+     1
+    ],
+    [
+     24277,
+     1
+    ],
+    [
+     20799,
+     1
+    ]
+   ]
+  },
+  {
+   "out": 24335,
+   "source": "Mystic Forge",
+   "disciplines": "",
+   "rating": 0,
+   "qty": 1,
+   "upper": 0,
+   "sheet": "",
+   "ings": [
+    [
+     24334,
+     2
+    ],
+    [
+     39125,
+     1
+    ],
+    [
+     24277,
+     1
+    ],
+    [
+     20799,
+     1
+    ]
+   ]
+  },
+  {
+   "out": 46730,
+   "source": "Crafting",
+   "disciplines": "Armorsmith, Artificer, Huntsman, Leatherworker, Tailor, Weaponsmith",
+   "rating": 450,
+   "qty": 1,
+   "upper": 0,
+   "sheet": "",
+   "ings": [
+    [
+     46731,
+     100
+    ],
+    [
+     19925,
+     2
+    ],
+    [
+     46747,
+     10
+    ]
+   ]
+  },
+  {
+   "out": 46732,
+   "source": "Crafting",
+   "disciplines": "Armorsmith, Artificer, Huntsman, Leatherworker, Tailor, Weaponsmith",
+   "rating": 450,
+   "qty": 1,
+   "upper": 0,
+   "sheet": "",
+   "ings": [
+    [
+     46733,
+     100
+    ],
+    [
+     19925,
+     2
+    ],
+    [
+     46747,
+     10
+    ]
+   ]
+  },
+  {
+   "out": 46734,
+   "source": "Crafting",
+   "disciplines": "Armorsmith, Artificer, Huntsman, Leatherworker, Tailor, Weaponsmith",
+   "rating": 450,
+   "qty": 1,
+   "upper": 0,
+   "sheet": "",
+   "ings": [
+    [
+     46735,
+     100
+    ],
+    [
+     19925,
+     2
+    ],
+    [
+     46747,
+     10
+    ]
+   ]
+  },
+  {
+   "out": 45176,
+   "source": "Crafting",
+   "disciplines": "artificer",
+   "rating": 0,
+   "qty": 1,
+   "upper": 0,
+   "sheet": "",
+   "ings": [
+    [
+     45175,
+     5
+    ]
+   ]
+  },
+  {
+   "out": 24334,
+   "source": "Mystic Forge",
+   "disciplines": "",
+   "rating": 0,
+   "qty": 1,
+   "upper": 0,
+   "sheet": "",
+   "ings": [
+    [
+     24333,
+     2
+    ],
+    [
+     19663,
+     1
+    ],
+    [
+     24276,
+     1
+    ],
+    [
+     20799,
+     1
+    ]
+   ]
+  },
+  {
+   "out": 24334,
+   "source": "Mystic Forge",
+   "disciplines": "",
+   "rating": 0,
+   "qty": 2,
+   "upper": 0,
+   "sheet": "",
+   "ings": [
+    [
+     24333,
+     4
+    ],
+    [
+     39125,
+     1
+    ],
+    [
+     24276,
+     1
+    ],
+    [
+     20799,
+     1
+    ]
+   ]
+  },
+  {
+   "out": 46731,
+   "source": "Mystic Forge",
+   "disciplines": "",
+   "rating": 0,
+   "qty": 100,
+   "upper": 0,
+   "sheet": "",
+   "ings": [
+    [
+     46730,
+     1
+    ],
+    [
+     46731,
+     1
+    ],
+    [
+     45175,
+     1
+    ],
+    [
+     19976,
+     1
+    ]
+   ]
+  },
+  {
+   "out": 24333,
+   "source": "Mystic Forge",
+   "disciplines": "",
+   "rating": 0,
+   "qty": 1,
+   "upper": 0,
+   "sheet": "",
+   "ings": [
+    [
+     24332,
+     2
+    ],
+    [
+     19663,
+     1
+    ],
+    [
+     24275,
+     1
+    ],
+    [
+     20799,
+     1
+    ]
+   ]
+  },
+  {
+   "out": 24333,
+   "source": "Mystic Forge",
+   "disciplines": "",
+   "rating": 0,
+   "qty": 3,
+   "upper": 0,
+   "sheet": "",
+   "ings": [
+    [
+     24332,
+     6
+    ],
+    [
+     39125,
+     1
+    ],
+    [
+     24275,
+     1
+    ],
+    [
+     20799,
+     1
+    ]
+   ]
+  },
+  {
+   "out": 24332,
+   "source": "Mystic Forge",
+   "disciplines": "",
+   "rating": 0,
+   "qty": 1,
+   "upper": 0,
+   "sheet": "",
+   "ings": [
+    [
+     24331,
+     2
+    ],
+    [
+     19663,
+     1
+    ],
+    [
+     24274,
+     1
+    ],
+    [
+     20799,
+     1
+    ]
+   ]
+  },
+  {
+   "out": 24332,
+   "source": "Mystic Forge",
+   "disciplines": "",
+   "rating": 0,
+   "qty": 4,
+   "upper": 0,
+   "sheet": "",
+   "ings": [
+    [
+     24331,
+     8
+    ],
+    [
+     39125,
+     1
+    ],
+    [
+     24274,
+     1
+    ],
+    [
+     20799,
+     1
+    ]
+   ]
+  }
+ ]
+}

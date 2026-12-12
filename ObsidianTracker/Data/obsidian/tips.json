@@ -1,0 +1,4 @@
+﻿[
+  { "id": "extractor", "kind": "tip", "when": "extractorUp",
+    "text": "Extractor buff until about {until} (6 h after your last convergence): the bonus chest from a motivation holds 30-50 essences instead of 17-32, a good time for the weekly rifts." }
+]

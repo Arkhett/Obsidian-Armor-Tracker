@@ -1,0 +1,2341 @@
+{
+ "_about": "Guides for the Triumphant Hero's armor set. The text is our own summary of the linked sources; items are listed by id and their names, icons and details come from shared/items.json. Topics shared by every set live in shared/guides.json, and a set topic with the same id wins.",
+ "notice": "Guide text: our own summaries; open the sources for the full guides. Maps and icons: official Guild Wars 2 map tiles and API icons, markers drawn by this module.\nAll information comes from the wiki, the official API, the guides and the patch notes. Some of it might not be exactly precise, because the community keeps most of this data up to date.\n© ArenaNet LLC. All rights reserved. NCSOFT, ArenaNet, Guild Wars, Guild Wars 2, GW2, Heart of Thorns, Path of Fire, End of Dragons, Secrets of the Obscure, Janthir Wilds, Visions of Eternity, and all associated logos, designs, and composite marks are trademarks or registered trademarks of NCSOFT Corporation. All other trademarks are the property of their respective owners.",
+ "topics": [
+  {
+   "id": "overview",
+   "title": "Start here: Triumphant Hero's",
+   "group": "Start here",
+   "summary": "Triumphant Hero's is the legendary armor you earn in World vs. World (WvW). It has six pieces (helm, shoulders, coat, gloves, leggings and boots) in each of three weights. Each legendary piece is made in the Mystic Forge from one ascended Hero's piece and three War gifts. The slow part is the Skirmish Claim Tickets, which you earn week by week.",
+   "items": [
+    {
+     "id": 82746
+    },
+    {
+     "id": 84168
+    },
+    {
+     "id": 83259
+    },
+    {
+     "id": 26,
+     "kind": "currency"
+    },
+    {
+     "id": 81476
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Legendary armor",
+     "url": "https://wiki.guildwars2.com/wiki/Legendary_armor"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Triumphant Hero's armor",
+     "url": "https://wiki.guildwars2.com/wiki/Triumphant_Hero's_armor"
+    },
+    {
+     "site": "GuildJen",
+     "title": "WvW Legendary Armor Guide",
+     "updated": "2026-05-28",
+     "url": "https://guildjen.com/wvw-legendary-armor-guide/"
+    },
+    {
+     "site": "MetaBattle",
+     "title": "How to make WvW Legendary Armor",
+     "updated": "2025-10-14",
+     "url": "https://metabattle.com/wiki/Guide:How_to_make_WvW_Legendary_Armor"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "The path",
+     "sections": [
+      {
+       "title": "The path in 5 steps",
+       "steps": [
+        "Own Heart of Thorns, an expansion. Without it you cannot buy the Legendary War Insight or the certificates.",
+        "Raise one crafting profession to level 500. You need it to make the Cube of Stabilized Dark Energy.",
+        "Start the Triumphant Armor reward track in the WvW panel. It gives you the first exotic Triumphant piece, which unlocks the Hero's piece of the same slot.",
+        "Play the skirmish track every week. It gives most of your Skirmish Claim Tickets, and a week you do not play is lost.",
+        "Buy the ascended Hero's pieces, make the three War gifts for each piece, and combine everything in the Mystic Forge."
+       ],
+       "items": [
+        {
+         "id": 26,
+         "kind": "currency"
+        },
+        {
+         "id": 73137
+        }
+       ]
+      },
+      {
+       "title": "What you need per piece",
+       "text": "One legendary piece needs one ascended Triumphant Hero's piece of the same slot and weight, plus one Gift of War Prosperity, one Gift of War Prowess and one Gift of War Dedication. You buy the Hero's pieces for tickets from the Mercenary in Armistice Bastion, or from the Skirmish Supervisor in the spawn areas. You make the gifts in the Mystic Forge. The Gift of War Prosperity, Gift of War Prowess and Gift of War Dedication guides explain each gift.",
+       "items": [
+        {
+         "id": 82746
+        },
+        {
+         "id": 84168
+        },
+        {
+         "id": 83259
+        }
+       ]
+      },
+      {
+       "title": "What you need per weight",
+       "text": "For all six pieces of one weight you need 7,880 Skirmish Claim Tickets (1,310 for the Hero's pieces and 6,570 for the six Legendary War Insights), 3,000 Memories of Battle, 3,000 Badges of Honor, 1,500 Testimonies of Castoran Heroics and 6 Gifts of Battle. The Hero's pieces also cost about 13 gold and 20 Grandmaster Marks.",
+       "items": [
+        {
+         "id": 26,
+         "kind": "currency"
+        },
+        {
+         "id": 71581
+        },
+        {
+         "id": 15,
+         "kind": "currency"
+        },
+        {
+         "id": 82,
+         "kind": "currency"
+        },
+        {
+         "id": 19678
+        }
+       ]
+      },
+      {
+       "title": "How long it takes",
+       "text": "At about 400 tickets a week, one weight takes about 20 weeks. The other parts come faster or can be bought, so tickets set the pace. See the Skirmish track and weekly tickets guide and the Weekly achievements, match and skirmish rewards guide."
+      }
+     ]
+    },
+    {
+     "title": "Recipe",
+     "sections": [
+      {
+       "title": "One piece, three levels",
+       "text": "A legendary piece comes from one ascended Hero's piece and three gifts. Each gift is made from its own parts, shown in the diagram. The Gift of War Prosperity, Gift of War Prowess and Gift of War Dedication guides list every part.",
+       "image": "guides/triumphant/diag_recipe_tree.png",
+       "image_note": "The counts are for one legendary piece.",
+       "items": [
+        {
+         "id": 82746
+        },
+        {
+         "id": 84168
+        },
+        {
+         "id": 83259
+        }
+       ]
+      },
+      {
+       "title": "Per weight (6 pieces)",
+       "text": "For one weight (six pieces) you need: 6 of each gift, 6 Gifts of Battle, 90 Mystic Clovers, 6 Gifts of Condensed Might, 6 Gifts of Condensed Magic, 6 Legendary War Insights (6,570 tickets), 6 Eldritch Scrolls, 300 Obsidian Shards, 6 Cubes of Stabilized Dark Energy, 6 Certificates of Honor (3,000 Badges), 6 Certificates of Heroics (1,500 Castoran Heroics) and 6 Globs of Condensed Spirit Energy (600 Spirit Shards). The Dedication gifts also use 1,500 Memories of Battle.",
+       "collapsed": true,
+       "items": [
+        {
+         "id": 19675
+        },
+        {
+         "id": 23,
+         "kind": "currency"
+        }
+       ]
+      },
+      {
+       "title": "Mistforged is optional",
+       "text": "Mistforged pieces only change the look. See the Triumphant, Hero's and Mistforged pieces guide."
+      }
+     ]
+    }
+   ],
+   "menu": "Start here"
+  },
+  {
+   "id": "wvw_start",
+   "title": "WvW for newcomers",
+   "group": "Start here",
+   "summary": "World vs. World (WvW) is the large-scale PvP mode, where teams fight over camps, towers and keeps on big maps. You earn the Triumphant armor there, so this guide explains how to get in, what to buy first and where to read more.",
+   "items": [
+    {
+     "id": 26,
+     "kind": "currency"
+    }
+   ],
+   "links": [
+    {
+     "site": "GuildJen",
+     "title": "Beginner's Guide to WvW",
+     "updated": "2026-05-29",
+     "url": "https://guildjen.com/beginners-guide-to-guild-wars-2-world-vs-world/"
+    },
+    {
+     "site": "Hardstuck",
+     "title": "Introduction to WvW",
+     "url": "https://hardstuck.gg/gw2/guides/wvw/introduction-to-world-vs-world-wvw/"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "World versus World",
+     "url": "https://wiki.guildwars2.com/wiki/World_versus_World"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Armistice Bastion",
+     "url": "https://wiki.guildwars2.com/wiki/Armistice_Bastion"
+    },
+    {
+     "site": "Snow Crows",
+     "title": "WvW builds",
+     "url": "https://snowcrows.com/en/builds/wvw"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Getting in",
+     "sections": [
+      {
+       "title": "Armistice Bastion",
+       "text": "The Bastion is the WvW hub. It has vendors, the Mystic Forge and portals to every map. You need an Armistice Bastion Pass from the gem store to enter. Without one, the same vendors stand in your team's spawn area on every WvW map. Waypoint chat links do not work from inside the Bastion, so use the portals.",
+       "image": "guides/triumphant/bastion_overview.jpg",
+       "image_note": "1 is the Mist Portals, 2 is the Gladiator Pits and 3 is the Lounge Atrium.",
+       "map_image": {
+        "file": "guides/triumphant/bastion_overview.jpg",
+        "map": 1315,
+        "bounds": "rect",
+        "rect": [
+         14300,
+         8850,
+         15200,
+         9750
+        ],
+        "labels": true
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Mist Portals"
+        },
+        {
+         "n": 2,
+         "name": "Gladiator Pits"
+        },
+        {
+         "n": 3,
+         "name": "Lounge Atrium"
+        }
+       ]
+      },
+      {
+       "title": "Maps and your team",
+       "text": "Your team has a colour: red, blue or green. The Eternal Battlegrounds (EBG) is the middle map, shared by all three teams. Each team also has a home borderland in its own colour, and the other two borderlands belong to the other teams. In the Bastion, the Eternal Battlegrounds gate leads to the Eternal Battlegrounds, and the Mist Gates lead to the borderlands."
+      },
+      {
+       "title": "Borderland maps change",
+       "text": "The borderland maps can change. Open the WvW panel to see which ones are live. The Eternal Battlegrounds do not change."
+      },
+      {
+       "title": "Spawn areas",
+       "text": "Every WvW map has a spawn area with a waypoint, a Skirmish Supervisor, a Legendary Commander War Razor and a Heroics Notary. The Warclaw merchant is only in EBG and the borderlands. All three EBG spawns have the same layout. The picture shows the blue one at Blue World Hill. The red and green spawns look the same. The vendors stand close to the waypoint.",
+       "image": "guides/triumphant/ebg_spawn.jpg",
+       "image_note": "1 is Blue World Hill.",
+       "map_image": {
+        "file": "guides/triumphant/ebg_spawn.jpg",
+        "map": 38,
+        "bounds": "rect",
+        "rect": [
+         11590,
+         15470,
+         12190,
+         15830
+        ],
+        "labels": true,
+        "route": false
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Blue World Hill"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "First week",
+     "sections": [
+      {
+       "title": "What the guides agree on",
+       "text": "Follow a commander tag. Click the tag on the map to join the squad, and stay close. If no tag is nearby, stay in your home borderland. Keep your participation up by taking camps, killing players and defending towers, because the bar drops when you stand idle. Carry supply and spend it on repairs when asked."
+      },
+      {
+       "title": "Participation and pips",
+       "text": "Camps give supply and keep your participation up, and taking them from the enemy is a good job for a newcomer. The skirmish track needs participation tier 3 or higher. See the Skirmish track and weekly tickets guide."
+      },
+      {
+       "title": "What to buy first",
+       "text": "WvW abilities cost points from your WvW rank. Buy them in this order:",
+       "steps": [
+        "Warclaw mount, 1 point. The guides call it a must.",
+        "War Gliding, 3 points. It works in territory your world owns.",
+        "Provisions Master (the portable provisioner, then traps at rank 3 and food at rank 6) and Supply Capacity.",
+        "Defense Against Guards and Guard Killer.",
+        "Siege Bunker."
+       ]
+      },
+      {
+       "title": "Warclaw",
+       "text": "You can also unlock the Warclaw through the first chapter of the Janthir Wilds story. The Guildrider Warclaw Skin reward track gives 50 Memories of Battle.",
+       "items": [
+        {
+         "id": 71581
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Builds and guides",
+     "sections": [
+      {
+       "title": "Builds",
+       "text": "Pick a build labelled easy or for beginners, not a PvE build. The Snow Crows WvW builds guide (button above) lists WvW builds by profession. The GuildJen Beginner's Guide to WvW (button above) also links builds.",
+       "collapsed": false
+      },
+      {
+       "title": "Roles",
+       "text": "You can follow the zerg (the big squad), join a small group, or scout alone by flipping camps, killing sentries and reporting in chat. Roaming alone is hard for a beginner, so start with the commander tag."
+      },
+      {
+       "title": "More reading",
+       "text": "The GuildJen Beginner's Guide to WvW (button above) covers squads, abilities and participation. The Hardstuck Introduction to WvW guide (button above) covers the Warclaw and the skirmish chests. Some of its Heroics details are old. For the armor itself, start with the Start here: Triumphant Hero's guide."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "precursors",
+   "title": "Triumphant, Hero's and Mistforged pieces",
+   "group": "Start here",
+   "summary": "The precursor of each legendary piece is an ascended Triumphant Hero's piece, or optionally a Mistforged one. First you earn the matching exotic Triumphant piece from a reward track. Then you buy the precursor with Skirmish Claim Tickets and Memories of Battle.",
+   "items": [
+    {
+     "id": 26,
+     "kind": "currency"
+    },
+    {
+     "id": 71581
+    },
+    {
+     "id": 81476
+    },
+    {
+     "id": 81487
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Triumphant Hero's armor",
+     "url": "https://wiki.guildwars2.com/wiki/Triumphant_Hero's_armor"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Mistforged Triumphant Hero's armor",
+     "url": "https://wiki.guildwars2.com/wiki/Mistforged_Triumphant_Hero's_armor"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Skirmish Supervisor",
+     "url": "https://wiki.guildwars2.com/wiki/Skirmish_Supervisor"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Triumphant Armor Reward Track",
+     "url": "https://wiki.guildwars2.com/wiki/Triumphant_Armor_Reward_Track"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "WvW Exclusives Reward Track",
+     "url": "https://wiki.guildwars2.com/wiki/WvW_Exclusives_Reward_Track"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Grandmaster Mark",
+     "url": "https://wiki.guildwars2.com/wiki/Grandmaster_Mark"
+    },
+    {
+     "site": "MetaBattle",
+     "title": "How to make WvW Legendary Armor",
+     "updated": "2025-10-14",
+     "url": "https://metabattle.com/wiki/Guide:How_to_make_WvW_Legendary_Armor"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "The chain",
+     "sections": [
+      {
+       "title": "Three steps",
+       "steps": [
+        "Earn an exotic Triumphant piece from a reward track. This unlocks the Hero's piece of the same slot.",
+        "Buy the ascended Triumphant Hero's piece with tickets, Memories of Battle, gold and Grandmaster Marks. This is your precursor.",
+        "If you want the look, you can also buy the Mistforged piece. It needs WvW rank 500, and you must buy the Hero's piece first."
+       ],
+       "items": [
+        {
+         "id": 78494
+        },
+        {
+         "id": 26,
+         "kind": "currency"
+        },
+        {
+         "id": 71581
+        }
+       ]
+      },
+      {
+       "title": "Do not change the stats",
+       "text": "Never change the stats of the ascended precursor in the Mystic Forge. It turns generic and can no longer be used for the legendary. An exotic Hero's piece cannot be a precursor either. It only unlocks the skin."
+      },
+      {
+       "title": "Hero's or Mistforged",
+       "text": "Mistforged only changes the look. It costs twice the tickets and Memories, and it needs rank 500. GuildJen lists Mistforged as an alternative that needs the Hero's skin first. So do the Hero's piece first, and do Mistforged only if you want the look."
+      }
+     ]
+    },
+    {
+     "title": "Tier 1: exotic pieces",
+     "sections": [
+      {
+       "title": "Triumphant Armor track",
+       "text": "Earn the exotic piece from the Triumphant Armor reward track, which you can run only once. See the Reward tracks and WvW rank guide for what its box holds.",
+       "items": [
+        {
+         "id": 78494
+        }
+       ]
+      },
+      {
+       "title": "WvW Exclusives track",
+       "text": "This track repeats, and it has 40 rewards. The last one is a WvW Exclusives Choice Chest. You pick a Triumphant Armor Box (the chest also offers a Hero Weapon Box and a Legacy Armor Box). Each run gives you one tier 1 piece. For three weights you need 18 pieces: 1 from the Triumphant Armor track and 17 runs of this track. See the Reward tracks and WvW rank guide.",
+       "items": [
+        {
+         "id": 104570
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Hero's pieces",
+     "sections": [
+      {
+       "title": "Where to buy",
+       "text": "The Skirmish Supervisor sells them in every WvW spawn area. In Armistice Bastion, the Mercenary sells the same stock. Both take Skirmish Claim Tickets, Memories of Battle, gold and Grandmaster Marks.",
+       "items": [
+        {
+         "id": 26,
+         "kind": "currency"
+        },
+        {
+         "id": 71581
+        }
+       ]
+      },
+      {
+       "title": "Prices per piece",
+       "text": "Every ascended piece costs 250 Memories of Battle. The other prices are:",
+       "steps": [
+        "Helm, shoulders, gloves and boots: 175 tickets, 2 gold and 3 Grandmaster Marks each.",
+        "Coat: 350 tickets, 3 gold and 4 Grandmaster Marks.",
+        "Leggings: 260 tickets, 2 gold and 4 Grandmaster Marks.",
+        "A full weight comes to 1,310 tickets, 1,500 Memories, 13 gold and 20 Grandmaster Marks."
+       ]
+      },
+      {
+       "title": "Exotic pieces",
+       "text": "The exotic Hero's piece costs the same tickets and Memories, but no gold or marks. It cannot be a precursor.",
+       "collapsed": true
+      },
+      {
+       "title": "Grandmaster Marks",
+       "text": "The skirmish track gives only 3 Grandmaster Mark Shards a week, from the Bronze, Silver and Gold finals. Turn in ten shards at the Skirmish Supervisor to get a box with a mark. Shards also drop for participation on tier 3 towers, keeps and Stonemist, mostly at gold level. You can also craft the marks at crafting level 500. The Supervisor sells the recipe for each mark once, for 10 Memories of Battle and 25 Skirmish Claim Tickets. The marks differ by weight: Tailor's for light, Leatherworker's for medium and Armorsmith's for heavy.",
+       "items": [
+        {
+         "id": 80857
+        },
+        {
+         "id": 80799
+        },
+        {
+         "id": 80685
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Mistforged pieces",
+     "sections": [
+      {
+       "title": "Requirements",
+       "text": "Each Mistforged piece needs WvW rank 500, and you must first buy the matching Hero's piece, exotic or ascended. See the Reward tracks and WvW rank guide for the cost of rank 500. The Mistforged coat also unlocks a second look, the Sublime coat."
+      },
+      {
+       "title": "Prices per piece",
+       "text": "A Mistforged piece costs twice the tickets and Memories of the Hero's piece, and no marks:",
+       "steps": [
+        "Helm, shoulders, gloves and boots: 350 tickets, 500 Memories and 2 gold each.",
+        "Coat: 700 tickets, 500 Memories and 3 gold.",
+        "Leggings: 520 tickets, 500 Memories and 2 gold.",
+        "A full weight comes to 2,620 tickets, 3,000 Memories and 13 gold."
+       ],
+       "items": [
+        {
+         "id": 81487
+        }
+       ]
+      },
+      {
+       "title": "Cost on top",
+       "text": "Mistforged adds 2,620 tickets and 3,000 Memories to a weight. That is about 7 more weeks at about 400 tickets a week. A weight then needs 10,500 tickets in all."
+      }
+     ]
+    },
+    {
+     "title": "Vendors",
+     "sections": [
+      {
+       "title": "Armistice Bastion vendors",
+       "text": "The vendors stand close together near the Mist Portals Waypoint. The Mercenary sells the Hero's and Mistforged pieces. Legendary Retired Commander Burn Razor sells the War gift parts. The Heroics Notary swaps old Heroics into Testimonies of Castoran Heroics. The Mystic Forge Attendant opens the forge. Portal Officer Lashclaw leads to cities and your previous map. In the spawn areas, the Skirmish Supervisor and the Legendary Commander War Razor do the first two jobs.",
+       "image": "guides/triumphant/bastion_vendors.jpg",
+       "image_note": "1 is the Mist Portals Waypoint, 2 is the Mercenary, 3 is Burn Razor, 4 is the Heroics Notary, 5 is the Mystic Forge Attendant and 6 is Portal Officer Lashclaw.",
+       "map_image": {
+        "file": "guides/triumphant/bastion_vendors.jpg",
+        "map": 1315,
+        "bounds": "rect",
+        "rect": [
+         14540,
+         9330,
+         14780,
+         9510
+        ],
+        "labels": true,
+        "route": false
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Mist Portals Waypoint"
+        },
+        {
+         "n": 2,
+         "npc": "Mercenary",
+         "name": "Mercenary (Hero's pieces)",
+         "coord": [
+          14633,
+          9383
+         ]
+        },
+        {
+         "n": 3,
+         "npc": "Legendary Retired Commander Burn Razor",
+         "name": "Burn Razor (War Insight, certificates, Glob)",
+         "coord": [
+          14632,
+          9398
+         ]
+        },
+        {
+         "n": 4,
+         "npc": "Heroics Notary",
+         "name": "Heroics Notary",
+         "coord": [
+          14624,
+          9391
+         ]
+        },
+        {
+         "n": 5,
+         "npc": "Mystic Forge Attendant",
+         "name": "Mystic Forge Attendant",
+         "coord": [
+          14699,
+          9436
+         ]
+        },
+        {
+         "n": 6,
+         "npc": "Portal Officer Lashclaw",
+         "name": "Cities and previous map",
+         "coord": [
+          14713,
+          9479
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "menu": "Precursor pieces"
+  },
+  {
+   "id": "weights",
+   "title": "Extra weights",
+   "group": "Start here",
+   "summary": "Light, medium and heavy are separate sets that cost the same. You can stop after one weight, or repeat the whole path for all three. Tickets decide how long it takes.",
+   "items": [
+    {
+     "id": 26,
+     "kind": "currency"
+    },
+    {
+     "id": 71581
+    },
+    {
+     "id": 15,
+     "kind": "currency"
+    },
+    {
+     "id": 82,
+     "kind": "currency"
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Legendary armor",
+     "url": "https://wiki.guildwars2.com/wiki/Legendary_armor"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Legendary Armory",
+     "url": "https://wiki.guildwars2.com/wiki/Legendary_Armory"
+    },
+    {
+     "site": "GuildJen",
+     "title": "WvW Legendary Armor Guide",
+     "updated": "2026-05-28",
+     "url": "https://guildjen.com/wvw-legendary-armor-guide/"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "One or three weights",
+     "sections": [
+      {
+       "title": "Same cost, same steps",
+       "text": "Every weight costs the same. Only the type of Grandmaster Mark and the pieces themselves are different. A second or third weight repeats the whole path: 6 Hero's pieces, 18 War gifts and 6 Gifts of Battle."
+      },
+      {
+       "title": "Tickets for three weights",
+       "text": "Three weights need 23,640 tickets, which is 7,880 for each weight. At about 400 tickets a week, that takes about 59 weeks. If you also make every weight Mistforged, you need 31,500 tickets, which takes about 79 weeks.",
+       "items": [
+        {
+         "id": 26,
+         "kind": "currency"
+        }
+       ]
+      },
+      {
+       "title": "Order",
+       "text": "Tickets are not tied to a weight, so you can spend them on any of the three. Finish one weight at a time, so that you can wear it sooner. Decide on Mistforged for each weight separately."
+      }
+     ]
+    },
+    {
+     "title": "All three weights",
+     "sections": [
+      {
+       "title": "Totals",
+       "text": "Here is everything you need for light, medium and heavy together:",
+       "steps": [
+        "You need 23,640 Skirmish Claim Tickets.",
+        "You need 9,000 Memories of Battle.",
+        "You need 9,000 Badges of Honor.",
+        "You need 4,500 Testimonies of Castoran Heroics.",
+        "You need 18 Gifts of Battle. You get them from 18 runs of the Gift of Battle track.",
+        "You need 270 Mystic Clovers.",
+        "You need 2,700 Spirit Shards. That is 900 per weight: 300 for the scrolls and 600 for the globs.",
+        "You need 900 Obsidian Shards.",
+        "You need 18 Cubes of Stabilized Dark Energy.",
+        "The Hero's pieces cost about 39 gold and 60 Grandmaster Marks."
+       ],
+       "items": [
+        {
+         "id": 26,
+         "kind": "currency"
+        },
+        {
+         "id": 71581
+        },
+        {
+         "id": 15,
+         "kind": "currency"
+        },
+        {
+         "id": 82,
+         "kind": "currency"
+        },
+        {
+         "id": 19678
+        },
+        {
+         "id": 19675
+        },
+        {
+         "id": 23,
+         "kind": "currency"
+        }
+       ]
+      },
+      {
+       "title": "Easier parts",
+       "text": "You can buy Memories of Battle on the Trading Post. Check the price first. Badges and Castoran Heroics come from Skirmish Chests. See the Memories of Battle, Badges of Honor and Castoran Heroics guide.",
+       "collapsed": true
+      }
+     ]
+    },
+    {
+     "title": "Legendary armory",
+     "sections": [
+      {
+       "title": "One piece per slot and weight",
+       "text": "A legendary piece goes into your legendary armory once. After that, every character that wears that weight can use it, and you can change its stats freely out of combat. So one finished weight covers all your characters of that weight. A new weight only matters for characters that wear it."
+      },
+      {
+       "title": "Look upgrade later",
+       "text": "Mistforged changes the look, not the stats, so it can wait until the Hero's weights are done."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skirmish",
+   "title": "Skirmish track and weekly tickets",
+   "group": "Time-gated",
+   "summary": "The Skirmish reward track is your main source of tickets. It gives up to 365 Skirmish Claim Tickets a week. The weekly achievements and match rewards add more, for about 400 a week in all. The track belongs to your account and is always on. Just play Eternal Battlegrounds or a borderland.",
+   "items": [
+    {
+     "id": 26,
+     "kind": "currency"
+    },
+    {
+     "id": 71581
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Skirmish reward track",
+     "url": "https://wiki.guildwars2.com/wiki/Skirmish_reward_track"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "WvW Skirmish Claim Ticket",
+     "url": "https://wiki.guildwars2.com/wiki/WvW_Skirmish_Claim_Ticket"
+    },
+    {
+     "site": "GuildJen",
+     "title": "WvW Legendary Armor Guide",
+     "updated": "2026-05-28",
+     "url": "https://guildjen.com/wvw-legendary-armor-guide/"
+    }
+   ],
+   "guide": {
+    "tickets": ""
+   },
+   "tabs": [
+    {
+     "title": "The track",
+     "sections": [
+      {
+       "title": "How it works",
+       "text": "You get pips every 5 minutes while your participation tier is 3 or higher. Only Eternal Battlegrounds and the borderlands count. Edge of the Mists gives nothing. Pips fill the track tier by tier, and every tier pays Skirmish Claim Tickets. Winning a skirmish gives no pips by itself."
+      },
+      {
+       "title": "Tiers and tickets",
+       "text": "The full track is 1,450 pips and 365 tickets. The tiers are:",
+       "steps": [
+        "Wood: 100 pips and 17 tickets.",
+        "Bronze: 120 pips and 25 tickets.",
+        "Silver: 175 pips and 40 tickets.",
+        "Gold: 200 pips and 50 tickets.",
+        "Platinum: 225 pips and 60 tickets.",
+        "Mithril: 300 pips and 83 tickets.",
+        "Diamond: 330 pips and 90 tickets."
+       ],
+       "image": "guides/triumphant/diag_skirmish_track.png"
+      },
+      {
+       "title": "Past Diamond",
+       "text": "After the first Diamond, the track repeats, but the repeats give no tickets. Each further 55 pips only adds a Skirmish Chest, 4 Memories of Battle and some progress. So the track itself gives at most 365 tickets a week.",
+       "image": "guides/triumphant/diag_limits.png",
+       "image_note": "Weekly ticket cap and the weeks per piece and per set."
+      },
+      {
+       "title": "What else the track pays",
+       "text": "On the tiers that count, the track also pays these each week: 42 Skirmish Chests, about 104 Memories of Battle, and 120 instant reward-track progress (1.5 reward tracks). Bronze, Silver and Gold together also give 3 Grandmaster Mark Shards."
+      }
+     ]
+    },
+    {
+     "title": "Pips",
+     "sections": [
+      {
+       "title": "Pips per tick",
+       "text": "These add up on every tick while your participation is at tier 3 or higher.",
+       "steps": [
+        "Your team's War Score placement in the current skirmish: 4 pips for last place, 5 for second and 6 for first.",
+        "Your WvW rank gives 1 to 8 pips. See the table below.",
+        "A squad commander with 5 or more in the squad gets 1 pip. A public commander with a public squad of 10 or more gets 3 pips.",
+        "Commitment gives 1 pip if you finished Wood the previous week."
+       ]
+      },
+      {
+       "title": "Pips from WvW rank",
+       "text": "Rank 1 to 149 gives 1 pip. Rank 150 to 619 gives 2. Rank 620 to 1,394 gives 3. Rank 1,395 to 2,544 gives 4. Rank 2,545 to 4,094 gives 5. Rank 4,095 to 6,444 gives 6. Rank 6,445 to 9,999 gives 7. Rank 10,000 gives 8.",
+       "collapsed": true
+      },
+      {
+       "title": "How long it takes",
+       "text": "A rank 500 player gets about 7 to 9 pips a tick. The full 1,450 pips then take roughly 160 to 200 ticks, or 13 to 17 hours of active play. That is our own arithmetic, not a measured figure."
+      },
+      {
+       "title": "Keep participation up",
+       "text": "Ticks only count at participation tier 3 or higher. Capture and defend objectives, kill players and guards, and stay with a commander. The Weekly achievements, match and skirmish rewards guide and the Reward tracks and WvW rank guide cover the rest of the weekly routine."
+      }
+     ]
+    },
+    {
+     "title": "Reset and tracking",
+     "sections": [
+      {
+       "title": "Reset",
+       "text": "The track resets with the WvW match. See the Weekly achievements, match and skirmish rewards guide for the reset times. Pips and tickets you did not earn are lost. If you change world, you get no pips until WvW has reset twice, which is 8 to 14 days."
+      },
+      {
+       "title": "Mark it by hand",
+       "text": "The module does not read your pips or tier, so tick off your weekly tickets yourself. The tickets in your wallet are tracked as the currency."
+      }
+     ]
+    }
+   ],
+   "menu": "Skirmish track"
+  },
+  {
+   "id": "weekly",
+   "title": "Weekly achievements, match and skirmish rewards",
+   "group": "Time-gated",
+   "summary": "There are three more ticket sources besides the Skirmish track. The nine weekly achievements give 90 tickets, the weekly match reward gives 100 to 150 tickets, and the skirmish reward every 2 hours gives 5 to 15 tickets.",
+   "items": [
+    {
+     "id": 26,
+     "kind": "currency"
+    },
+    {
+     "id": 15,
+     "kind": "currency"
+    },
+    {
+     "id": 99366
+    },
+    {
+     "id": 100096
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Weekly World vs. World",
+     "url": "https://wiki.guildwars2.com/wiki/Weekly_World_vs._World"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Transcendent Chest (weekly)",
+     "url": "https://wiki.guildwars2.com/wiki/Transcendent_Chest_(weekly)"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "WvW match rewards (World versus World)",
+     "url": "https://wiki.guildwars2.com/wiki/World_versus_World"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Skirmish reward",
+     "url": "https://wiki.guildwars2.com/wiki/Skirmish_reward"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Weekly achievements",
+     "sections": [
+      {
+       "title": "The nine achievements",
+       "text": "Each achievement gives one Transcendent Chest. It always holds 10 Skirmish Claim Tickets, 20 Badges of Honor, 4 Mist-Hardened Lockboxes and 1 Resonating Sliver. Nine chests make 90 tickets and 180 Badges a week. They reset on Monday at 07:30 UTC, not with the match. The nine achievements are:",
+       "steps": [
+        "Invader Incinerator: defeat 50 enemy players.",
+        "Tower Taker: capture 8 towers.",
+        "Camp Capturer: capture 15 supply camps.",
+        "Keep Crusher: capture 3 keeps.",
+        "Stonemist Castle Conqueror: capture Stonemist once, or defend it 3 times.",
+        "Ruin Runner: capture 5 ruins.",
+        "Dolyak Denier: kill 15 enemy supply caravans.",
+        "Objective Defender: defend 5 objectives.",
+        "Objective Defender 2: defend 5 more objectives. It only starts after the first Objective Defender is done."
+       ]
+      },
+      {
+       "title": "Tips",
+       "text": "The game ticks the achievements off itself, so you do not need to mark them. Camps, towers and defends come up on their own when you follow a commander. Stonemist and ruins are the ones to plan, so ask your squad."
+      },
+      {
+       "title": "Mist War Hero",
+       "text": "Finish 3 weekly achievements, and then 6, and each time you get a Mist-Hardened Transcendent Chest (10 lockbox keys and 4 gold). These chests give no tickets."
+      }
+     ]
+    },
+    {
+     "title": "Match reward",
+     "sections": [
+      {
+       "title": "Weekly match reward",
+       "text": "To qualify, reach Platinum on the Skirmish track (595 pips). The reward depends on your team's placement in the match. First place gives 150 tickets and 7 gold. Second place gives 125 tickets and 5 gold. Third place gives 100 tickets and 3 gold. The reward also holds a WvW Weapons Locker and instant reward-track progress. Tied teams get the same reward."
+      },
+      {
+       "title": "When it arrives",
+       "text": "It arrives after the weekly WvW reset, on Friday at 18:00 UTC in Europe and Saturday at 02:00 UTC in North America. It comes as a bouncy chest when you enter any WvW map except Armistice Bastion."
+      }
+     ]
+    },
+    {
+     "title": "Skirmish rewards",
+     "sections": [
+      {
+       "title": "Skirmish reward",
+       "text": "Every 2 hours, if your participation is at 100%, a chest drops. It gives 2 Skirmish Chests and 15, 10 or 5 tickets, depending on whether your team placed 1st, 2nd or 3rd. Your participation is kept and never decays, and it goes back to 0 when the chest pays out. Being outnumbered gives you 50% extra participation gain. Edge of the Mists does not count."
+      },
+      {
+       "title": "Participation values",
+       "text": "Each action adds to your participation. Killing a player gives 3%. Killing a guard gives 1%. Capturing or defending an objective gives 10%. Repelling an event gives 10%. Destroying a wall or gate gives 5%. Capturing a shrine gives 5%. Destroying siege gives 2%.",
+       "collapsed": true
+      },
+      {
+       "title": "How the weekly sources add up",
+       "text": "The Skirmish track gives up to 365 tickets a week. The nine weekly achievements (90) and the match reward (100 to 150, from Platinum) add more in the weeks you do them. Measured in game, a normal week gives about 400. The Skirmish track and weekly tickets guide has the track itself."
+      }
+     ]
+    }
+   ],
+   "menu": "Weekly rewards"
+  },
+  {
+   "id": "tracks",
+   "title": "Reward tracks and WvW rank",
+   "group": "Time-gated",
+   "summary": "Reward tracks give you the Gifts of Battle (6 per weight), the Triumphant tier 1 pieces and some Memories of Battle. You only need WvW rank 500 for the optional Mistforged look.",
+   "items": [
+    {
+     "id": 71581
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "WvW Reward Track",
+     "url": "https://wiki.guildwars2.com/wiki/WvW_Reward_Track"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Gift of Battle Item Reward Track",
+     "url": "https://wiki.guildwars2.com/wiki/Gift_of_Battle_Item_Reward_Track"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Triumphant Armor Reward Track",
+     "url": "https://wiki.guildwars2.com/wiki/Triumphant_Armor_Reward_Track"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "WvW Exclusives Reward Track",
+     "url": "https://wiki.guildwars2.com/wiki/WvW_Exclusives_Reward_Track"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "World Experience",
+     "url": "https://wiki.guildwars2.com/wiki/World_Experience"
+    }
+   ],
+   "guide": {
+    "gift_battle": "Gift of Battle track"
+   },
+   "tabs": [
+    {
+     "title": "How tracks fill",
+     "sections": [
+      {
+       "title": "Reward tracks in WvW",
+       "text": "Pick a track in the WvW panel. It fills while you play and gives one reward for every 500 points, so a track has 40 rewards and 20,000 points in all. The points you get every 5 minutes depend on your participation tier (0 to 6). On the core maps, tiers 0 to 6 give 0, 25, 60, 95, 125, 160 and 195 points. Edge of the Mists pays a bit less."
+      },
+      {
+       "title": "How long a track takes",
+       "text": "At tier 6 with no boosters, a track takes 103 ticks, about 8 hours 35 minutes. Boosters stack to about 135% extra, which brings it to roughly 3 hours 40 minutes. A track can repeat on its own, and extra points carry over to the next one."
+      },
+      {
+       "title": "Free progress from the Skirmish track",
+       "text": "The Skirmish track gives 120 instant progress a week, which is 30,000 points or 1.5 tracks. Each instant progress is worth 250 points, and boosters do not affect it. Skirmish rewards add 4, 3 or 2 each, and match rewards add 10, 8 or 6."
+      }
+     ]
+    },
+    {
+     "title": "Gift of Battle track",
+     "sections": [
+      {
+       "title": "Gift of Battle track",
+       "text": "This is the only source of the Gift of Battle. The track repeats, and the last of its 40 rewards is the Gift. One run gives 1 Gift and 25 Memories of Battle (5, 10 and 10 along the way). You need 6 runs per weight. Each run also gives 12 Obsidian Shards, 2 Mystic Clovers and some Tomes of Knowledge."
+      },
+      {
+       "title": "Time",
+       "text": "Six runs take about 52 hours at the top tier without boosters. Boosters and the free skirmish progress cut that a lot. You should not need any unlock."
+      }
+     ]
+    },
+    {
+     "title": "Triumphant armor tracks",
+     "sections": [
+      {
+       "title": "Triumphant Armor track",
+       "text": "Run this track once, because it can no longer be repeated. Its last reward is a Triumphant Armor Box. It holds one exotic Triumphant piece of your choice (any weight, any slot, any stat), plus 50 Dragonite, 50 Empyreal Fragments, 8 Obsidian Shards and 2 Mystic Clovers. The track also gives 15 Memories of Battle on the way."
+      },
+      {
+       "title": "WvW Exclusives track",
+       "text": "This track repeats. It has 40 rewards, and the last one is a choice chest. Pick the Triumphant Armor Box each time, which has the same materials as above. For 18 tier 1 pieces (three weights) you need 18 runs in all: 1 from the Triumphant Armor track and 17 from this one. Each run also gives 15 Memories of Battle."
+      },
+      {
+       "title": "What the pieces are for",
+       "text": "A tier 1 Triumphant piece unlocks the matching Hero's piece in the Triumphant, Hero's and Mistforged pieces guide. Exotic Hero's pieces cannot become precursors, so buy the ascended one."
+      }
+     ]
+    },
+    {
+     "title": "WvW rank",
+     "sections": [
+      {
+       "title": "Do you need rank 500?",
+       "text": "You only need it for the Mistforged look, which is optional and only cosmetic. The normal Hero's pieces need no rank. Rank 500 also puts you in the band that gives 2 skirmish pips."
+      },
+      {
+       "title": "Cost of rank 500",
+       "text": "The first 4 ranks cost 1,000 WXP each, and after that every rank costs 5,000. Rank 500 is about 2.48 million WXP in total. WXP boosters help, and the reward track page lists them."
+      },
+      {
+       "title": "Spend points early",
+       "text": "Spend your WvW rank points on abilities early. See the WvW for newcomers guide for the order to buy them in."
+      }
+     ]
+    }
+   ],
+   "menu": "Reward tracks and rank"
+  },
+  {
+   "id": "currencies",
+   "title": "Memories of Battle, Badges of Honor and Castoran Heroics",
+   "group": "Time-gated",
+   "summary": "Besides tickets, you need three currencies. Per weight that is 3,000 Memories of Battle, 3,000 Badges of Honor and 1,500 Testimonies of Castoran Heroics. Memories are cheap to buy. Badges and Heroics come from chests.",
+   "items": [
+    {
+     "id": 71581
+    },
+    {
+     "id": 15,
+     "kind": "currency"
+    },
+    {
+     "id": 82,
+     "kind": "currency"
+    },
+    {
+     "id": 26,
+     "kind": "currency"
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Memory of Battle",
+     "url": "https://wiki.guildwars2.com/wiki/Memory_of_Battle"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Badge of Honor",
+     "url": "https://wiki.guildwars2.com/wiki/Badge_of_Honor"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Testimony of Castoran Heroics",
+     "url": "https://wiki.guildwars2.com/wiki/Testimony_of_Castoran_Heroics"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Heroics Notary",
+     "url": "https://wiki.guildwars2.com/wiki/Heroics_Notary"
+    }
+   ],
+   "guide": {
+    "mob": "Memories of Battle",
+    "badges": "Badges of Honor",
+    "castoran": "Castoran Heroics"
+   },
+   "tabs": [
+    {
+     "title": "Memories of Battle",
+     "sections": [
+      {
+       "title": "What you need",
+       "text": "You need 3,000 per weight: 1,500 for the six Hero's pieces (250 each) and 1,500 for the Gift of War Dedication. Memory of Battle is a tradeable material, not a wallet currency."
+      },
+      {
+       "title": "Where they come from",
+       "text": "The Skirmish track gives about 104 a week. A run of the Gift of Battle track gives 25. Most repeatable tracks give 15 each, and event reward tracks give some too. You can also buy them on the Trading Post."
+      },
+      {
+       "title": "Just buy them",
+       "text": "Buying is the cheap way and saves weeks of tracks. Check the price on the Trading Post first, because it moves."
+      }
+     ]
+    },
+    {
+     "title": "Badges of Honor",
+     "sections": [
+      {
+       "title": "What you need",
+       "text": "You need 3,000 per weight: 500 for each of the 6 Certificates of Honor in the Gift of War Dedication."
+      },
+      {
+       "title": "Where they come from",
+       "text": "In a Skirmish Chest you can pick 20 Badges. The Skirmish track gives 42 chests a week, and each skirmish reward gives 2 more. The weekly Transcendent Chests give 20 Badges each, which is 180 a week. Kills and objectives give some more. Lords and supervisors drop 0 to 2 Badges."
+      },
+      {
+       "title": "Spending",
+       "text": "You get a Certificate of Honor (500 Badges) from the Legendary Commander War Razor in the spawn areas, or from Legendary Retired Commander Burn Razor in Armistice Bastion.",
+       "image": "guides/triumphant/bastion_razor.jpg",
+       "image_note": "1 is the Mist Portals Waypoint and 2 is Burn Razor.",
+       "map_image": {
+        "file": "guides/triumphant/bastion_razor.jpg",
+        "map": 1315,
+        "bounds": "rect",
+        "rect": [
+         14540,
+         9330,
+         14780,
+         9510
+        ],
+        "labels": true,
+        "route": false
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Mist Portals Waypoint"
+        },
+        {
+         "n": 2,
+         "npc": "Burn Razor",
+         "name": "Burn Razor (War Insight, certificates, Glob)",
+         "coord": [
+          14632,
+          9398
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Castoran Heroics",
+     "sections": [
+      {
+       "title": "What you need",
+       "text": "You need 1,500 per weight: 250 for each of the 6 Certificates of Heroics. Castoran Heroics come from Skirmish Chests."
+      },
+      {
+       "title": "Where they come from",
+       "text": "In a Skirmish Chest you can pick 6 Castoran Heroics instead of 20 Badges. The same chests feed both Badges and Heroics, so you have to split them. At the Heroics Notary, in the spawn areas and in Armistice Bastion, you can swap old Proofs of Heroics, Testimonies of Desert Heroics and Testimonies of Jade Heroics for Castoran, one for one.",
+       "image": "guides/triumphant/bastion_notary.jpg",
+       "image_note": "1 is the Mist Portals Waypoint and 2 is the Heroics Notary.",
+       "map_image": {
+        "file": "guides/triumphant/bastion_notary.jpg",
+        "map": 1315,
+        "bounds": "rect",
+        "rect": [
+         14540,
+         9330,
+         14780,
+         9510
+        ],
+        "labels": true,
+        "route": false
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Mist Portals Waypoint"
+        },
+        {
+         "n": 2,
+         "npc": "Heroics Notary",
+         "name": "Heroics Notary",
+         "coord": [
+          14624,
+          9391
+         ]
+        }
+       ]
+      },
+      {
+       "title": "How many chests",
+       "text": "One weight is about 400 chests of your choice (150 for Badges and 250 for Heroics), less the 180 Badges a week from the weekly chests. By our arithmetic, the 42 track chests plus the 2 per skirmish reward cover that within the ticket time gate. This is not measured in game."
+      }
+     ]
+    }
+   ],
+   "menu": "WvW currencies"
+  },
+  {
+   "id": "triumphant-prosperity",
+   "title": "Gift of War Prosperity",
+   "group": "Materials",
+   "summary": "You need one per armor piece, so six for a full weight. You make it in the Mystic Forge from a Gift of Battle, 15 Mystic Clovers, a Gift of Condensed Might and a Gift of Condensed Magic. Most of it is material work and costs no tickets.",
+   "items": [
+    {
+     "id": 82746
+    },
+    {
+     "id": 19678
+    },
+    {
+     "id": 19675
+    },
+    {
+     "id": 70867
+    },
+    {
+     "id": 76530
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Legendary armor",
+     "url": "https://wiki.guildwars2.com/wiki/Legendary_armor"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Gift of Battle Item Reward Track",
+     "url": "https://wiki.guildwars2.com/wiki/Gift_of_Battle_Item_Reward_Track"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Mystic Clover",
+     "url": "https://wiki.guildwars2.com/wiki/Mystic_Clover"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Gift of Condensed Might",
+     "url": "https://wiki.guildwars2.com/wiki/Gift_of_Condensed_Might"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Gift of Condensed Magic",
+     "url": "https://wiki.guildwars2.com/wiki/Gift_of_Condensed_Magic"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Overview",
+     "sections": [
+      {
+       "title": "The forge recipe",
+       "text": "Put the four parts into the Mystic Forge to make one gift. It uses a Gift of Battle, which only comes from a reward track.",
+       "image": "guides/triumphant/diag_prosperity.png",
+       "image_note": "The counts are for one Gift of War Prosperity.",
+       "items": [
+        {
+         "id": 82746
+        }
+       ]
+      },
+      {
+       "title": "One piece and a full weight",
+       "text": "One piece needs 1 Gift of Battle, 15 Mystic Clovers, 1 Gift of Condensed Might and 1 Gift of Condensed Magic. A full weight needs 6 Gifts of Battle, 90 clovers and 6 of each Condensed gift."
+      },
+      {
+       "title": "Where to start",
+       "text": "The Gift of Battle takes the longest, because it only comes from a reward track. That track also pays Memories of Battle and some clovers. Start it early, and craft the Condensed gifts while you play WvW."
+      }
+     ]
+    },
+    {
+     "title": "Gift of Battle",
+     "sections": [
+      {
+       "title": "The reward track",
+       "text": "Run the Gift of Battle Item Reward Track in WvW. It is repeatable, and the last reward of each run is one Gift of Battle. You need 6 runs per weight. Each run also gives 25 Memories of Battle, 12 Obsidian Shards and 2 Mystic Clovers.",
+       "items": [
+        {
+         "id": 19678
+        },
+        {
+         "id": 71581
+        },
+        {
+         "id": 19925
+        },
+        {
+         "id": 19675
+        }
+       ]
+      },
+      {
+       "title": "How long it takes",
+       "text": "The track has 40 rewards. At full participation with no boosters, one track takes about 8.5 hours, so 6 runs take around 52 hours. Boosters and the free progress from the skirmish track make it shorter."
+      },
+      {
+       "title": "More on tracks",
+       "text": "See the Reward tracks and WvW rank guide to learn how tracks fill and which one to pick."
+      }
+     ]
+    },
+    {
+     "title": "Mystic Clovers",
+     "sections": [
+      {
+       "title": "15 per piece",
+       "text": "You need 15 clovers per gift, so 90 per weight. The Gift of Battle track gives 2 per run, which covers 12 of the 90. See the Mystic Clovers guide for the weekly vendors, the Mystic Forge gamble and Lyhr.",
+       "items": [
+        {
+         "id": 19675
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Condensed Might and Magic",
+     "sections": [
+      {
+       "title": "What they are",
+       "text": "Each Condensed gift is made in the Mystic Forge from 4 sub-gifts. For Might, the sub-gifts are Fangs, Scales, Claws and Bones. For Magic, they are Blood, Venom, Totems and Dust. You need one of each Condensed gift for every Prosperity gift.",
+       "items": [
+        {
+         "id": 70867
+        },
+        {
+         "id": 76530
+        }
+       ]
+      },
+      {
+       "title": "Crafting the sub-gifts",
+       "text": "Each sub-gift is crafted at level 400. You learn the recipe from a recipe sheet that costs 10 gold at Miyani. Each sub-gift takes 100 T6, 250 T5, 50 T4 and 50 T3 materials of its kind. Gifts of Condensed Might and Magic are account-bound, so you cannot buy them. Buy the materials on the Trading Post, and see the T6 materials guide.",
+       "items": [
+        {
+         "id": 75744
+        },
+        {
+         "id": 75299
+        },
+        {
+         "id": 70801
+        },
+        {
+         "id": 71123
+        },
+        {
+         "id": 71655
+        },
+        {
+         "id": 71787
+        },
+        {
+         "id": 73236
+        },
+        {
+         "id": 73196
+        }
+       ],
+       "collapsed": true
+      },
+      {
+       "title": "Plan the total",
+       "text": "A full weight needs 6 Might gifts and 6 Magic gifts, so 48 sub-gifts. Make a few at a time between WvW weeks."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "triumphant-prowess",
+   "title": "Gift of War Prowess",
+   "group": "Materials",
+   "summary": "You need one per armor piece, so six for a full weight. You make it in the Mystic Forge from a Legendary War Insight, an Eldritch Scroll, 50 Obsidian Shards and a Cube of Stabilized Dark Energy. The Insight costs 1,095 Skirmish Claim Tickets, so this gift is the main time gate.",
+   "items": [
+    {
+     "id": 84168
+    },
+    {
+     "id": 83584
+    },
+    {
+     "id": 20852
+    },
+    {
+     "id": 19925
+    },
+    {
+     "id": 73137
+    },
+    {
+     "id": 26,
+     "kind": "currency"
+    },
+    {
+     "id": 23,
+     "kind": "currency"
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Legendary armor",
+     "url": "https://wiki.guildwars2.com/wiki/Legendary_armor"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Legendary Commander War Razor",
+     "url": "https://wiki.guildwars2.com/wiki/Legendary_Commander_War_Razor"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Eldritch Scroll",
+     "url": "https://wiki.guildwars2.com/wiki/Eldritch_Scroll"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Cube of Stabilized Dark Energy",
+     "url": "https://wiki.guildwars2.com/wiki/Cube_of_Stabilized_Dark_Energy"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "WvW Skirmish Claim Ticket",
+     "url": "https://wiki.guildwars2.com/wiki/WvW_Skirmish_Claim_Ticket"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Overview",
+     "sections": [
+      {
+       "title": "The forge recipe",
+       "text": "Put the four parts into the Mystic Forge to make one gift. The Legendary War Insight is the part that costs tickets.",
+       "image": "guides/triumphant/diag_prowess.png",
+       "image_note": "The counts are for one Gift of War Prowess.",
+       "items": [
+        {
+         "id": 84168
+        }
+       ]
+      },
+      {
+       "title": "One piece and a full weight",
+       "text": "One piece needs 1 Legendary War Insight (1,095 tickets), 1 Eldritch Scroll (50 Spirit Shards), 50 Obsidian Shards and 1 Cube of Stabilized Dark Energy. A full weight needs 6 Insights (6,570 tickets), 6 scrolls (300 Spirit Shards), 300 Obsidian Shards and 6 cubes."
+      },
+      {
+       "title": "How long",
+       "text": "At about 400 tickets a week, one Insight takes under 3 weeks. The tickets for the Hero's pieces come from the same pool, so plan the two together. See the Skirmish track and weekly tickets guide."
+      }
+     ]
+    },
+    {
+     "title": "Legendary War Insight",
+     "sections": [
+      {
+       "title": "Buy it",
+       "text": "The Legendary Commander War Razor sells it for 1,095 Skirmish Claim Tickets. You need Heart of Thorns. The War Razor stands in every WvW spawn area. In Armistice Bastion, Legendary Retired Commander Burn Razor sells the same stock, next to the Mist Portals Waypoint.",
+       "items": [
+        {
+         "id": 83584
+        },
+        {
+         "id": 26,
+         "kind": "currency"
+        }
+       ],
+       "wps": [
+        {
+         "n": 1,
+         "name": "Mist Portals Waypoint",
+         "npc": "Legendary Retired Commander Burn Razor",
+         "note": "Armistice Bastion. Burn Razor stands near the portals and sells the same stock as the War Razor in the spawns. Needs an Armistice Bastion Pass; the War Razor in any WvW spawn is free."
+        }
+       ],
+       "image": "guides/triumphant/bastion_razor.jpg",
+       "image_note": "1 is the Mist Portals Waypoint and 2 is Burn Razor."
+      },
+      {
+       "title": "Where the tickets come from",
+       "text": "The skirmish track gives up to 365 tickets a week, and the weekly achievements and the skirmish and match rewards add more: about 400 in a normal week. See the Skirmish track and weekly tickets guide and the Weekly achievements, match and skirmish rewards guide."
+      }
+     ]
+    },
+    {
+     "title": "Eldritch Scroll",
+     "sections": [
+      {
+       "title": "Buy it with Spirit Shards",
+       "text": "An Eldritch Scroll costs 50 Spirit Shards from Miyani or another Mystic Forge attendant. The Dedication gift also needs Spirit Shards, so a weight needs 900 in all. See the Spirit Shards guide.",
+       "items": [
+        {
+         "id": 20852
+        },
+        {
+         "id": 23,
+         "kind": "currency"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Obsidian Shards and Cube",
+     "sections": [
+      {
+       "title": "Obsidian Shards",
+       "text": "You need 50 per piece, so 300 per weight. They cannot be sold, so they are not on the Trading Post. Laurel, fractal and karma vendors sell them, and the Gift of Battle track pays some. See the Obsidian Shards guide.",
+       "items": [
+        {
+         "id": 19925
+        }
+       ]
+      },
+      {
+       "title": "Cube of Stabilized Dark Energy",
+       "text": "You craft the cube yourself, at crafting level 500 in any one discipline. See the Dark Energy and Matrix guide for the parts.",
+       "items": [
+        {
+         "id": 73137
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "triumphant-dedication",
+   "title": "Gift of War Dedication",
+   "group": "Materials",
+   "summary": "You need one per armor piece, so six for a full weight. You make it in the Mystic Forge from a Certificate of Honor, a Certificate of Heroics, a Glob of Condensed Spirit Energy and 250 Memories of Battle. The War Razor sells the three parts. You can buy the Memories of Battle on the Trading Post. This is the easiest gift.",
+   "items": [
+    {
+     "id": 83259
+    },
+    {
+     "id": 83620
+    },
+    {
+     "id": 84099
+    },
+    {
+     "id": 83082
+    },
+    {
+     "id": 71581
+    },
+    {
+     "id": 15,
+     "kind": "currency"
+    },
+    {
+     "id": 82,
+     "kind": "currency"
+    },
+    {
+     "id": 23,
+     "kind": "currency"
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Legendary armor",
+     "url": "https://wiki.guildwars2.com/wiki/Legendary_armor"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Legendary Commander War Razor",
+     "url": "https://wiki.guildwars2.com/wiki/Legendary_Commander_War_Razor"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Badge of Honor",
+     "url": "https://wiki.guildwars2.com/wiki/Badge_of_Honor"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Testimony of Castoran Heroics",
+     "url": "https://wiki.guildwars2.com/wiki/Testimony_of_Castoran_Heroics"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Memory of Battle",
+     "url": "https://wiki.guildwars2.com/wiki/Memory_of_Battle"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Overview",
+     "sections": [
+      {
+       "title": "The forge recipe",
+       "text": "Put the four parts into the Mystic Forge to make one gift. One vendor sells the three certificate parts.",
+       "image": "guides/triumphant/diag_dedication.png",
+       "image_note": "The counts are for one Gift of War Dedication.",
+       "items": [
+        {
+         "id": 83259
+        }
+       ]
+      },
+      {
+       "title": "One piece and a full weight",
+       "text": "One piece needs a Certificate of Honor (500 Badges of Honor), a Certificate of Heroics (250 Testimonies of Castoran Heroics), a Glob of Condensed Spirit Energy (100 Spirit Shards) and 250 Memories of Battle. A full weight needs 3,000 Badges, 1,500 Castoran Heroics, 600 Spirit Shards and 1,500 Memories."
+      }
+     ]
+    },
+    {
+     "title": "The vendor",
+     "sections": [
+      {
+       "title": "Buy the three parts",
+       "text": "The Legendary Commander War Razor sells the Certificate of Honor, the Certificate of Heroics and the Glob. You need Heart of Thorns. The War Razor stands in every WvW spawn area. For Burn Razor in Armistice Bastion, see the Gift of War Prowess guide.",
+       "items": [
+        {
+         "id": 83620
+        },
+        {
+         "id": 84099
+        },
+        {
+         "id": 83082
+        }
+       ],
+       "wps": [
+        {
+         "n": 1,
+         "name": "Mist Portals Waypoint",
+         "npc": "Legendary Retired Commander Burn Razor",
+         "note": "Armistice Bastion. Burn Razor stands near the portals and sells the same stock as the War Razor in the spawns. Needs an Armistice Bastion Pass; the War Razor in any WvW spawn is free."
+        }
+       ],
+       "image": "guides/triumphant/bastion_razor.jpg",
+       "image_note": "1 is the Mist Portals Waypoint and 2 is Burn Razor."
+      }
+     ]
+    },
+    {
+     "title": "Badges of Honor",
+     "sections": [
+      {
+       "title": "3000 per weight",
+       "text": "Each Certificate of Honor costs 500 Badges. See the Memories of Battle, Badges of Honor and Castoran Heroics guide.",
+       "items": [
+        {
+         "id": 15,
+         "kind": "currency"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Castoran Heroics",
+     "sections": [
+      {
+       "title": "1500 per weight",
+       "text": "Each Certificate of Heroics costs 250 Testimonies of Castoran Heroics. Skirmish Chests can give them. Old Proof, Desert and Jade Heroics convert one for one at the Heroics Notary, so spend them there first.",
+       "items": [
+        {
+         "id": 82,
+         "kind": "currency"
+        }
+       ]
+      },
+      {
+       "title": "Chests as a budget",
+       "text": "See the Memories of Battle, Badges of Honor and Castoran Heroics guide for how many chests you need."
+      }
+     ]
+    },
+    {
+     "title": "Spirit Shards and Memories",
+     "sections": [
+      {
+       "title": "Glob of Condensed Spirit Energy",
+       "text": "The Glob costs 100 Spirit Shards. Six Globs are 600 shards, on top of the 300 for the Eldritch Scrolls. See the Spirit Shards guide.",
+       "items": [
+        {
+         "id": 83082
+        },
+        {
+         "id": 23,
+         "kind": "currency"
+        }
+       ]
+      },
+      {
+       "title": "Memories of Battle",
+       "text": "You need 250 per piece, so 1,500 per weight. The Hero's pieces use another 1,500. Memories come from the skirmish track and reward tracks, and you can also buy them on the Trading Post. Check the price first. See the Memories of Battle, Badges of Honor and Castoran Heroics guide.",
+       "items": [
+        {
+         "id": 71581
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mentions": [
+  {
+   "id": 24358,
+   "forms": [
+    "Ancient Bone"
+   ]
+  },
+  {
+   "id": 90025,
+   "forms": [
+    "Armistice Bastion Pass"
+   ]
+  },
+  {
+   "id": 24289,
+   "forms": [
+    "Armored Scale"
+   ]
+  },
+  {
+   "id": 15,
+   "forms": [
+    "Badge of Honor",
+    "Badges of Honor"
+   ],
+   "kind": "currency"
+  },
+  {
+   "id": 71994,
+   "forms": [
+    "Ball of Dark Energy"
+   ]
+  },
+  {
+   "id": 84099,
+   "forms": [
+    "Certificate of Heroics",
+    "Certificates of Heroics"
+   ]
+  },
+  {
+   "id": 83620,
+   "forms": [
+    "Certificate of Honor",
+    "Certificates of Honor"
+   ]
+  },
+  {
+   "id": 49960,
+   "forms": [
+    "Chests of the Mists"
+   ]
+  },
+  {
+   "id": 73137,
+   "forms": [
+    "Cube of Stabilized Dark Energy",
+    "Cubes of Stabilized Dark Energy"
+   ]
+  },
+  {
+   "id": 24300,
+   "forms": [
+    "Elaborate Totem"
+   ]
+  },
+  {
+   "id": 20852,
+   "forms": [
+    "Eldritch Scroll",
+    "Eldritch Scrolls"
+   ]
+  },
+  {
+   "id": 46735,
+   "forms": [
+    "Empyreal Fragments"
+   ]
+  },
+  {
+   "id": 24363,
+   "forms": [
+    "Engraved Totem"
+   ]
+  },
+  {
+   "id": 24281,
+   "forms": [
+    "Full Venom Sac"
+   ]
+  },
+  {
+   "id": 19678,
+   "forms": [
+    "Gift of Battle",
+    "Gifts of Battle"
+   ]
+  },
+  {
+   "id": 71655,
+   "forms": [
+    "Gift of Blood"
+   ]
+  },
+  {
+   "id": 71123,
+   "forms": [
+    "Gift of Bones"
+   ]
+  },
+  {
+   "id": 70801,
+   "forms": [
+    "Gift of Claws"
+   ]
+  },
+  {
+   "id": 76530,
+   "forms": [
+    "Gift of Condensed Magic",
+    "Gifts of Condensed Magic"
+   ]
+  },
+  {
+   "id": 70867,
+   "forms": [
+    "Gift of Condensed Might",
+    "Gifts of Condensed Might"
+   ]
+  },
+  {
+   "id": 73196,
+   "forms": [
+    "Gift of Dust"
+   ]
+  },
+  {
+   "id": 75744,
+   "forms": [
+    "Gift of Fangs"
+   ]
+  },
+  {
+   "id": 75299,
+   "forms": [
+    "Gift of Scales"
+   ]
+  },
+  {
+   "id": 73236,
+   "forms": [
+    "Gift of Totems"
+   ]
+  },
+  {
+   "id": 71787,
+   "forms": [
+    "Gift of Venom"
+   ]
+  },
+  {
+   "id": 71008,
+   "forms": [
+    "Gift of War"
+   ]
+  },
+  {
+   "id": 83259,
+   "forms": [
+    "Gift of War Dedication"
+   ]
+  },
+  {
+   "id": 82746,
+   "forms": [
+    "Gift of War Prosperity"
+   ]
+  },
+  {
+   "id": 84168,
+   "forms": [
+    "Gift of War Prowess"
+   ]
+  },
+  {
+   "id": 83082,
+   "forms": [
+    "Glob of Condensed Spirit Energy",
+    "Globs of Condensed Spirit Energy"
+   ]
+  },
+  {
+   "id": 80685,
+   "forms": [
+    "Grandmaster Armorsmith's Marks"
+   ]
+  },
+  {
+   "id": 80799,
+   "forms": [
+    "Grandmaster Leatherworker's Marks"
+   ]
+  },
+  {
+   "id": 87557,
+   "forms": [
+    "Grandmaster Mark Shards"
+   ]
+  },
+  {
+   "id": 80857,
+   "forms": [
+    "Grandmaster Tailor's Marks"
+   ]
+  },
+  {
+   "id": 92870,
+   "forms": [
+    "Guildrider Warclaw Skin"
+   ]
+  },
+  {
+   "id": 24345,
+   "forms": [
+    "Heavy Bone"
+   ]
+  },
+  {
+   "id": 78961,
+   "forms": [
+    "Hero Weapon Box"
+   ]
+  },
+  {
+   "id": 24299,
+   "forms": [
+    "Intricate Totem"
+   ]
+  },
+  {
+   "id": 24341,
+   "forms": [
+    "Large Bone"
+   ]
+  },
+  {
+   "id": 24350,
+   "forms": [
+    "Large Claw"
+   ]
+  },
+  {
+   "id": 24356,
+   "forms": [
+    "Large Fang"
+   ]
+  },
+  {
+   "id": 24288,
+   "forms": [
+    "Large Scale"
+   ]
+  },
+  {
+   "id": 79004,
+   "forms": [
+    "Legacy Armor Box"
+   ]
+  },
+  {
+   "id": 83584,
+   "forms": [
+    "Legendary War Insight",
+    "Legendary War Insights"
+   ]
+  },
+  {
+   "id": 71581,
+   "forms": [
+    "Memory of Battle",
+    "Memories of Battle"
+   ]
+  },
+  {
+   "id": 99787,
+   "forms": [
+    "Mist-Hardened Lockboxes"
+   ]
+  },
+  {
+   "id": 100096,
+   "forms": [
+    "Mist-Hardened Transcendent Chest"
+   ]
+  },
+  {
+   "id": 19675,
+   "forms": [
+    "Mystic Clover",
+    "Mystic Clovers"
+   ]
+  },
+  {
+   "id": 19925,
+   "forms": [
+    "Obsidian Shard",
+    "Obsidian Shards"
+   ]
+  },
+  {
+   "id": 24277,
+   "forms": [
+    "Pile of Crystalline Dust",
+    "Crystalline Dust"
+   ]
+  },
+  {
+   "id": 24276,
+   "forms": [
+    "Pile of Incandescent Dust"
+   ]
+  },
+  {
+   "id": 24275,
+   "forms": [
+    "Pile of Luminous Dust"
+   ]
+  },
+  {
+   "id": 24274,
+   "forms": [
+    "Pile of Radiant Dust"
+   ]
+  },
+  {
+   "id": 24282,
+   "forms": [
+    "Potent Venom Sac"
+   ]
+  },
+  {
+   "id": 24283,
+   "forms": [
+    "Powerful Venom Sac"
+   ]
+  },
+  {
+   "id": 31,
+   "forms": [
+    "Proofs of Heroics"
+   ],
+   "kind": "currency"
+  },
+  {
+   "id": 71428,
+   "forms": [
+    "Resonating Sliver"
+   ]
+  },
+  {
+   "id": 24349,
+   "forms": [
+    "Sharp Claw"
+   ]
+  },
+  {
+   "id": 24355,
+   "forms": [
+    "Sharp Fang"
+   ]
+  },
+  {
+   "id": 81324,
+   "forms": [
+    "Skirmish Chest",
+    "Skirmish Chests"
+   ]
+  },
+  {
+   "id": 26,
+   "forms": [
+    "Skirmish Claim Ticket",
+    "Skirmish Claim Tickets"
+   ],
+   "kind": "currency"
+  },
+  {
+   "id": 24287,
+   "forms": [
+    "Smooth Scale"
+   ]
+  },
+  {
+   "id": 23,
+   "forms": [
+    "Spirit Shard",
+    "Spirit Shards"
+   ],
+   "kind": "currency"
+  },
+  {
+   "id": 73248,
+   "forms": [
+    "Stabilizing Matrix"
+   ]
+  },
+  {
+   "id": 82,
+   "forms": [
+    "Testimony of Castoran Heroics",
+    "Testimonies of Castoran Heroics"
+   ],
+   "kind": "currency"
+  },
+  {
+   "id": 84978,
+   "forms": [
+    "Testimonies of Desert Heroics"
+   ]
+  },
+  {
+   "id": 97457,
+   "forms": [
+    "Testimonies of Jade Heroics"
+   ]
+  },
+  {
+   "id": 90075,
+   "forms": [
+    "The Warclaw"
+   ]
+  },
+  {
+   "id": 43741,
+   "forms": [
+    "Tomes of Knowledge"
+   ]
+  },
+  {
+   "id": 99366,
+   "forms": [
+    "Transcendent Chest",
+    "Transcendent Chests"
+   ]
+  },
+  {
+   "id": 78494,
+   "forms": [
+    "Triumphant Armor Box"
+   ]
+  },
+  {
+   "id": 81428,
+   "forms": [
+    "Triumphant Hero's Armguards"
+   ]
+  },
+  {
+   "id": 81304,
+   "forms": [
+    "Triumphant Hero's Breastplate"
+   ]
+  },
+  {
+   "id": 81434,
+   "forms": [
+    "Triumphant Hero's Brigandine"
+   ]
+  },
+  {
+   "id": 81285,
+   "forms": [
+    "Triumphant Hero's Epaulets"
+   ]
+  },
+  {
+   "id": 81315,
+   "forms": [
+    "Triumphant Hero's Faceguard"
+   ]
+  },
+  {
+   "id": 81500,
+   "forms": [
+    "Triumphant Hero's Footgear"
+   ]
+  },
+  {
+   "id": 81349,
+   "forms": [
+    "Triumphant Hero's Gauntlets"
+   ]
+  },
+  {
+   "id": 81279,
+   "forms": [
+    "Triumphant Hero's Leggings"
+   ]
+  },
+  {
+   "id": 81386,
+   "forms": [
+    "Triumphant Hero's Legguards"
+   ]
+  },
+  {
+   "id": 81418,
+   "forms": [
+    "Triumphant Hero's Legplates"
+   ]
+  },
+  {
+   "id": 81476,
+   "forms": [
+    "Triumphant Hero's Masque"
+   ]
+  },
+  {
+   "id": 81333,
+   "forms": [
+    "Triumphant Hero's Pauldrons"
+   ]
+  },
+  {
+   "id": 81338,
+   "forms": [
+    "Triumphant Hero's Raiment"
+   ]
+  },
+  {
+   "id": 81420,
+   "forms": [
+    "Triumphant Hero's Shinplates"
+   ]
+  },
+  {
+   "id": 81446,
+   "forms": [
+    "Triumphant Hero's Shoulderguards"
+   ]
+  },
+  {
+   "id": 81336,
+   "forms": [
+    "Triumphant Hero's Wargreaves"
+   ]
+  },
+  {
+   "id": 81330,
+   "forms": [
+    "Triumphant Hero's Warhelm"
+   ]
+  },
+  {
+   "id": 81489,
+   "forms": [
+    "Triumphant Hero's Wristplates"
+   ]
+  },
+  {
+   "id": 24292,
+   "forms": [
+    "Vial of Blood"
+   ]
+  },
+  {
+   "id": 24294,
+   "forms": [
+    "Vial of Potent Blood"
+   ]
+  },
+  {
+   "id": 24295,
+   "forms": [
+    "Vial of Powerful Blood"
+   ]
+  },
+  {
+   "id": 24293,
+   "forms": [
+    "Vial of Thick Blood"
+   ]
+  },
+  {
+   "id": 24351,
+   "forms": [
+    "Vicious Claw"
+   ]
+  },
+  {
+   "id": 24357,
+   "forms": [
+    "Vicious Fang"
+   ]
+  },
+  {
+   "id": 104570,
+   "forms": [
+    "WvW Exclusives Choice Chest"
+   ]
+  },
+  {
+   "id": 26,
+   "forms": [
+    "WvW Skirmish Claim Ticket",
+    "Skirmish Claim Ticket",
+    "Skirmish Claim Tickets"
+   ],
+   "kind": "currency"
+  },
+  {
+   "id": 108838,
+   "forms": [
+    "WvW Weapons Locker"
+   ]
+  }
+ ]
+}

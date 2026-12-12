@@ -1,0 +1,30 @@
+{
+ "_about": "Crafting recipes for the Perfected Envoy materials, by item id; merged over Data/shared/recipes.json. Hand-edited from public game data (GW2 API /v2/recipes and the wiki).",
+ "items": {
+  "68944": "Auric Sliver",
+  "69432": "Pile of Auric Dust",
+  "73537": "Auric Ingot"
+ },
+ "recipes": [
+  {
+   "out": 73537,
+   "source": "Crafting",
+   "disciplines": "Artificer, Weaponsmith, Huntsman",
+   "rating": 400,
+   "qty": 1,
+   "upper": 0,
+   "chance": 0,
+   "sheet": "any Exalted weapon core recipe",
+   "ings": [
+    [
+     69432,
+     30
+    ],
+    [
+     68944,
+     30
+    ]
+   ]
+  }
+ ]
+}

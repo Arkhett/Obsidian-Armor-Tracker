@@ -1,0 +1,60 @@
+{
+  "id": "ardent",
+  "name": "Ardent Glorious Armor",
+  "piece_word": "Ardent Glorious",
+  "features": [ "api_today", "variants" ],
+  "variants_label": "Variant skins",
+  "variants_description": "Also show the Glorious Hero's and Mistforged Glorious Hero's skins on the Pieces tab: which ones you have, and what the missing ones cost. Off hides them.",
+  "variants": [
+    {
+      "name": "Glorious Hero's",
+      "how": "Glorious Victor's Armor Box from Lambdin the Latish (Heart of the Mists). Vouchers come only from placing 1st to 4th in Monthly Automated Tournaments.",
+      "slot_costs": [
+        [ { "name": "PvP Tournament Voucher", "qty": 10 } ],
+        [ { "name": "PvP Tournament Voucher", "qty": 10 } ],
+        [ { "name": "PvP Tournament Voucher", "qty": 10 } ],
+        [ { "name": "PvP Tournament Voucher", "qty": 10 } ],
+        [ { "name": "PvP Tournament Voucher", "qty": 10 } ],
+        [ { "name": "PvP Tournament Voucher", "qty": 10 } ]
+      ],
+      "skins": {
+        "Heavy": [ 5603, 5605, 5599, 5600, 5604, 5601 ],
+        "Medium": [ 5615, 5617, 5613, 5614, 5616, 5612 ],
+        "Light": [ 5609, 5611, 5607, 5608, 5610, 5606 ]
+      }
+    },
+    {
+      "name": "Mistforged Glorious Hero's",
+      "how": "Ascended Armor League Vendor (Hall of Memories, Heart of the Mists). Needs PvP rank 100 and the Ardent Glorious or Glorious Hero's skin of the same slot. Lambdin also sells a Mistforged box for 10 Tournament Vouchers.",
+      "slot_costs": [
+        [ { "name": "Ascended Shard of Glory", "qty": 100 }, { "name": "Grandmaster Mark", "qty": 3 }, { "name": "Shard of Glory", "qty": 250 }, { "name": "Glob of Ectoplasm", "qty": 20 } ],
+        [ { "name": "Ascended Shard of Glory", "qty": 100 }, { "name": "Grandmaster Mark", "qty": 3 }, { "name": "Shard of Glory", "qty": 250 }, { "name": "Glob of Ectoplasm", "qty": 20 } ],
+        [ { "name": "Ascended Shard of Glory", "qty": 250 }, { "name": "Grandmaster Mark", "qty": 4 }, { "name": "Shard of Glory", "qty": 250 }, { "name": "Glob of Ectoplasm", "qty": 50 } ],
+        [ { "name": "Ascended Shard of Glory", "qty": 100 }, { "name": "Grandmaster Mark", "qty": 3 }, { "name": "Shard of Glory", "qty": 250 }, { "name": "Glob of Ectoplasm", "qty": 20 } ],
+        [ { "name": "Ascended Shard of Glory", "qty": 150 }, { "name": "Grandmaster Mark", "qty": 4 }, { "name": "Shard of Glory", "qty": 250 }, { "name": "Glob of Ectoplasm", "qty": 30 } ],
+        [ { "name": "Ascended Shard of Glory", "qty": 100 }, { "name": "Grandmaster Mark", "qty": 3 }, { "name": "Shard of Glory", "qty": 250 }, { "name": "Glob of Ectoplasm", "qty": 20 } ]
+      ],
+      "skins": {
+        "Heavy": [ 8465, 8498, 8476, 8483, 8485, 8490 ],
+        "Medium": [ 8484, 8487, 8496, 8468, 8478, 8502 ],
+        "Light": [ 8481, 8486, 8480, 8495, 8475, 8492 ]
+      },
+      "extra_label": "Slumbering coat (no glowing tendrils), unlocked with the coat",
+      "extra_skins": { "Heavy": 8531, "Medium": 8542, "Light": 8517 }
+    }
+  ],
+  "palette": {
+    "accent": [ 225, 70, 80 ],
+    "title": [ 250, 225, 170 ],
+    "text": [ 236, 224, 222 ],
+    "muted": [ 170, 140, 140 ],
+    "head": [ 215, 170, 95 ],
+    "shade": [ 20, 6, 10, 62 ],
+    "card": [ 32, 10, 16, 70 ],
+    "row_alt": [ 28, 8, 14, 55 ],
+    "hover": [ 225, 70, 80, 12 ],
+    "edge": [ 215, 170, 95, 28 ],
+    "track": [ 12, 3, 5, 80 ],
+    "line": [ 215, 170, 95, 25 ]
+  }
+}

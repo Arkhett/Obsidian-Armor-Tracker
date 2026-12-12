@@ -1,0 +1,55 @@
+// Definition of one legendary armor set, read from the set's set.json.
+// Used by the loader, the recipe tree, the theme and the Suffused tier 2 code.
+using System.Collections.Generic;
+using System.IO;
+using Newtonsoft.Json;
+
+namespace LLLA.Core
+{
+    /// <summary>
+    /// One legendary armor set (Data/&lt;set&gt;/set.json): its name and which Obsidian-only parts of the module it uses.
+    /// Everything else is shared: a set differs by its data files, not by code.
+    /// </summary>
+    public class SetDef
+    {
+        /// <summary>Folder name under Data/ and in the module's save folder ("obsidian").</summary>
+        public string Id = "obsidian";
+        /// <summary>Shown in Settings and titles ("Obsidian Armor").</summary>
+        public string Name = "Obsidian Armor";
+        /// <summary>Word between weight and slot in a piece name ("Light Obsidian Helm").</summary>
+        public string PieceWord = "Obsidian";
+        /// <summary>Where a finished piece is made, and the note shown with it in the recipe tree.</summary>
+        public string PieceWhere = "Mystic Forge", PieceNote = "The Mystic Forge makes the piece from the precursor and the gifts.";
+        /// <summary>Optional parts this set uses: "map_gifts", "suffused", "variants", "api_today".</summary>
+        public List<string> Features = new List<string>();
+
+        /// <summary>Window colours (UI Theme.Apply): name -> [r, g, b] or [r, g, b, opacity %]; empty = the Obsidian look.</summary>
+        public Dictionary<string, int[]> Palette = new Dictionary<string, int[]>();
+
+        /// <summary>Tier 2 skin data for the "suffused" feature; null when the set has none.</summary>
+        public SuffusedDef Suffused;
+
+        /// <summary>Other skin sets of the same legendary, for the "variants" feature; empty when the set has none.</summary>
+        public List<VariantDef> Variants = new List<VariantDef>();
+        /// <summary>Settings toggle label and description for the "variants" feature.</summary>
+        public string VariantsLabel = "Variant skins", VariantsDescription = "";
+
+        /// <summary>True when the set has extra skins the "Suffused/variants" setting shows or hides.</summary>
+        public bool HasVariantSkins => Has("suffused") || Has("variants");
+
+        /// <summary>True when the set uses the optional part <paramref name="feature"/>.</summary>
+        public bool Has(string feature) => Features.Contains(feature);
+
+        /// <summary>Reads a set from JSON text; the default set when the text is empty.</summary>
+        public static SetDef Parse(string json) => JsonConvert.DeserializeObject<SetDef>(json, Req.JsonSettings) ?? new SetDef();
+
+        /// <summary>Reads a set from a stream holding set.json.</summary>
+        public static SetDef Load(Stream stream)
+        {
+            using (var reader = new StreamReader(stream)) return Parse(reader.ReadToEnd());
+        }
+
+        /// <summary>The set used when set.json is missing: Obsidian with every feature on.</summary>
+        public static SetDef Obsidian() => new SetDef { Features = { "map_gifts", "suffused" } };
+    }
+}

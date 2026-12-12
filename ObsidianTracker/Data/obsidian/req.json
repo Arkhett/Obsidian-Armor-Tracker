@@ -1,0 +1,2664 @@
+{
+ "_about": "Requirements for one Obsidian armor set. \"$weight\" markers hold values that differ by armor weight (light, medium, heavy). kind: wallet = currency id, item = item id (counted across material storage, bank, shared slots and all characters), name = matched by item name when the id is unknown; \"plus\" adds intermediate items you already made. Compiled from public game data (GW2 API and wiki).",
+ "materials": [
+  {
+   "key": "fine_rift",
+   "name": "Fine Rift Essence",
+   "kind": "wallet",
+   "id": 78,
+   "need": 21000,
+   "group": "Farm (time-gated)",
+   "used_for": "Amalgamated Rift Essence (250 each, 84 total)",
+   "how": "Convergences (12-25 Fine each), weekly Convergence Extractions, rift hunting with Kryptis Motivations after a Convergence (Extractor buff). Lady Elyssa's rift trails (a Blish Pathing pack) mark the rifts.",
+   "plus": [
+    {
+     "kind": "item",
+     "id": 100930,
+     "mult": 250
+    }
+   ]
+  },
+  {
+   "key": "mw_rift",
+   "name": "Masterwork Rift Essence",
+   "kind": "wallet",
+   "id": 80,
+   "need": 8400,
+   "group": "Farm (time-gated)",
+   "used_for": "Amalgamated Rift Essence (100 each)",
+   "how": "Same as Fine Rift Essence.",
+   "plus": [
+    {
+     "kind": "item",
+     "id": 100930,
+     "mult": 100
+    }
+   ]
+  },
+  {
+   "key": "rare_rift",
+   "name": "Rare Rift Essence",
+   "kind": "wallet",
+   "id": 79,
+   "need": 4200,
+   "group": "Farm (time-gated)",
+   "used_for": "Amalgamated Rift Essence (50 each)",
+   "how": "Same as Fine Rift Essence. Do NOT refine into Purified Rift Essence.",
+   "plus": [
+    {
+     "kind": "item",
+     "id": 100930,
+     "mult": 50
+    }
+   ]
+  },
+  {
+   "key": "amalg",
+   "name": "Amalgamated Rift Essence",
+   "kind": "item",
+   "id": 100930,
+   "need": 84,
+   "group": "Craft",
+   "used_for": "Gift of Expertise (12 each) + Arcanum unlocks (12)",
+   "how": "Craft at any 400 discipline (recipe 50s from Lyhr): 250 Fine + 100 Masterwork + 50 Rare essence + 50 Ecto. Only craft when you are ready to make the gift.",
+   "info_only": true
+  },
+  {
+   "key": "ecto",
+   "name": "Glob of Ectoplasm",
+   "kind": "item",
+   "id": 19721,
+   "need": 4200,
+   "group": "Buy",
+   "used_for": "Amalgamated Rift Essence (50 each)",
+   "how": "Trading post buy orders, or salvage level 68+ rare and exotic gear.",
+   "plus": [
+    {
+     "kind": "item",
+     "id": 100930,
+     "mult": 50
+    }
+   ]
+  },
+  {
+   "key": "notes",
+   "name": "Research Note",
+   "kind": "wallet",
+   "id": 61,
+   "need": 21000,
+   "group": "Farm",
+   "used_for": "Hydrocatalytic Reagents for Gift of Research (2,500 per piece) + Arcanum (6,000)",
+   "how": "Craft cheap items with 'Automatically salvage output with a research kit' ticked. Salvage unwanted crafted items with a Research Kit (not confirmed for ascended gear).",
+   "plus": [
+    {
+     "kind": "item",
+     "id": 95813,
+     "mult": 5
+    }
+   ]
+  },
+  {
+   "key": "thermo",
+   "name": "Thermocatalytic Reagent",
+   "kind": "item",
+   "id": 46747,
+   "need": 1500,
+   "group": "Buy",
+   "used_for": "Gift of Research (250 per piece)",
+   "how": "Master craftsman vendors (cheapest) or trading post."
+  },
+  {
+   "key": "eol",
+   "name": "Exotic Essence of Luck",
+   "kind": "item",
+   "id": 45178,
+   "need": 1500,
+   "group": "Farm",
+   "used_for": "Gift of Research (250 per piece)",
+   "how": "Salvage gear; upgrade lower Essences of Luck with your Artificer. Never double-click them (that consumes them)."
+  },
+  {
+   "key": "clover",
+   "name": "Mystic Clover",
+   "kind": "item",
+   "id": 19675,
+   "need": 66,
+   "group": "Farm (time-gated)",
+   "used_for": "Gift of Prosperity (9 per piece) + Arcanum (12)",
+   "how": "Wizard's Vault (20/season), Raid vendor 15/week, Miyani 10/week, Fractal vendor, WvW/PvP vendors 5/week, Mystic Forge gamble."
+  },
+  {
+   "key": "tokens",
+   "name": "Provisioner Token",
+   "kind": "wallet",
+   "id": 29,
+   "need": 300,
+   "group": "Farm (time-gated)",
+   "used_for": "Gift of Craftsmanship (50 per piece)",
+   "how": "Weekly: city provisioners and Heart of Thorns material tabs, 7 trades per tab (Today tab counts them). Daily: Skywatch, Amnytas, Nayos and Janthir vendors take 1 rotating material per token. No limit: Rend Scorchmaul in the Wizard's Tower takes Charged Quartz."
+  },
+  {
+   "key": "spirit",
+   "name": "Spirit Shard",
+   "kind": "wallet",
+   "id": 23,
+   "need": 300,
+   "group": "Farm",
+   "used_for": "Eldritch Scroll (50 per piece)",
+   "how": "Random drops at level 80, the daily Treasure Mushroom (HoT/LWS3), and 1 per 254,000 XP gained at level 80 once mastery XP is full. Eldritch Scroll from Miyani / Mystic Forge attendants."
+  },
+  {
+   "key": "obsidian",
+   "name": "Obsidian Shard",
+   "kind": "item",
+   "id": 19925,
+   "need": 300,
+   "group": "Farm",
+   "used_for": "Gift of Expertise (50 per piece)",
+   "how": "Karma: Tactician Deathstrider, Straits of Devastation (after the Temple of Balthazar meta)."
+  },
+  {
+   "key": "matrix",
+   "name": "Stabilizing Matrix",
+   "kind": "item",
+   "id": 73248,
+   "need": 450,
+   "group": "Buy",
+   "used_for": "Cube of Stabilized Dark Energy (75 per piece)",
+   "how": "Trading post, or Fractal rewards."
+  },
+  {
+   "key": "dark_ball",
+   "name": "Ball of Dark Energy",
+   "kind": "item",
+   "id": 71994,
+   "need": 6,
+   "group": "Farm",
+   "used_for": "Cube of Stabilized Dark Energy (1 per piece)",
+   "how": "Salvage ascended armor/weapons with an Ascended Salvage Tool (guaranteed)."
+  },
+  {
+   "key": "coins",
+   "name": "Ancient Coin",
+   "kind": "wallet",
+   "id": 66,
+   "need": 1500,
+   "group": "Farm",
+   "used_for": "Gift of Persistence (250 per piece)",
+   "how": "Lesser/Greater Arcane Chests (open Greater ones daily)."
+  },
+  {
+   "key": "static",
+   "name": "Static Charge",
+   "kind": "wallet",
+   "id": 72,
+   "need": 1500,
+   "group": "Farm",
+   "used_for": "Gift of Persistence (250 per piece)",
+   "how": "Skywatch Archipelago events and meta."
+  },
+  {
+   "key": "stardust",
+   "name": "Pinch of Stardust",
+   "kind": "wallet",
+   "id": 73,
+   "need": 1500,
+   "group": "Farm",
+   "used_for": "Gift of Persistence (250 per piece)",
+   "how": "Amnytas events and meta."
+  },
+  {
+   "key": "gasp",
+   "name": "Calcified Gasp",
+   "kind": "wallet",
+   "id": 75,
+   "need": 1500,
+   "group": "Farm",
+   "used_for": "Gift of Persistence (250 per piece)",
+   "how": "Inner Nayos events and metas."
+  },
+  {
+   "key": "lightning",
+   "name": "Case of Captured Lightning",
+   "kind": "item",
+   "id": 100267,
+   "need": 36,
+   "group": "Farm (time-gated)",
+   "used_for": "Gift of Stormy Skies (5 per piece) + Arcanum (6)",
+   "how": "A choice in the Skywatch Hero's Choice Chest ('Unlocking the Wizard's Tower' meta) or the Citadel of Zakiros chest. Or buy from the 5 Skywatch vendors (Astral Ward Protector, Deldrimor Dwarf, Kestrel Watchkeeper, Researcher, Zaishen Warrior) for 250 Static Charge each."
+  },
+  {
+   "key": "pouch",
+   "name": "Pouch of Stardust",
+   "kind": "item",
+   "id": 99964,
+   "need": 36,
+   "group": "Farm (time-gated)",
+   "used_for": "Gift of Stormy Skies (5 per piece) + Arcanum (6)",
+   "how": "Daily: Amnytas meta 'Defense of Amnytas'. Or buy from Astral Ward vendors in Amnytas for 250 Pinch of Stardust each."
+  },
+  {
+   "key": "clot",
+   "name": "Clot of Congealed Screams",
+   "kind": "item",
+   "id": 100098,
+   "need": 36,
+   "group": "Farm (time-gated)",
+   "used_for": "Gift of Stormy Skies (5 per piece) + Arcanum (6)",
+   "how": "A choice in the Inner Nayos Hero's Choice Chest (Road to Heitor or Fangs That Gnash, one chest a day in total) or the Citadel chest. Or buy from Astral Ward Mage/Skirmisher in Inner Nayos for 250 Calcified Gasp each."
+  },
+  {
+   "key": "gift_sky",
+   "name": "Gift of Skywatch Archipelago",
+   "kind": "item",
+   "id": 100544,
+   "need": 6,
+   "group": "Farm",
+   "used_for": "Gift of the Astral Ward (1 per piece)",
+   "how": "Map completion of Skywatch; repeat via lanterns (Chest of the Obscure). After 'Illuminating Skywatch Archipelago': buy for 13 Case of Captured Lightning."
+  },
+  {
+   "key": "gift_amn",
+   "name": "Gift of Amnytas",
+   "kind": "item",
+   "id": 100798,
+   "need": 6,
+   "group": "Farm",
+   "used_for": "Gift of the Astral Ward (1 per piece)",
+   "how": "Map completion of Amnytas; lanterns. After 'Illuminating Amnytas': buy for 13 Pouch of Stardust."
+  },
+  {
+   "key": "gift_in",
+   "name": "Gift of Inner Nayos",
+   "kind": "item",
+   "id": 101595,
+   "need": 6,
+   "group": "Farm",
+   "used_for": "Gift of the Astral Ward (1 per piece)",
+   "how": "Inner Nayos lanterns, Inner Nayos Mastery II. After 'Illuminating Inner Nayos': buy for 13 Clots (3,250 Calcified Gasp if you buy the Clots)."
+  },
+  {
+   "key": "lvc",
+   "name": "Lesser Vision Crystal",
+   "kind": "name",
+   "id": null,
+   "need": 6,
+   "group": "Craft",
+   "used_for": "Arcanum of Astral armor (1 per piece)",
+   "how": "Craft at 500 Armorsmith/Leatherworker/Tailor: 2 Bloodstone Brick + 2 Dragonite Ingot + 2 Empyreal Star + 1 Augur's Stone."
+  },
+  {
+   "key": "t6_blood",
+   "name": "Vial of Powerful Blood",
+   "kind": "item",
+   "id": 24295,
+   "need": 400,
+   "group": "Buy",
+   "used_for": "Gift of Blood -> Condensed Magic (helm, shoulders, chest) + Arcanum skins",
+   "how": "Trading post buy orders."
+  },
+  {
+   "key": "t5_blood",
+   "name": "Vial of Potent Blood",
+   "kind": "item",
+   "id": 24294,
+   "need": 1000,
+   "group": "Buy",
+   "used_for": "Gift of Blood + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t4_blood",
+   "name": "Vial of Thick Blood",
+   "kind": "item",
+   "id": 24293,
+   "need": 200,
+   "group": "Buy",
+   "used_for": "Gift of Blood + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t3_blood",
+   "name": "Vial of Blood",
+   "kind": "item",
+   "id": 24292,
+   "need": 200,
+   "group": "Buy",
+   "used_for": "Gift of Blood + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t6_venom",
+   "name": "Powerful Venom Sac",
+   "kind": "item",
+   "id": 24283,
+   "need": 500,
+   "group": "Buy",
+   "used_for": "Gift of Venom -> Condensed Magic + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t5_venom",
+   "name": "Potent Venom Sac",
+   "kind": "item",
+   "id": 24282,
+   "need": 1250,
+   "group": "Buy",
+   "used_for": "Gift of Venom + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t4_venom",
+   "name": "Full Venom Sac",
+   "kind": "item",
+   "id": 24281,
+   "need": 250,
+   "group": "Buy",
+   "used_for": "Gift of Venom + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t3_venom",
+   "name": "Venom Sac",
+   "kind": "item",
+   "id": 24280,
+   "need": 250,
+   "group": "Buy",
+   "used_for": "Gift of Venom + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t6_totem",
+   "name": "Elaborate Totem",
+   "kind": "item",
+   "id": 24300,
+   "need": 400,
+   "group": "Buy",
+   "used_for": "Gift of Totems -> Condensed Magic + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t5_totem",
+   "name": "Intricate Totem",
+   "kind": "item",
+   "id": 24299,
+   "need": 1000,
+   "group": "Buy",
+   "used_for": "Gift of Totems + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t4_totem",
+   "name": "Engraved Totem",
+   "kind": "item",
+   "id": 24363,
+   "need": 200,
+   "group": "Buy",
+   "used_for": "Gift of Totems + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t3_totem",
+   "name": "Totem",
+   "kind": "item",
+   "id": 24298,
+   "need": 200,
+   "group": "Buy",
+   "used_for": "Gift of Totems + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t6_dust",
+   "name": "Pile of Crystalline Dust",
+   "kind": "item",
+   "id": 24277,
+   "need": 500,
+   "group": "Buy",
+   "used_for": "Gift of Dust -> Condensed Magic + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t5_dust",
+   "name": "Pile of Incandescent Dust",
+   "kind": "item",
+   "id": 24276,
+   "need": 1250,
+   "group": "Buy",
+   "used_for": "Gift of Dust + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t4_dust",
+   "name": "Pile of Luminous Dust",
+   "kind": "item",
+   "id": 24275,
+   "need": 250,
+   "group": "Buy",
+   "used_for": "Gift of Dust + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t3_dust",
+   "name": "Pile of Radiant Dust",
+   "kind": "item",
+   "id": 24274,
+   "need": 250,
+   "group": "Buy",
+   "used_for": "Gift of Dust + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t6_fang",
+   "name": "Vicious Fang",
+   "kind": "item",
+   "id": 24357,
+   "need": 400,
+   "group": "Buy",
+   "used_for": "Gift of Fangs -> Condensed Might (gloves, legs, boots) + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t5_fang",
+   "name": "Large Fang",
+   "kind": "item",
+   "id": 24356,
+   "need": 1000,
+   "group": "Buy",
+   "used_for": "Gift of Fangs + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t4_fang",
+   "name": "Sharp Fang",
+   "kind": "item",
+   "id": 24355,
+   "need": 200,
+   "group": "Buy",
+   "used_for": "Gift of Fangs + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t3_fang",
+   "name": "Fang",
+   "kind": "item",
+   "id": 24354,
+   "need": 200,
+   "group": "Buy",
+   "used_for": "Gift of Fangs + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t6_scale",
+   "name": "Armored Scale",
+   "kind": "item",
+   "id": 24289,
+   "need": 400,
+   "group": "Buy",
+   "used_for": "Gift of Scales -> Condensed Might + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t5_scale",
+   "name": "Large Scale",
+   "kind": "item",
+   "id": 24288,
+   "need": 1000,
+   "group": "Buy",
+   "used_for": "Gift of Scales + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t4_scale",
+   "name": "Smooth Scale",
+   "kind": "item",
+   "id": 24287,
+   "need": 200,
+   "group": "Buy",
+   "used_for": "Gift of Scales + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t3_scale",
+   "name": "Scale",
+   "kind": "item",
+   "id": 24286,
+   "need": 200,
+   "group": "Buy",
+   "used_for": "Gift of Scales + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t6_claw",
+   "name": "Vicious Claw",
+   "kind": "item",
+   "id": 24351,
+   "need": 500,
+   "group": "Buy",
+   "used_for": "Gift of Claws -> Condensed Might + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t5_claw",
+   "name": "Large Claw",
+   "kind": "item",
+   "id": 24350,
+   "need": 1250,
+   "group": "Buy",
+   "used_for": "Gift of Claws + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t4_claw",
+   "name": "Sharp Claw",
+   "kind": "item",
+   "id": 24349,
+   "need": 250,
+   "group": "Buy",
+   "used_for": "Gift of Claws + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t3_claw",
+   "name": "Claw",
+   "kind": "item",
+   "id": 24348,
+   "need": 250,
+   "group": "Buy",
+   "used_for": "Gift of Claws + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t6_bone",
+   "name": "Ancient Bone",
+   "kind": "item",
+   "id": 24358,
+   "need": 500,
+   "group": "Buy",
+   "used_for": "Gift of Bones -> Condensed Might + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t5_bone",
+   "name": "Large Bone",
+   "kind": "item",
+   "id": 24341,
+   "need": 1250,
+   "group": "Buy",
+   "used_for": "Gift of Bones + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t4_bone",
+   "name": "Heavy Bone",
+   "kind": "item",
+   "id": 24345,
+   "need": 250,
+   "group": "Buy",
+   "used_for": "Gift of Bones + Arcanum skins",
+   "how": "Trading post."
+  },
+  {
+   "key": "t3_bone",
+   "name": "Bone",
+   "kind": "item",
+   "id": 24344,
+   "need": 250,
+   "group": "Buy",
+   "used_for": "Gift of Bones + Arcanum skins",
+   "how": "Trading post."
+  }
+ ],
+ "mastery_achievements": [
+  {
+   "id": 7089,
+   "name": "Mabon's Fate",
+   "type": "Story"
+  },
+  {
+   "id": 7211,
+   "name": "Into the Obscure",
+   "type": "Story"
+  },
+  {
+   "id": 7221,
+   "name": "The World Spire",
+   "type": "Story"
+  },
+  {
+   "id": 7172,
+   "name": "Treachery",
+   "type": "Story"
+  },
+  {
+   "id": 7656,
+   "name": "The Survivors",
+   "type": "Story"
+  },
+  {
+   "id": 7710,
+   "name": "Duress",
+   "type": "Story"
+  },
+  {
+   "id": 7728,
+   "name": "Heitor's Gate",
+   "type": "Story"
+  },
+  {
+   "id": 7825,
+   "name": "The War Council",
+   "type": "Story"
+  },
+  {
+   "id": 7826,
+   "name": "Forced Hand",
+   "type": "Story"
+  },
+  {
+   "id": 7815,
+   "name": "Eventide's March",
+   "type": "Story"
+  },
+  {
+   "id": 8021,
+   "name": "Desperate Measures",
+   "type": "Story"
+  },
+  {
+   "id": 8024,
+   "name": "Sovereign of Nayos",
+   "type": "Story"
+  },
+  {
+   "id": 7984,
+   "name": "The Eleventh Hour",
+   "type": "Story"
+  },
+  {
+   "id": 7104,
+   "name": "Act 1 Mastery",
+   "type": "Story meta"
+  },
+  {
+   "id": 7203,
+   "name": "Act 2 Mastery",
+   "type": "Story meta"
+  },
+  {
+   "id": 7014,
+   "name": "Act 3 Mastery",
+   "type": "Story meta"
+  },
+  {
+   "id": 6970,
+   "name": "Skyscale Target Practice in Skywatch: Silver",
+   "type": "Adventure (quick)"
+  },
+  {
+   "id": 6982,
+   "name": "Wizard's Tower: Skyscale Target Practice Silver",
+   "type": "Adventure (quick)"
+  },
+  {
+   "id": 8011,
+   "name": "Skyscale Target Practice in Amnytas: Silver",
+   "type": "Adventure (quick)"
+  },
+  {
+   "id": 8036,
+   "name": "Skyscale Target Practice in Inner Nayos: Silver",
+   "type": "Adventure (quick)"
+  },
+  {
+   "id": 7066,
+   "name": "Wizard's Tower: Fly by Night Silver",
+   "type": "Adventure (quick)"
+  },
+  {
+   "id": 7148,
+   "name": "Hide-and-Seek in the Wizard's Tower: Master",
+   "type": "Adventure (quick)"
+  },
+  {
+   "id": 7173,
+   "name": "Wizard's Tower Trial: Gold",
+   "type": "Adventure (quick)"
+  },
+  {
+   "id": 7024,
+   "name": "Keep It Up",
+   "type": "Adventure (quick)"
+  },
+  {
+   "id": 7202,
+   "name": "...Back Again",
+   "type": "Adventure (quick)"
+  },
+  {
+   "id": 8046,
+   "name": "Amnytas Supply Run: Silver",
+   "type": "Adventure (quick)"
+  },
+  {
+   "id": 7995,
+   "name": "Nayos Recon Run: Silver",
+   "type": "Adventure (quick)"
+  },
+  {
+   "id": 8031,
+   "name": "Free Kryptis Essence: Silver",
+   "type": "Adventure (quick)"
+  },
+  {
+   "id": 8090,
+   "name": "Reuniting Lost Kryptis: Silver",
+   "type": "Adventure (quick)"
+  },
+  {
+   "id": 7653,
+   "name": "Looking Down from the Edge",
+   "type": "Quick"
+  },
+  {
+   "id": 7102,
+   "name": "Tentacle Toppler",
+   "type": "Close"
+  },
+  {
+   "id": 7705,
+   "name": "Behind Demon Lines",
+   "type": "Close"
+  },
+  {
+   "id": 7668,
+   "name": "Convergence Conqueror",
+   "type": "Comes with farming"
+  },
+  {
+   "id": 7701,
+   "name": "Dead Air",
+   "type": "Inner Nayos"
+  },
+  {
+   "id": 7034,
+   "name": "Fantastic Flying Foxes",
+   "type": "Collection"
+  },
+  {
+   "id": 6965,
+   "name": "Secrets Obscured",
+   "type": "Collection"
+  },
+  {
+   "id": 6979,
+   "name": "Comrades in Arms",
+   "type": "Collection"
+  },
+  {
+   "id": 7981,
+   "name": "First Journey into the Spider's Lair",
+   "type": "Meta"
+  },
+  {
+   "id": 7801,
+   "name": "Defang the Fangs That Gnash",
+   "type": "Meta"
+  },
+  {
+   "id": 7800,
+   "name": "Inner Nayos Mastery II",
+   "type": "Map meta"
+  },
+  {
+   "id": 8091,
+   "name": "Inner Nayos Mastery III",
+   "type": "Map meta"
+  },
+  {
+   "id": 6991,
+   "name": "Amnytas Mastery",
+   "type": "Map meta"
+  },
+  {
+   "id": 6972,
+   "name": "Bringing Balance",
+   "type": "Events"
+  },
+  {
+   "id": 6974,
+   "name": "Nurture Knowledge",
+   "type": "Events"
+  },
+  {
+   "id": 7035,
+   "name": "Nourish Natural",
+   "type": "Events"
+  },
+  {
+   "id": 7208,
+   "name": "Solidifying Strength",
+   "type": "Events"
+  },
+  {
+   "id": 7176,
+   "name": "Cultivate Celestial",
+   "type": "Events"
+  },
+  {
+   "id": 7222,
+   "name": "Oblige Obscure",
+   "type": "Events"
+  },
+  {
+   "id": 7027,
+   "name": "Protector of Droknar's Light",
+   "type": "Events"
+  },
+  {
+   "id": 7079,
+   "name": "Protector of the Skyward Marches",
+   "type": "Events"
+  },
+  {
+   "id": 7081,
+   "name": "Protector of the Beacon of Ages and Garenhoff",
+   "type": "Events"
+  },
+  {
+   "id": 7159,
+   "name": "Protector of Jade Mech Habitation Zone 03",
+   "type": "Events"
+  },
+  {
+   "id": 7095,
+   "name": "Protector of the Rata Novus Promenade and Primal Maguuma",
+   "type": "Events"
+  },
+  {
+   "id": 7722,
+   "name": "Rebuild and Destroy",
+   "type": "Slow"
+  },
+  {
+   "id": 7719,
+   "name": "Snoren on the Job",
+   "type": "Slow"
+  },
+  {
+   "id": 7707,
+   "name": "Follow the Magic",
+   "type": "Slow"
+  },
+  {
+   "id": 7055,
+   "name": "Rise and Shrine",
+   "type": "Slow"
+  }
+ ],
+ "pieces": [
+  {
+   "order": 1,
+   "slot": "Helm",
+   "gift": "Magical Prosperity (Condensed Magic)",
+   "type": "magic",
+   "item_id": {
+    "$weight": {
+     "light": 101516,
+     "medium": 101614,
+     "heavy": 101544
+    }
+   }
+  },
+  {
+   "order": 2,
+   "slot": "Gloves",
+   "gift": "Mighty Prosperity (Condensed Might)",
+   "type": "might",
+   "item_id": {
+    "$weight": {
+     "light": 101536,
+     "medium": 101570,
+     "heavy": 101609
+    }
+   }
+  },
+  {
+   "order": 3,
+   "slot": "Shoulders",
+   "gift": "Magical Prosperity (Condensed Magic)",
+   "type": "magic",
+   "item_id": {
+    "$weight": {
+     "light": 101462,
+     "medium": 101645,
+     "heavy": 101551
+    }
+   }
+  },
+  {
+   "order": 4,
+   "slot": "Leggings",
+   "gift": "Mighty Prosperity (Condensed Might)",
+   "type": "might",
+   "item_id": {
+    "$weight": {
+     "light": 101501,
+     "medium": 101579,
+     "heavy": 101568
+    }
+   }
+  },
+  {
+   "order": 5,
+   "slot": "Chest",
+   "gift": "Magical Prosperity (Condensed Magic)",
+   "type": "magic",
+   "item_id": {
+    "$weight": {
+     "light": 101499,
+     "medium": 101556,
+     "heavy": 101521
+    }
+   }
+  },
+  {
+   "order": 6,
+   "slot": "Boots",
+   "gift": "Mighty Prosperity (Condensed Might)",
+   "type": "might",
+   "item_id": {
+    "$weight": {
+     "light": 101535,
+     "medium": 101602,
+     "heavy": 101460
+    }
+   }
+  }
+ ],
+ "one_time": [
+  {
+   "task": "Train Astral Ward to 'Obsidian Armor Crafting' (level 5)",
+   "auto": "astral"
+  },
+  {
+   "task": {
+    "$weight": {
+     "light": "Level Tailor to 500 (light armor is crafted by Tailor in the Wizard's Tower)",
+     "medium": "Level Leatherworker to 500 (medium armor is crafted by Leatherworker in the Wizard's Tower)",
+     "heavy": "Level Armorsmith to 500 (heavy armor is crafted by Armorsmith in the Wizard's Tower)"
+    }
+   },
+   "auto": "craft"
+  },
+  {
+   "task": "Buy 'Recipe: Legendary Obsidian Armor' from Lyhr (50 silver)",
+   "auto": null
+  },
+  {
+   "task": "Buy the 8 gift recipes (10 gold each) instead of paying Lyhr ecto every time",
+   "auto": null
+  },
+  {
+   "task": "Complete the 6 Arcanum of Astral collections (Rift Hunter, Astral Ward and Oneiros-Spun skins + boss Lifebloods)",
+   "auto": null
+  },
+  {
+   "task": "Collect 6 boss Lifebloods: Ignaxious, Galene, Nourys, Pherus, Knaebelag, Myros",
+   "auto": null
+  }
+ ],
+ "today": [
+  {
+   "id": "d_runestone",
+   "maps": [
+    1509
+   ],
+   "period": "Daily",
+   "task": "Tier 2 (Suffused): hold a Runestone of Suffusion",
+   "get": "2 Imbued Runes of Suffusion per achievement round (1 rune = 1 Suffused skin from Conri)",
+   "reward": "2 Imbued Runes per round",
+   "need_all": "Only once you have crafted an Obsidian piece. One Runestone at a time; it must stay in your bags while you do the objectives.",
+   "where": "Junior Archivist's Aide Conri, Wizard's Tower, Outer Ring, next to the Forge of Timelessness (needs Wayfinder Mastery).",
+   "how": "Buy a Runestone (5 Amalgamated Rift Essence + 2 Case of Captured Lightning + 2 Pouch of Stardust + 2 Clot of Congealed Screams), then do the 8 objectives of 'Tier 2 Legendary Armor: Suffused Obsidian'.",
+   "link": "https://wiki.guildwars2.com/wiki/Suffused_Obsidian_armor",
+   "auto": {
+    "type": "runestone"
+   },
+   "time_note": "Any time"
+  },
+  {
+   "id": "d_tincture",
+   "maps": [
+    1509
+   ],
+   "period": "Daily",
+   "task": "Tier 2 (Suffused): buy today's Tincture",
+   "get": "Completes one Suffused objective of your choice",
+   "reward": "Skip 1 objective",
+   "need_all": "Optional shortcut, 1 per account per day. Tick it by hand once bought: the API does not show the purchase.",
+   "where": "Junior Archivist's Aide Conri, Wizard's Tower, Outer Ring.",
+   "how": "Buy a Tincture of Distilled ... for 250 Obsidian Shard + 50 Vial of Magic + 50 Vial of Might and use it for the slowest objective.",
+   "link": "https://wiki.guildwars2.com/wiki/Junior_Archivist%27s_Aide_Conri",
+   "auto": {
+    "type": "tincture"
+   },
+   "time_note": "Any time"
+  },
+  {
+   "id": "d_sky",
+   "maps": [
+    1510
+   ],
+   "period": "Daily",
+   "task": "Skywatch meta: Unlocking the Wizard's Tower",
+   "mat": "lightning",
+   "get": "1 Case of Captured Lightning (+ Static Charges)",
+   "need_all": "YES - each of the 3 SotO metas gives a DIFFERENT item, and every piece needs 5 of each.",
+   "where": "Skywatch Archipelago (Wizard's Tower area). Times: Event Table in Blish, or the wiki timer.",
+   "how": "Follow the event chain to the end. The final reward is a Hero's Choice chest (once a day): open it and PICK 'Case of Captured Lightning' (not the Static Charges or Gemstone). Missed it? Buy 1 Case for 250 Static Charges from the Astral Ward vendor.",
+   "link": "https://wiki.guildwars2.com/wiki/Unlocking_the_Wizard%27s_Tower",
+   "auto": {
+    "type": "gain",
+    "kind": "item",
+    "id": 100267,
+    "min": 1,
+    "mapchest": "skywatch_archipelago",
+    "pick": "Case of Captured Lightning"
+   },
+   "schedule": [
+    {
+     "name": "",
+     "start": "01:00",
+     "every": 120,
+     "window": 25
+    }
+   ],
+   "wp": "[&BL4NAAA=]",
+   "wp_name": "Droknar's Light WP",
+   "takes": "~25 min"
+  },
+  {
+   "id": "d_amn",
+   "maps": [
+    1517
+   ],
+   "period": "Daily",
+   "task": "Amnytas meta: Defense of Amnytas",
+   "mat": "pouch",
+   "get": "1 Pouch of Stardust (+ Pinches of Stardust). Boss Nourys also counts for the Astral Heartbeat (chest) Arcanum collection.",
+   "need_all": "YES - unique item (see Skywatch row).",
+   "where": "Amnytas. Times: Event Table in Blish.",
+   "how": "Join the defense events and finish the meta. Open the Hero's Choice chest and PICK 'Pouch of Stardust'. Missed it? Buy 1 Pouch for 250 Pinches of Stardust from the Astral Ward vendor in Amnytas.",
+   "link": "https://wiki.guildwars2.com/wiki/Defense_of_Amnytas",
+   "auto": {
+    "type": "gain",
+    "kind": "item",
+    "id": 99964,
+    "min": 1,
+    "mapchest": "amnytas",
+    "pick": "Pouch of Stardust"
+   },
+   "schedule": [
+    {
+     "name": "",
+     "start": "00:00",
+     "every": 120,
+     "window": 25
+    }
+   ],
+   "wp": "[&BDQOAAA=]",
+   "wp_name": "Bastion of the Natural WP",
+   "takes": "~25 min"
+  },
+  {
+   "id": "d_in",
+   "maps": [
+    1526
+   ],
+   "period": "Daily",
+   "task": "Inner Nayos meta",
+   "mat": "clot",
+   "get": "1 Clot of Congealed Screams (+ Calcified Gasps). Bosses Ignaxious / Knaebelag count for the Astral Thought (helm) / Astral Stride (legs) Arcanum collections.",
+   "need_all": "YES - unique item (see Skywatch row).",
+   "where": "Inner Nayos (unlocked by the SotO story). Times: Event Table in Blish.",
+   "how": "Finish 'The Road to Heitor' (boss Ignaxious) or 'The Fangs That Gnash' (boss Knaebelag). The Inner Nayos Hero's Choice chest (once a day) lets you CHOOSE: pick the Clot of Congealed Screams. Alternative: buy 1 Clot for 250 Calcified Gasp.",
+   "link": "https://wiki.guildwars2.com/wiki/Inner_Nayos",
+   "auto": {
+    "type": "gain",
+    "kind": "item",
+    "id": 100098,
+    "min": 1,
+    "mapchest": "inner_nayos",
+    "pick": "Clot of Congealed Screams"
+   },
+   "schedule": [],
+   "time_note": "No timer - starts when the map is ready (look for a squad in LFG)",
+   "wp": "[&BGYOAAA=]",
+   "wp_name": "Astral Ward Camp WP (Road to Heitor)",
+   "wp2": "[&BHYOAAA=]",
+   "wp2_name": "Forward Bivouac WP (Fangs That Gnash)",
+   "takes": "~25 min"
+  },
+  {
+   "id": "d_conv",
+   "maps": [
+    1509,
+    1523,
+    1571,
+    1627
+   ],
+   "period": "Daily",
+   "task": "Convergence (Outer Nayos) - Hero's Choice chest",
+   "mat": "fine_rift",
+   "get": "Hero's Choice chest: rift essence (100 Fine / 40 Masterwork / 20 Rare) once per day + 6h Rift Essence Extractor buff",
+   "reward": "Pick: rift essence",
+   "need_all": "Once per day is enough for the chest.",
+   "where": "Public Convergence portal at the Wizard's Tower; opens every 3 hours at xx:30 (01:30, 04:30, 07:30 ... UTC) for 10 minutes.",
+   "how": "Join the public instance, kill the final boss, pick essence from the Hero's Choice chest. Go rift hunting right after while the Extractor buff is active.",
+   "link": "https://wiki.guildwars2.com/wiki/Convergences",
+   "auto": {
+    "type": "mapchest",
+    "mapchest": "convergence"
+   },
+   "schedule": [
+    {
+     "name": "",
+     "start": "01:30",
+     "every": 180,
+     "window": 10
+    }
+   ],
+   "wp": "[&BB8OAAA=]",
+   "wp_name": "Tower Courtyard WP (Wizard's Tower) - walk south to the Rift Hunter Lounge portal",
+   "takes": "~25 min (portal open only 10 min)"
+  },
+  {
+   "id": "d_arcane",
+   "maps": [
+    1510,
+    1517,
+    1526
+   ],
+   "period": "Daily",
+   "task": "Greater Arcane Chests",
+   "mat": "coins",
+   "get": "Per chest: 7-10 Ancient Coins + 4-18 map currency (Static Charge / Stardust / Gasp)",
+   "reward": "Ancient Coins + map currency",
+   "need_all": "NO - each chest gives the same kind of loot; open as many as you have time for (each once per day).",
+   "where": "Skywatch, Amnytas, Inner Nayos and other SotO areas. Needs the 'Greater Arcane Treasures' mastery.",
+   "how": "Turn on Tekkit's SotO chest markers in Blish Pathing and run the route.",
+   "link": "https://wiki.guildwars2.com/wiki/Greater_Arcane_Chest",
+   "auto": {
+    "type": "gain",
+    "kind": "wallet",
+    "id": 66,
+    "min": 7
+   },
+   "time_note": "Any time",
+   "takes": "~3 min per map with markers"
+  },
+  {
+   "id": "d_tokens",
+   "period": "Daily",
+   "task": "Provisioner Tokens",
+   "mat": "tokens",
+   "get": "+1 Provisioner Token per vendor per day",
+   "reward": "+1 Provisioner Token per vendor",
+   "need_all": "NO - any vendors you like, each adds 1 token. Stop when you reach 300.",
+   "where": "Faction Provisioners in Amnytas, Skywatch and Inner Nayos (3 rotating offers each), plus city provisioners.",
+   "how": "Open the provisioner, hand in ONE offered item (cheapest: crafting materials). One trade locks that vendor for the day.",
+   "link": "https://guildjen.com/provisioner-token-guide",
+   "auto": {
+    "type": "gain",
+    "kind": "wallet",
+    "id": 29,
+    "min": 1
+   },
+   "time_note": "Any time",
+   "takes": "~1 min per vendor"
+  },
+  {
+   "id": "w_conv",
+   "maps": [
+    1509,
+    1523,
+    1571,
+    1627
+   ],
+   "period": "Weekly",
+   "task": "Weekly Convergences",
+   "mat": "fine_rift",
+   "get": "Convergence Extractions: each = 250 Fine + 100 Masterwork + 50 Rare essence (= 1 Amalgamated Rift Essence)",
+   "reward": "Convergence Extractions (rift essence)",
+   "need_all": "NO, but do every one you own - each Convergence type (Outer Nayos, Mount Balrior, Nexus of Eternity) is a separate weekly with the SAME reward. This is your best essence source.",
+   "where": "Outer Nayos: Rift Hunter Lounge portal, Wizard's Tower. Mount Balrior: Harvest Den portal, Lowland Shore (Janthir Wilds). Nexus of Eternity: Rooted Sanctuary portal, Leyspring Hollows (Visions of Eternity).",
+   "how": "Complete the convergences listed below until each weekly is full. Resets Monday 07:30 UTC.",
+   "link": "https://wiki.guildwars2.com/wiki/Convergences",
+   "auto": {
+    "type": "weekly",
+    "match": [
+     "convergence"
+    ]
+   },
+   "schedule": [
+    {
+     "name": "Outer Nayos",
+     "start": "01:30",
+     "every": 180,
+     "window": 10
+    },
+    {
+     "name": "Mount Balrior",
+     "start": "00:00",
+     "every": 180,
+     "window": 10
+    },
+    {
+     "name": "Nexus of Eternity",
+     "start": "01:00",
+     "every": 180,
+     "window": 10
+    }
+   ],
+   "wp": "[&BB8OAAA=]",
+   "wp_name": "Outer Nayos: Tower Courtyard WP (Wizard's Tower)",
+   "wp2": "[&BK4OAAA=]",
+   "wp2_name": "Mount Balrior: Harvest Den WP (Lowland Shore)",
+   "wp3": "[&BB8QAAA=]",
+   "wp3_name": "Nexus of Eternity: Doyen's Adytum WP (Leyspring Hollows)",
+   "takes": "~25-30 min each (portal open only 10 min)"
+  },
+  {
+   "id": "w_rift",
+   "maps": [
+    1510,
+    1517,
+    1526
+   ],
+   "period": "Weekly",
+   "task": "Weekly Rift Hunting (this week's zones)",
+   "mat": "fine_rift",
+   "get": "Rift Extraction per incursion (Fine + Masterwork + Rare essence), on top of the essence from each rift",
+   "reward": "Rift Extractions (rift essence)",
+   "need_all": "NO - every zone gives the same reward. Do the zones that are quickest for you.",
+   "where": "The zones listed below (they rotate every Monday).",
+   "how": "In a listed zone, use the Heart of the Obscure (or a Kryptis Motivation) at a rift, kill the waves and boss, close the rift. Up to 5 incursions per zone. Lady Elyssa's rift trails (a Blish Pathing pack) mark them.",
+   "link": "https://wiki.guildwars2.com/wiki/Weekly_Rift_Hunting",
+   "auto": {
+    "type": "weekly",
+    "match": [
+     "rift hunting"
+    ]
+   },
+   "time_note": "Any time",
+   "takes": "~5 min per incursion"
+  },
+  {
+   "id": "w_gifts",
+   "maps": [
+    1510,
+    1517,
+    1526
+   ],
+   "period": "Weekly",
+   "task": "Map gifts (lantern loop / vendor)",
+   "mat": null,
+   "get": "Gifts of Skywatch, Amnytas and Inner Nayos - 6 of each needed (1 per piece)",
+   "reward": "Gifts of Skywatch, Amnytas and Inner Nayos",
+   "need_all": "YES in the end - each map's gift is different. Lantern loops are free and unlimited; the vendor is weekly and costs daily-meta items.",
+   "where": "See the Map Gifts tab for each map's routes, lantern progress and vendor status.",
+   "how": "Do one lantern loop when you have ~30-45 min, and buy from Gharr Leadclaw only with spare currency.",
+   "link": "https://www.tekkitsworkshop.net/",
+   "takes": "~30-45 min per lantern loop (estimate)",
+   "auto": {
+    "type": "gifts"
+   },
+   "time_note": "Any time"
+  }
+ ],
+ "map_gift_categories": [
+  358,
+  366,
+  403,
+  408,
+  409
+ ],
+ "map_gifts": [
+  {
+   "key": "gift_sky",
+   "map": "Skywatch Archipelago",
+   "currency_item": "lightning",
+   "currency_wallet": "static",
+   "wp": "[&BL4NAAA=]",
+   "wp_name": "Droknar's Light WP",
+   "methods": [
+    {
+     "name": "Lantern loop - 'Illuminating Skywatch Archipelago'",
+     "ach": "Illuminating Skywatch Archipelago",
+     "lanterns": 57,
+     "cost": "Free - light all 57 Starlight Lanterns",
+     "repeat": "Yes, no limit listed",
+     "rec": "BEST - main source",
+     "how": "Map must be 100% explored on that character; re-enter the map to see the lanterns. Fly the route with a skyscale, interact with each lantern. Completing it gives a Chest of the Obscure with the gift; re-enter the map to start the next loop.",
+     "link": "https://wiki.guildwars2.com/wiki/Illuminating_Skywatch_Archipelago"
+    },
+    {
+     "name": "Buy from Gharr Leadclaw / Portable Wizard's Tower Exchange",
+     "vendor": true,
+     "price": 13,
+     "price_item": "Case of Captured Lightning",
+     "cost": "13 Case of Captured Lightning (= 3,250 Static Charges if you buy the Cases)",
+     "repeat": "Weekly exchange tab (42 purchases a week in total)",
+     "rec": "Use only spare Cases / Static Charges",
+     "how": "Needs 'Illuminating Skywatch Archipelago' done once. Gharr Leadclaw is in the Wizard's Tower and only appears after the Wayfinder Mastery (Astral Ward 6). Cases are also needed for the armor itself (36), so only spend spares.",
+     "link": "https://wiki.guildwars2.com/wiki/Gift_of_Skywatch_Archipelago"
+    },
+    {
+     "name": "Map completion (first 100% of the map)",
+     "cost": "Explore every point of the map",
+     "repeat": "Once per character",
+     "rec": "Only if you are doing alts anyway",
+     "how": "100% the map on a character that hasn't completed it (Tekkit's SotO map-completion markers). It is also what unlocks the lanterns for that character.",
+     "link": "https://wiki.guildwars2.com/wiki/Skywatch_Archipelago"
+    }
+   ]
+  },
+  {
+   "key": "gift_amn",
+   "map": "Amnytas",
+   "currency_item": "pouch",
+   "currency_wallet": "stardust",
+   "wp": "[&BDQOAAA=]",
+   "wp_name": "Bastion of the Natural WP",
+   "methods": [
+    {
+     "name": "Lantern loop - 'Illuminating Amnytas'",
+     "ach": "Illuminating Amnytas",
+     "lanterns": 55,
+     "cost": "Free - light all 55 Starlight Lanterns",
+     "repeat": "Yes, no limit listed",
+     "rec": "BEST - main source",
+     "how": "Map 100% explored first; re-enter the map to see the lanterns (Harmony Green has none). After completing, re-enter to light them again.",
+     "link": "https://wiki.guildwars2.com/wiki/Illuminating_Amnytas"
+    },
+    {
+     "name": "Buy from Gharr Leadclaw / Portable Wizard's Tower Exchange",
+     "vendor": true,
+     "price": 13,
+     "price_item": "Pouch of Stardust",
+     "cost": "13 Pouch of Stardust (= 3,250 Pinches of Stardust if you buy the Pouches)",
+     "repeat": "Weekly exchange tab (42 purchases a week in total)",
+     "rec": "Use only spare Pouches / Stardust",
+     "how": "Needs 'Illuminating Amnytas' done once + Wayfinder Mastery to see Gharr. Pouches are also needed for the armor (36).",
+     "link": "https://wiki.guildwars2.com/wiki/Gift_of_Amnytas"
+    },
+    {
+     "name": "Map completion (first 100% of the map)",
+     "cost": "Explore every point of the map",
+     "repeat": "Once per character",
+     "rec": "Only if you are doing alts anyway",
+     "how": "100% Amnytas on a new character (Tekkit's markers).",
+     "link": "https://wiki.guildwars2.com/wiki/Amnytas"
+    }
+   ]
+  },
+  {
+   "key": "gift_in",
+   "map": "Inner Nayos",
+   "currency_item": "clot",
+   "currency_wallet": "gasp",
+   "wp": "[&BGYOAAA=]",
+   "wp_name": "Astral Ward Camp WP (Heitor's Territory)",
+   "wp2": "[&BHYOAAA=]",
+   "wp2_name": "Forward Bivouac WP (Nyedra Surrounds)",
+   "methods": [
+    {
+     "name": "One-time: 'Inner Nayos Mastery II' (tier 3)",
+     "ach_id": 7800,
+     "cost": "Complete the Nyedra Surrounds achievements for this meta",
+     "repeat": "Once per account",
+     "rec": "DO FIRST - also gives a mastery point",
+     "how": "Tier 3 of this meta achievement rewards the gift (earlier tiers give a mastery point and 250 Calcified Gasp). Progress also shows on the Timegate Plan tab.",
+     "link": "https://wiki.guildwars2.com/wiki/Gift_of_Inner_Nayos"
+    },
+    {
+     "name": "One-time: 'Realm of Dreams Mastery'",
+     "ach_name": "Realm of Dreams Mastery",
+     "cost": "Complete 12 Realm of Dreams achievements",
+     "repeat": "Once per account",
+     "rec": "DO FIRST - comes with the story",
+     "how": "Story achievements of the Realm of Dreams chapters - you get them while playing the SotO story.",
+     "link": "https://wiki.guildwars2.com/wiki/Gift_of_Inner_Nayos"
+    },
+    {
+     "name": "Lantern loop - 'Illuminating Inner Nayos'",
+     "ach": "Illuminating Inner Nayos",
+     "lanterns": 43,
+     "cost": "Free - light all 43 Starlight Lanterns (Heitor's Territory + Nyedra Surrounds)",
+     "repeat": "Yes, no limit listed",
+     "rec": "BEST repeatable source",
+     "how": "Both areas must be explored; re-enter the map to see the lanterns. Lanterns can be lit while mounted. Re-enter after completing to light them again.",
+     "link": "https://wiki.guildwars2.com/wiki/Illuminating_Inner_Nayos"
+    },
+    {
+     "name": "Buy from Gharr Leadclaw / Portable Wizard's Tower Exchange",
+     "vendor": true,
+     "price": 13,
+     "price_item": "Clot of Congealed Screams",
+     "alt_price": "or 3,250 Calcified Gasp (if you buy the Clots)",
+     "cost": "13 Clot of Congealed Screams (= 3,250 Calcified Gasp if you buy the Clots)",
+     "repeat": "Weekly exchange tab (42 purchases a week in total)",
+     "rec": "Expensive - last resort",
+     "how": "Needs 'Illuminating Inner Nayos' done once + Wayfinder Mastery to see Gharr. Clots are also needed for the armor (36).",
+     "link": "https://wiki.guildwars2.com/wiki/Gift_of_Inner_Nayos"
+    }
+   ]
+  }
+ ],
+ "arcanum_slots": {
+  "Helm": {
+   "collection": "Astral Thought",
+   "boss": "Ignaxious",
+   "where": "Final boss of The Road to Heitor (Heitor's Gate), Inner Nayos - Astral Ward Camp WP [&BGYOAAA=]",
+   "parts": [
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "t6_fang",
+     "qty": 100,
+     "via": "Gift of Fangs"
+    },
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "t5_fang",
+     "qty": 250,
+     "via": "Gift of Fangs"
+    },
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "t4_fang",
+     "qty": 50,
+     "via": "Gift of Fangs"
+    },
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "t3_fang",
+     "qty": 50,
+     "via": "Gift of Fangs"
+    },
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "pouch",
+     "qty": 2,
+     "via": "Astral Ward skin"
+    },
+    {
+     "gift": "Arcanum unlock: Oneiros-Spun skin",
+     "key": "t6_dust",
+     "qty": 100,
+     "via": "Gift of Dust"
+    },
+    {
+     "gift": "Arcanum unlock: Oneiros-Spun skin",
+     "key": "t5_dust",
+     "qty": 250,
+     "via": "Gift of Dust"
+    },
+    {
+     "gift": "Arcanum unlock: Oneiros-Spun skin",
+     "key": "t4_dust",
+     "qty": 50,
+     "via": "Gift of Dust"
+    },
+    {
+     "gift": "Arcanum unlock: Oneiros-Spun skin",
+     "key": "t3_dust",
+     "qty": 50,
+     "via": "Gift of Dust"
+    }
+   ]
+  },
+  "Shoulders": {
+   "collection": "Astral Bearing",
+   "boss": "Galene the Seething",
+   "where": "Droknar's Light, Skywatch Archipelago (after a Battlemaster Flintfoot task) - [&BL4NAAA=]",
+   "parts": [
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "t6_dust",
+     "qty": 100,
+     "via": "Gift of Dust"
+    },
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "t5_dust",
+     "qty": 250,
+     "via": "Gift of Dust"
+    },
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "t4_dust",
+     "qty": 50,
+     "via": "Gift of Dust"
+    },
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "t3_dust",
+     "qty": 50,
+     "via": "Gift of Dust"
+    },
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "lightning",
+     "qty": 2,
+     "via": "Astral Ward skin"
+    },
+    {
+     "gift": "Arcanum unlock: Oneiros-Spun skin",
+     "key": "t6_bone",
+     "qty": 100,
+     "via": "Gift of Bones"
+    },
+    {
+     "gift": "Arcanum unlock: Oneiros-Spun skin",
+     "key": "t5_bone",
+     "qty": 250,
+     "via": "Gift of Bones"
+    },
+    {
+     "gift": "Arcanum unlock: Oneiros-Spun skin",
+     "key": "t4_bone",
+     "qty": 50,
+     "via": "Gift of Bones"
+    },
+    {
+     "gift": "Arcanum unlock: Oneiros-Spun skin",
+     "key": "t3_bone",
+     "qty": 50,
+     "via": "Gift of Bones"
+    }
+   ]
+  },
+  "Chest": {
+   "collection": "Astral Heartbeat",
+   "boss": "Nourys, Eye of the Abyss",
+   "where": "Final boss of the Defense of Amnytas meta, at the World Spire - Bastion of the Celestial [&BAoOAAA=]",
+   "parts": [
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "t6_scale",
+     "qty": 100,
+     "via": "Gift of Scales"
+    },
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "t5_scale",
+     "qty": 250,
+     "via": "Gift of Scales"
+    },
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "t4_scale",
+     "qty": 50,
+     "via": "Gift of Scales"
+    },
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "t3_scale",
+     "qty": 50,
+     "via": "Gift of Scales"
+    },
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "pouch",
+     "qty": 2,
+     "via": "Astral Ward skin"
+    },
+    {
+     "gift": "Arcanum unlock: Oneiros-Spun skin",
+     "key": "t6_blood",
+     "qty": 100,
+     "via": "Gift of Blood"
+    },
+    {
+     "gift": "Arcanum unlock: Oneiros-Spun skin",
+     "key": "t5_blood",
+     "qty": 250,
+     "via": "Gift of Blood"
+    },
+    {
+     "gift": "Arcanum unlock: Oneiros-Spun skin",
+     "key": "t4_blood",
+     "qty": 50,
+     "via": "Gift of Blood"
+    },
+    {
+     "gift": "Arcanum unlock: Oneiros-Spun skin",
+     "key": "t3_blood",
+     "qty": 50,
+     "via": "Gift of Blood"
+    }
+   ]
+  },
+  "Gloves": {
+   "collection": "Astral Grasp",
+   "boss": "Pherus the Subjugator",
+   "where": "Nyedra / Dreamer's Sanctum, Inner Nayos - Forward Bivouac WP [&BHYOAAA=]",
+   "parts": [
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "t6_venom",
+     "qty": 100,
+     "via": "Gift of Venom"
+    },
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "t5_venom",
+     "qty": 250,
+     "via": "Gift of Venom"
+    },
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "t4_venom",
+     "qty": 50,
+     "via": "Gift of Venom"
+    },
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "t3_venom",
+     "qty": 50,
+     "via": "Gift of Venom"
+    },
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "lightning",
+     "qty": 2,
+     "via": "Astral Ward skin"
+    },
+    {
+     "gift": "Arcanum unlock: Oneiros-Spun skin",
+     "key": "t6_claw",
+     "qty": 100,
+     "via": "Gift of Claws"
+    },
+    {
+     "gift": "Arcanum unlock: Oneiros-Spun skin",
+     "key": "t5_claw",
+     "qty": 250,
+     "via": "Gift of Claws"
+    },
+    {
+     "gift": "Arcanum unlock: Oneiros-Spun skin",
+     "key": "t4_claw",
+     "qty": 50,
+     "via": "Gift of Claws"
+    },
+    {
+     "gift": "Arcanum unlock: Oneiros-Spun skin",
+     "key": "t3_claw",
+     "qty": 50,
+     "via": "Gift of Claws"
+    }
+   ]
+  },
+  "Leggings": {
+   "collection": "Astral Stride",
+   "boss": "Knaebelag the Terror",
+   "where": "Final boss of The Fangs That Gnash, Inner Nayos - [&BHYOAAA=]",
+   "parts": [
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "t6_bone",
+     "qty": 100,
+     "via": "Gift of Bones"
+    },
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "t5_bone",
+     "qty": 250,
+     "via": "Gift of Bones"
+    },
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "t4_bone",
+     "qty": 50,
+     "via": "Gift of Bones"
+    },
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "t3_bone",
+     "qty": 50,
+     "via": "Gift of Bones"
+    },
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "pouch",
+     "qty": 2,
+     "via": "Astral Ward skin"
+    },
+    {
+     "gift": "Arcanum unlock: Oneiros-Spun skin",
+     "key": "t6_venom",
+     "qty": 100,
+     "via": "Gift of Venom"
+    },
+    {
+     "gift": "Arcanum unlock: Oneiros-Spun skin",
+     "key": "t5_venom",
+     "qty": 250,
+     "via": "Gift of Venom"
+    },
+    {
+     "gift": "Arcanum unlock: Oneiros-Spun skin",
+     "key": "t4_venom",
+     "qty": 50,
+     "via": "Gift of Venom"
+    },
+    {
+     "gift": "Arcanum unlock: Oneiros-Spun skin",
+     "key": "t3_venom",
+     "qty": 50,
+     "via": "Gift of Venom"
+    }
+   ]
+  },
+  "Boots": {
+   "collection": "Astral Footprints",
+   "boss": "Myros the Spiteful",
+   "where": "The Bleeding Wastes, Inner Nayos - only during 'Find and defeat the Kryptis patrol leaders'",
+   "parts": [
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "t6_claw",
+     "qty": 100,
+     "via": "Gift of Claws"
+    },
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "t5_claw",
+     "qty": 250,
+     "via": "Gift of Claws"
+    },
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "t4_claw",
+     "qty": 50,
+     "via": "Gift of Claws"
+    },
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "t3_claw",
+     "qty": 50,
+     "via": "Gift of Claws"
+    },
+    {
+     "gift": "Arcanum unlock: Astral Ward skin",
+     "key": "lightning",
+     "qty": 2,
+     "via": "Astral Ward skin"
+    },
+    {
+     "gift": "Arcanum unlock: Oneiros-Spun skin",
+     "key": "t6_totem",
+     "qty": 100,
+     "via": "Gift of Totems"
+    },
+    {
+     "gift": "Arcanum unlock: Oneiros-Spun skin",
+     "key": "t5_totem",
+     "qty": 250,
+     "via": "Gift of Totems"
+    },
+    {
+     "gift": "Arcanum unlock: Oneiros-Spun skin",
+     "key": "t4_totem",
+     "qty": 50,
+     "via": "Gift of Totems"
+    },
+    {
+     "gift": "Arcanum unlock: Oneiros-Spun skin",
+     "key": "t3_totem",
+     "qty": 50,
+     "via": "Gift of Totems"
+    }
+   ]
+  }
+ },
+ "required_unlocks": [
+  {
+   "what": "SotO story completed (Rift Hunter armor skins for every Arcanum, Inner Nayos access)",
+   "check": "story",
+   "wiki": "Guild Wars 2: Secrets of the Obscure"
+  },
+  {
+   "what": "Mastery: Astral Craft (Astral Ward 2) - lets you buy Astral Ward / Oneiros-Spun skins",
+   "check": "aw:2"
+  },
+  {
+   "what": "Mastery: Obsidian Armor Crafting (Astral Ward 5) - needed to craft any piece",
+   "check": "aw:5"
+  },
+  {
+   "what": "Mastery: Wayfinder (Astral Ward 6) - map gift vendor (Gharr Leadclaw) + Tier 2 Suffused",
+   "check": "aw:6"
+  },
+  {
+   "what": "Mastery: Greater Arcane Treasures (Heart of the Obscure 5) - Greater Arcane Chests = Ancient Coins",
+   "check": "hoo:5"
+  },
+  {
+   "what": {
+    "$weight": {
+     "light": "Tailor 500 (light armor crafting)",
+     "medium": "Leatherworker 500 (medium armor crafting)",
+     "heavy": "Armorsmith 500 (heavy armor crafting)"
+    }
+   },
+   "check": "craft"
+  },
+  {
+   "what": "Map completion: Skywatch, Amnytas, Inner Nayos (unlocks the lantern loops)",
+   "check": "manual",
+   "wiki": "Map completion"
+  },
+  {
+   "what": "Illuminating Skywatch / Amnytas / Inner Nayos done once (unlocks map gift vendor)",
+   "check": "illuminating",
+   "wiki": "Illuminating Skywatch Archipelago"
+  },
+  {
+   "what": "Inner Nayos Mastery II + Realm of Dreams Mastery (1 free Gift of Inner Nayos each)",
+   "check": "ingifts",
+   "wiki": "Inner Nayos Mastery II"
+  },
+  {
+   "what": "6 Arcanum collections: Astral Thought / Bearing / Heartbeat / Grasp / Stride / Footprints (3 skins + 1 boss Lifeblood each)",
+   "check": "collections",
+   "wiki": "Obsidian armor"
+  },
+  {
+   "what": "Buy 'Recipe: Legendary Obsidian Armor' (50s) + the gift recipes from Lyhr",
+   "check": "manual",
+   "wiki": "Recipe: Legendary Obsidian Armor"
+  }
+ ],
+ "timegates": [
+  {
+   "key": "lightning",
+   "gate": "1/day (Skywatch Hero's Choice chest - pick it)",
+   "per_day": 1,
+   "extra": "Buy: 250 Static Charge each (Astral Ward vendor)",
+   "competes": "Gift of Persistence needs 1,500 Static; map-gift vendor costs 13 Cases"
+  },
+  {
+   "key": "pouch",
+   "gate": "1/day (Amnytas Hero's Choice chest - pick it)",
+   "per_day": 1,
+   "extra": "Buy: 250 Pinch of Stardust each",
+   "competes": "Persistence needs 1,500 Stardust; map-gift vendor costs 13 Pouches"
+  },
+  {
+   "key": "clot",
+   "gate": "1/day (Inner Nayos Hero's Choice chest - pick it)",
+   "per_day": 1,
+   "extra": "Buy: 250 Calcified Gasp each",
+   "competes": "Persistence needs 1,500 Gasp; map-gift vendor costs 13 Clots"
+  },
+  {
+   "key": "fine_rift",
+   "gate": "Weekly Convergences (3 extractions each) + daily Convergence chest + weekly rift zones",
+   "per_day": null,
+   "extra": "Unlimited extra from rift hunting (Motivations cost essence)",
+   "competes": "Also feeds Purified Rift Essence for Arcanum skins"
+  },
+  {
+   "key": "mw_rift",
+   "gate": "Same as Fine Rift Essence",
+   "per_day": null,
+   "extra": "",
+   "competes": ""
+  },
+  {
+   "key": "rare_rift",
+   "gate": "Same as Fine Rift Essence",
+   "per_day": null,
+   "extra": "",
+   "competes": ""
+  },
+  {
+   "key": "tokens",
+   "gate": "1 per Faction Provisioner per day",
+   "per_day": 17,
+   "extra": "~17/day with a full vendor route",
+   "competes": ""
+  },
+  {
+   "key": "coins",
+   "gate": "Greater Arcane Chests (each once/day)",
+   "per_day": null,
+   "extra": "",
+   "competes": ""
+  },
+  {
+   "key": "static",
+   "gate": "Skywatch events, meta, Arcane chests",
+   "per_day": null,
+   "extra": "",
+   "competes": "Spending it on Cases reduces Persistence progress"
+  },
+  {
+   "key": "stardust",
+   "gate": "Amnytas events, meta, Arcane chests",
+   "per_day": null,
+   "extra": "",
+   "competes": "Spending it on Pouches reduces Persistence progress"
+  },
+  {
+   "key": "gasp",
+   "gate": "Inner Nayos events, metas, Arcane chests",
+   "per_day": null,
+   "extra": "",
+   "competes": "Spending it on Clots / map gifts reduces Persistence progress"
+  },
+  {
+   "key": "gift_sky",
+   "gate": "Lantern loop (repeatable) or weekly vendor",
+   "per_day": null,
+   "extra": "See Map Gifts tab",
+   "competes": "Vendor costs Cases"
+  },
+  {
+   "key": "gift_amn",
+   "gate": "Lantern loop (repeatable) or weekly vendor",
+   "per_day": null,
+   "extra": "See Map Gifts tab",
+   "competes": "Vendor costs Pouches"
+  },
+  {
+   "key": "gift_in",
+   "gate": "2 one-time achievements, lantern loop, weekly vendor",
+   "per_day": null,
+   "extra": "See Map Gifts tab",
+   "competes": "Vendor costs Clots / Gasps"
+  },
+  {
+   "key": "notes",
+   "gate": "Not gated - limited by gold/crafting time",
+   "per_day": null,
+   "extra": "Cost per note follows market prices",
+   "competes": ""
+  },
+  {
+   "key": "eol",
+   "gate": "Salvaging (slow)",
+   "per_day": null,
+   "extra": "Upgrade lower Essences with Artificer",
+   "competes": ""
+  },
+  {
+   "key": "clover",
+   "gate": "Weekly vendor caps + Wizard's Vault",
+   "per_day": null,
+   "extra": "",
+   "competes": ""
+  },
+  {
+   "key": "dark_ball",
+   "gate": "Salvage ascended gear",
+   "per_day": null,
+   "extra": "",
+   "competes": ""
+  },
+  {
+   "key": "lvc",
+   "gate": "Craft at 500 (Empyreal Stars, Dragonite, Bloodstone, Augur's Stone)",
+   "per_day": null,
+   "extra": "",
+   "competes": ""
+  },
+  {
+   "key": "obsidian",
+   "gate": "Karma vendor",
+   "per_day": null,
+   "extra": "",
+   "competes": ""
+  },
+  {
+   "key": "spirit",
+   "gate": "Level-ups at 80",
+   "per_day": null,
+   "extra": "",
+   "competes": ""
+  }
+ ],
+ "weight": {
+  "$weight": {
+   "light": "Light",
+   "medium": "Medium",
+   "heavy": "Heavy"
+  }
+ },
+ "discipline": {
+  "$weight": {
+   "light": "Tailor",
+   "medium": "Leatherworker",
+   "heavy": "Armorsmith"
+  }
+ },
+ "slot_words": {
+  "Helm": {
+   "$weight": {
+    "light": "crown",
+    "medium": "mask",
+    "heavy": "helmet"
+   }
+  },
+  "Gloves": {
+   "$weight": {
+    "light": "gloves",
+    "medium": "gloves",
+    "heavy": "gauntlets"
+   }
+  },
+  "Shoulders": {
+   "$weight": {
+    "light": "mantle",
+    "medium": "shoulders",
+    "heavy": "pauldrons"
+   }
+  },
+  "Leggings": {
+   "$weight": {
+    "light": "pants",
+    "medium": "leggings",
+    "heavy": "cuisses"
+   }
+  },
+  "Chest": {
+   "$weight": {
+    "light": "regalia",
+    "medium": "jacket",
+    "heavy": "breastplate"
+   }
+  },
+  "Boots": {
+   "$weight": {
+    "light": "shoes",
+    "medium": "boots",
+    "heavy": "greaves"
+   }
+  }
+ },
+ "forge": [
+  {
+   "name": "Arcanum of Astral Thought",
+   "item_id": 100706,
+   "slot": "Helm",
+   "where": "Lyhr, Wizard's Tower: 1 Lesser Vision Crystal",
+   "note": "One per piece. Lyhr sells it after the matching Legendary Astral collection (done once per account).",
+   "parts": [
+    {
+     "key": "lvc",
+     "qty": 1
+    },
+    {
+     "unlock": true
+    }
+   ]
+  },
+  {
+   "name": "Arcanum of Astral Bearing",
+   "item_id": 100524,
+   "slot": "Shoulders",
+   "where": "Lyhr, Wizard's Tower: 1 Lesser Vision Crystal",
+   "note": "One per piece. Lyhr sells it after the matching Legendary Astral collection (done once per account).",
+   "parts": [
+    {
+     "key": "lvc",
+     "qty": 1
+    },
+    {
+     "unlock": true
+    }
+   ]
+  },
+  {
+   "name": "Arcanum of Astral Heartbeat",
+   "item_id": 100509,
+   "slot": "Chest",
+   "where": "Lyhr, Wizard's Tower: 1 Lesser Vision Crystal",
+   "note": "One per piece. Lyhr sells it after the matching Legendary Astral collection (done once per account).",
+   "parts": [
+    {
+     "key": "lvc",
+     "qty": 1
+    },
+    {
+     "unlock": true
+    }
+   ]
+  },
+  {
+   "name": "Arcanum of Astral Grasp",
+   "item_id": 100050,
+   "slot": "Gloves",
+   "where": "Lyhr, Wizard's Tower: 1 Lesser Vision Crystal",
+   "note": "One per piece. Lyhr sells it after the matching Legendary Astral collection (done once per account).",
+   "parts": [
+    {
+     "key": "lvc",
+     "qty": 1
+    },
+    {
+     "unlock": true
+    }
+   ]
+  },
+  {
+   "name": "Arcanum of Astral Stride",
+   "item_id": 100198,
+   "slot": "Leggings",
+   "where": "Lyhr, Wizard's Tower: 1 Lesser Vision Crystal",
+   "note": "One per piece. Lyhr sells it after the matching Legendary Astral collection (done once per account).",
+   "parts": [
+    {
+     "key": "lvc",
+     "qty": 1
+    },
+    {
+     "unlock": true
+    }
+   ]
+  },
+  {
+   "name": "Arcanum of Astral Footprints",
+   "item_id": 100946,
+   "slot": "Boots",
+   "where": "Lyhr, Wizard's Tower: 1 Lesser Vision Crystal",
+   "note": "One per piece. Lyhr sells it after the matching Legendary Astral collection (done once per account).",
+   "parts": [
+    {
+     "key": "lvc",
+     "qty": 1
+    },
+    {
+     "unlock": true
+    }
+   ]
+  },
+  {
+   "name": "Gift of Expertise",
+   "item_id": 100852,
+   "where": "Mystic Forge (or Lyhr for 10 Ecto)",
+   "parts": [
+    {
+     "key": "amalg",
+     "qty": 12,
+     "where": "Crafting station (rating 400), recipe from Lyhr",
+     "parts": [
+      {
+       "key": "fine_rift",
+       "qty": 250
+      },
+      {
+       "key": "mw_rift",
+       "qty": 100
+      },
+      {
+       "key": "rare_rift",
+       "qty": 50
+      },
+      {
+       "key": "ecto",
+       "qty": 50
+      }
+     ]
+    },
+    {
+     "name": "Eldritch Scroll",
+     "item_id": 20852,
+     "where": "Vendor: 50 Spirit Shards",
+     "parts": [
+      {
+       "key": "spirit",
+       "qty": 50
+      }
+     ]
+    },
+    {
+     "key": "obsidian",
+     "qty": 50
+    },
+    {
+     "name": "Cube of Stabilized Dark Energy",
+     "item_id": 73137,
+     "where": "Crafting station (rating 500)",
+     "parts": [
+      {
+       "key": "dark_ball",
+       "qty": 1
+      },
+      {
+       "key": "matrix",
+       "qty": 75
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gift of Stormy Skies",
+   "item_id": 100288,
+   "where": "Mystic Forge (or Lyhr for 10 Ecto)",
+   "parts": [
+    {
+     "name": "Gift of the Astral Ward",
+     "item_id": 100466,
+     "where": "Mystic Forge (or Lyhr for 10 Ecto)",
+     "parts": [
+      {
+       "key": "gift_sky",
+       "qty": 1
+      },
+      {
+       "key": "gift_amn",
+       "qty": 1
+      },
+      {
+       "key": "gift_in",
+       "qty": 1
+      },
+      {
+       "name": "Gift of Persistence",
+       "item_id": 99962,
+       "where": "Lyhr, Wizard's Tower",
+       "parts": [
+        {
+         "key": "coins",
+         "qty": 250
+        },
+        {
+         "key": "static",
+         "qty": 250
+        },
+        {
+         "key": "stardust",
+         "qty": 250
+        },
+        {
+         "key": "gasp",
+         "qty": 250
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "lightning",
+     "qty": 5
+    },
+    {
+     "key": "pouch",
+     "qty": 5
+    },
+    {
+     "key": "clot",
+     "qty": 5
+    }
+   ]
+  },
+  {
+   "name": "Gift of Magical Prosperity",
+   "item_id": 100512,
+   "where": "Mystic Forge (or Lyhr for 10 Ecto)",
+   "type": "magic",
+   "parts": [
+    {
+     "key": "clover",
+     "qty": 9
+    },
+    {
+     "name": "Gift of Craftsmanship",
+     "item_id": 77451,
+     "where": "Vendor: 50 Provisioner Tokens",
+     "parts": [
+      {
+       "key": "tokens",
+       "qty": 50
+      }
+     ]
+    },
+    {
+     "name": "Gift of Research",
+     "item_id": 97655,
+     "where": "Mystic Forge (or Lyhr for 10 Ecto)",
+     "parts": [
+      {
+       "key": "thermo",
+       "qty": 250,
+       "parts": [
+        {
+         "name": "Master craftsman vendor: 10 for 14s 96c",
+         "alt": true
+        }
+       ]
+      },
+      {
+       "name": "Hydrocatalytic Reagent",
+       "item_id": 95813,
+       "qty": 500,
+       "where": "Master craftsman vendor: 10 for 50 Research Notes",
+       "parts": [
+        {
+         "key": "notes",
+         "qty": 5
+        }
+       ]
+      },
+      {
+       "key": "eol",
+       "qty": 250
+      }
+     ]
+    },
+    {
+     "name": "Gift of Condensed Magic",
+     "item_id": 76530,
+     "where": "Mystic Forge (or Lyhr for 10 Ecto)",
+     "parts": [
+      {
+       "name": "Gift of Blood",
+       "item_id": 71655,
+       "where": "Crafting station (rating 400)",
+       "parts": [
+        {
+         "key": "t6_blood",
+         "qty": 100
+        },
+        {
+         "key": "t5_blood",
+         "qty": 250
+        },
+        {
+         "key": "t4_blood",
+         "qty": 50
+        },
+        {
+         "key": "t3_blood",
+         "qty": 50
+        }
+       ]
+      },
+      {
+       "name": "Gift of Venom",
+       "item_id": 71787,
+       "where": "Crafting station (rating 400)",
+       "parts": [
+        {
+         "key": "t6_venom",
+         "qty": 100
+        },
+        {
+         "key": "t5_venom",
+         "qty": 250
+        },
+        {
+         "key": "t4_venom",
+         "qty": 50
+        },
+        {
+         "key": "t3_venom",
+         "qty": 50
+        }
+       ]
+      },
+      {
+       "name": "Gift of Totems",
+       "item_id": 73236,
+       "where": "Crafting station (rating 400)",
+       "parts": [
+        {
+         "key": "t6_totem",
+         "qty": 100
+        },
+        {
+         "key": "t5_totem",
+         "qty": 250
+        },
+        {
+         "key": "t4_totem",
+         "qty": 50
+        },
+        {
+         "key": "t3_totem",
+         "qty": 50
+        }
+       ]
+      },
+      {
+       "name": "Gift of Dust",
+       "item_id": 73196,
+       "where": "Crafting station (rating 400)",
+       "parts": [
+        {
+         "key": "t6_dust",
+         "qty": 100
+        },
+        {
+         "key": "t5_dust",
+         "qty": 250
+        },
+        {
+         "key": "t4_dust",
+         "qty": 50
+        },
+        {
+         "key": "t3_dust",
+         "qty": 50
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gift of Mighty Prosperity",
+   "item_id": 100933,
+   "where": "Mystic Forge (or Lyhr for 10 Ecto)",
+   "type": "might",
+   "parts": [
+    {
+     "key": "clover",
+     "qty": 9
+    },
+    {
+     "name": "Gift of Craftsmanship",
+     "item_id": 77451,
+     "where": "Vendor: 50 Provisioner Tokens",
+     "parts": [
+      {
+       "key": "tokens",
+       "qty": 50
+      }
+     ]
+    },
+    {
+     "name": "Gift of Research",
+     "item_id": 97655,
+     "where": "Mystic Forge (or Lyhr for 10 Ecto)",
+     "parts": [
+      {
+       "key": "thermo",
+       "qty": 250,
+       "parts": [
+        {
+         "name": "Master craftsman vendor: 10 for 14s 96c",
+         "alt": true
+        }
+       ]
+      },
+      {
+       "name": "Hydrocatalytic Reagent",
+       "item_id": 95813,
+       "qty": 500,
+       "where": "Master craftsman vendor: 10 for 50 Research Notes",
+       "parts": [
+        {
+         "key": "notes",
+         "qty": 5
+        }
+       ]
+      },
+      {
+       "key": "eol",
+       "qty": 250
+      }
+     ]
+    },
+    {
+     "name": "Gift of Condensed Might",
+     "item_id": 70867,
+     "where": "Mystic Forge (or Lyhr for 10 Ecto)",
+     "parts": [
+      {
+       "name": "Gift of Fangs",
+       "item_id": 75744,
+       "where": "Crafting station (rating 400)",
+       "parts": [
+        {
+         "key": "t6_fang",
+         "qty": 100
+        },
+        {
+         "key": "t5_fang",
+         "qty": 250
+        },
+        {
+         "key": "t4_fang",
+         "qty": 50
+        },
+        {
+         "key": "t3_fang",
+         "qty": 50
+        }
+       ]
+      },
+      {
+       "name": "Gift of Scales",
+       "item_id": 75299,
+       "where": "Crafting station (rating 400)",
+       "parts": [
+        {
+         "key": "t6_scale",
+         "qty": 100
+        },
+        {
+         "key": "t5_scale",
+         "qty": 250
+        },
+        {
+         "key": "t4_scale",
+         "qty": 50
+        },
+        {
+         "key": "t3_scale",
+         "qty": 50
+        }
+       ]
+      },
+      {
+       "name": "Gift of Claws",
+       "item_id": 70801,
+       "where": "Crafting station (rating 400)",
+       "parts": [
+        {
+         "key": "t6_claw",
+         "qty": 100
+        },
+        {
+         "key": "t5_claw",
+         "qty": 250
+        },
+        {
+         "key": "t4_claw",
+         "qty": 50
+        },
+        {
+         "key": "t3_claw",
+         "qty": 50
+        }
+       ]
+      },
+      {
+       "name": "Gift of Bones",
+       "item_id": 71123,
+       "where": "Crafting station (rating 400)",
+       "parts": [
+        {
+         "key": "t6_bone",
+         "qty": 100
+        },
+        {
+         "key": "t5_bone",
+         "qty": 250
+        },
+        {
+         "key": "t4_bone",
+         "qty": 50
+        },
+        {
+         "key": "t3_bone",
+         "qty": 50
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unlock_common": [
+  {
+   "gift": "Arcanum unlock: 2 skins",
+   "key": "notes",
+   "qty": 1000,
+   "via": "500 per skin (Astral Ward + Oneiros-Spun)"
+  },
+  {
+   "gift": "Arcanum unlock: 2 skins",
+   "key": "clover",
+   "qty": 2,
+   "via": "2 Purified Rift Essence"
+  },
+  {
+   "gift": "Arcanum unlock: 2 skins",
+   "key": "fine_rift",
+   "qty": 500,
+   "via": "2 Purified Rift Essence"
+  },
+  {
+   "gift": "Arcanum unlock: 2 skins",
+   "key": "mw_rift",
+   "qty": 200,
+   "via": "2 Purified Rift Essence"
+  },
+  {
+   "gift": "Arcanum unlock: 2 skins",
+   "key": "rare_rift",
+   "qty": 100,
+   "via": "2 Purified Rift Essence"
+  },
+  {
+   "gift": "Arcanum unlock: 2 skins",
+   "key": "ecto",
+   "qty": 100,
+   "via": "2 Purified Rift Essence (50 each)"
+  },
+  {
+   "gift": "Arcanum unlock: 2 skins",
+   "key": "clot",
+   "qty": 1,
+   "via": "Oneiros-Spun skin"
+  }
+ ]
+}

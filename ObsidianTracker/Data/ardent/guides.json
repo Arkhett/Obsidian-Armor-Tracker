@@ -1,0 +1,2287 @@
+{
+ "_about": "Guides for the Ardent Glorious armor set. The text is our own summary of the linked sources; items are listed by id and their names, icons and details come from shared/items.json. Topics shared by every set live in shared/guides.json, and a set topic with the same id wins.",
+ "notice": "Guide text: our own summaries; open the sources for the full guides. Maps and icons: official Guild Wars 2 map tiles and API icons, markers drawn by this module.\nAll information comes from the wiki, the official API, the guides and the patch notes. Some of it might not be exactly precise, because the community keeps most of this data up to date.\n© ArenaNet LLC. All rights reserved. NCSOFT, ArenaNet, Guild Wars, Guild Wars 2, GW2, Heart of Thorns, Path of Fire, End of Dragons, Secrets of the Obscure, Janthir Wilds, Visions of Eternity, and all associated logos, designs, and composite marks are trademarks or registered trademarks of NCSOFT Corporation. All other trademarks are the property of their respective owners.",
+ "topics": [
+  {
+   "id": "overview",
+   "title": "Start here: Ardent Glorious",
+   "group": "Start here",
+   "summary": "Ardent Glorious is a legendary armor set that you earn through ranked PvP, which means player-versus-player battles. It has six pieces (helm, shoulders, coat, gloves, leggings and boots) in each of three weights: light, medium and heavy. You make each legendary piece in the Mystic Forge, a crafting station in Lion's Arch and other hubs. It takes one ascended Ardent piece and three gifts.",
+   "items": [
+    {
+     "id": 84174
+    },
+    {
+     "id": 82350
+    },
+    {
+     "id": 84203
+    },
+    {
+     "id": 67141
+    },
+    {
+     "id": 30,
+     "kind": "currency"
+    },
+    {
+     "id": 33,
+     "kind": "currency"
+    },
+    {
+     "id": 70820
+    },
+    {
+     "id": 77531
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Legendary armor",
+     "url": "https://wiki.guildwars2.com/wiki/Legendary_armor"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Ardent Glorious armor",
+     "url": "https://wiki.guildwars2.com/wiki/Ardent_Glorious_armor"
+    },
+    {
+     "site": "MetaBattle",
+     "title": "PvP Legendary Armor Crafting Guide",
+     "updated": "2025-02-16",
+     "url": "https://metabattle.com/wiki/Guide:PvP_Legendary_Armor_Crafting_Guide"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "The path",
+     "sections": [
+      {
+       "title": "The path in 6 steps",
+       "steps": [
+        "Reach PvP rank 20. Ranked games, the ones that count for the armor, only open at that rank. Your rank rises as you play unranked games.",
+        "Make sure you own Heart of Thorns, an expansion. Some of the parts you need cannot be bought without it.",
+        "Raise one crafting profession to level 500. You need it to make the Cube of Stabilized Dark Energy.",
+        "Pick the Glorious reward track in the PvP panel. A reward track fills up as you play and hands out loot. This one is the only place to get Mist Core Fragments.",
+        "Play ranked seasons to earn League Tickets and Ascended Shards of Glory. These two are the slow part.",
+        "Buy the ascended Ardent pieces at the Ascended Armor League Vendor in Heart of the Mists, near the Market Waypoint. Then make the three gifts for each piece and combine everything in the Mystic Forge."
+       ],
+       "image": "guides/ardent/hotm_overview.jpg",
+       "image_note": "Marker 1 is the PvP Lobby Waypoint and marker 2 is the Market Waypoint, closest to the league vendors.",
+       "items": [
+        {
+         "id": 73137
+        },
+        {
+         "id": 77531
+        },
+        {
+         "id": 30,
+         "kind": "currency"
+        },
+        {
+         "id": 33,
+         "kind": "currency"
+        }
+       ],
+       "wps": [
+        {
+         "n": 1,
+         "name": "PvP Lobby Waypoint",
+         "note": "Where you arrive in Heart of the Mists."
+        },
+        {
+         "n": 2,
+         "name": "Market Waypoint",
+         "note": "Closest waypoint to the league vendors."
+        }
+       ]
+      },
+      {
+       "title": "What you need per piece",
+       "text": "To make one legendary piece you need four things. The first is one ascended Ardent piece of the same slot and weight. The other three are one Gift of Competitive Prosperity, one Gift of Competitive Prowess and one Gift of Competitive Dedication. The Ascended Armor League Vendor in Heart of the Mists sells the Ardent pieces. All three gifts are account bound, so you cannot buy them from other players.",
+       "items": [
+        {
+         "id": 84174
+        },
+        {
+         "id": 82350
+        },
+        {
+         "id": 84203
+        }
+       ]
+      },
+      {
+       "title": "What you need per weight",
+       "text": "For all six pieces of one weight you need 300 League Tickets, 3,200 Ascended Shards of Glory, 7,500 Shards of Glory and 6 Mist Core Fragments. The Ardent pieces also cost 20 Grandmaster Marks and about 13 gold. You craft the marks at level 500. Learning the recipe and buying the recipe book for the components cost 10 League Tickets each, on top of the 300.",
+       "items": [
+        {
+         "id": 30,
+         "kind": "currency"
+        },
+        {
+         "id": 33,
+         "kind": "currency"
+        },
+        {
+         "id": 70820
+        },
+        {
+         "id": 77531
+        }
+       ]
+      },
+      {
+       "title": "How long it takes",
+       "text": "League Tickets are the slowest part. A full ranked season gives at most 120 of them, so one weight takes about 3 full seasons. You can collect the other parts while you wait. See the Between seasons guide to tell if a season is running."
+      }
+     ]
+    },
+    {
+     "title": "Recipe tree",
+     "sections": [
+      {
+       "title": "One piece, three levels",
+       "text": "A legendary piece comes from an ascended Ardent piece and three gifts. Each gift is made from its own parts, shown below.",
+       "image": "guides/ardent/diag_recipe_tree.png",
+       "image_note": "Counts are per piece."
+      },
+      {
+       "title": "Per weight (6 pieces)",
+       "collapsed": true,
+       "text": "For six pieces you need 6 of each of the three gifts. The Gift of Competitive Prosperity takes 6 Mist Core Fragments, 90 Mystic Clovers, 6 Gifts of Condensed Might and 6 Gifts of Condensed Magic. The Gift of Competitive Prowess takes 6 Records of League Victories, which cost 180 League Tickets, plus 6 Eldritch Scrolls, 300 Obsidian Shards and 6 Cubes of Stabilized Dark Energy. The Gift of Competitive Dedication takes 6 Records of League Participation, which cost 120 League Tickets, plus 6 Stars of Glory, which cost 2,400 Ascended Shards of Glory, 6 Globs of Condensed Spirit Energy, which cost 600 Spirit Shards, and 6 Jars of Distilled Glory, which cost 6,000 Shards of Glory. The six Ardent pieces add 800 Ascended Shards of Glory and 1,500 Shards of Glory.",
+       "items": [
+        {
+         "id": 19675
+        },
+        {
+         "id": 70867
+        },
+        {
+         "id": 76530
+        },
+        {
+         "id": 82700
+        },
+        {
+         "id": 82471
+        },
+        {
+         "id": 20852
+        },
+        {
+         "id": 19925
+        },
+        {
+         "id": 73137
+        },
+        {
+         "id": 83872
+        },
+        {
+         "id": 83082
+        },
+        {
+         "id": 23,
+         "kind": "currency"
+        },
+        {
+         "id": 82926
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "menu": "Start here"
+  },
+  {
+   "id": "league_start",
+   "title": "Ranked PvP for newcomers",
+   "group": "Start here",
+   "summary": "Never played ranked PvP? This guide covers how to get into ranked games, a few habits that help a lot, and how to pace yourself.",
+   "items": [],
+   "links": [
+    {
+     "site": "MetaBattle",
+     "title": "Getting Started in PvP",
+     "updated": "2025-02-16",
+     "url": "https://metabattle.com/wiki/Guide:Getting_Started_in_PvP"
+    },
+    {
+     "site": "MetaBattle",
+     "title": "Understanding PvP Roles In Conquest",
+     "updated": "2024-05-20",
+     "url": "https://metabattle.com/wiki/Guide:Understanding_PvP_Roles_In_Conquest"
+    },
+    {
+     "site": "Hardstuck",
+     "title": "Introduction to PvP",
+     "updated": "2025-08-24",
+     "url": "https://hardstuck.gg/gw2/guides/pvp/introduction-to-pvp/"
+    },
+    {
+     "site": "GuildJen",
+     "title": "Beginner's guide to GW2 PvP",
+     "updated": "2026-09-17",
+     "url": "https://guildjen.com/beginners-guide-to-gw2-pvp/"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "PvP League",
+     "url": "https://wiki.guildwars2.com/wiki/PvP_League"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Before ranked",
+     "sections": [
+      {
+       "title": "Get to rank 20",
+       "text": "Ranked games open at PvP rank 20. Play unranked games first to reach it. Your rank goes up faster with wins, but losses give some too. Many players learn the basics in unranked Conquest, a mode where two teams of five fight to hold three capture points."
+      },
+      {
+       "title": "Placement and divisions",
+       "text": "Your first 10 ranked games are placement games. They decide your starting rating, which is a number that goes up when you win and down when you lose. Your rating puts you in a division: Bronze, Silver, Gold, Platinum or Legendary."
+      },
+      {
+       "title": "Where to go",
+       "text": "All ranked and unranked queues are in Heart of the Mists, the PvP hub. You arrive at the Lobby Waypoint. The Market Waypoint is next to the league vendors. The Arena Waypoint is the third marker on the map.",
+       "wps": [
+        {
+         "n": 1,
+         "name": "Lobby"
+        },
+        {
+         "n": 2,
+         "name": "Market"
+        },
+        {
+         "n": 3,
+         "name": "Arena"
+        }
+       ],
+       "image": "guides/ardent/hotm_overview.jpg",
+       "image_note": "Marker 1 is the PvP Lobby, 2 is the Market and 3 is the Arena.",
+       "map_image": {
+        "file": "guides/ardent/hotm_overview.jpg",
+        "map": 350,
+        "bounds": "map",
+        "labels": true
+       }
+      }
+     ]
+    },
+    {
+     "title": "Playing well",
+     "sections": [
+      {
+       "title": "Choose one class",
+       "text": "Pick one class and stay with it. A class you already know beats a class that is only popular right now. The Hardstuck Introduction to PvP guide (button above) calls Ranger, Necromancer and Guardian the easiest to start with."
+      },
+      {
+       "title": "Use a current build",
+       "text": "Start from a beginner-friendly build on a build site, and check that it is up to date. Community advice: make sure the build can cleanse, which means remove harmful effects from you, and has two stun breaks, which are skills that free you when you are stunned."
+      },
+      {
+       "title": "Know your job",
+       "text": "A side-node player usually holds one capture point at the edge of the map and fights small duels. A roamer usually moves between fights and joins the fights where help is needed. Everyone else stays with the team and fights together. Look at the minimap often to see where your team is needed."
+      },
+      {
+       "title": "Stay alive",
+       "text": "Dying gives the other team points. If you are losing a fight at a point, step away and recover, or give the point up. Do not keep fighting someone who has already beaten you a few times."
+      }
+     ]
+    },
+    {
+     "title": "Pacing",
+     "sections": [
+      {
+       "title": "Do not rush",
+       "text": "You can earn a season's League Tickets early and then stop. Playing more after that still earns Ascended Shards of Glory and Shards of Glory, but no more tickets. See the Seasons, pips and League Tickets guide for the season cap and the numbers."
+      }
+     ]
+    }
+   ],
+   "menu": "Ranked PvP basics"
+  },
+  {
+   "id": "precursors",
+   "title": "Ardent, Glorious Hero's and Mistforged pieces",
+   "group": "Start here",
+   "summary": "Each legendary piece starts from an ascended PvP armor piece. There are three kinds, and all three lead to the same legendary armor.",
+   "items": [
+    {
+     "id": 67141
+    },
+    {
+     "id": 67126
+    },
+    {
+     "id": 80857
+    },
+    {
+     "id": 80799
+    },
+    {
+     "id": 80685
+    },
+    {
+     "id": 70820
+    },
+    {
+     "id": 19721
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Ardent Glorious armor",
+     "url": "https://wiki.guildwars2.com/wiki/Ardent_Glorious_armor"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Ascended Armor League Vendor",
+     "url": "https://wiki.guildwars2.com/wiki/Ascended_Armor_League_Vendor"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Lambdin the Latish",
+     "url": "https://wiki.guildwars2.com/wiki/Lambdin_the_Latish"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Mistforged Glorious Hero's armor",
+     "url": "https://wiki.guildwars2.com/wiki/Mistforged_Glorious_Hero's_armor"
+    },
+    {
+     "site": "MetaBattle",
+     "title": "PvP Legendary Armor Crafting Guide",
+     "updated": "2025-02-16",
+     "url": "https://metabattle.com/wiki/Guide:PvP_Legendary_Armor_Crafting_Guide"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Which one?",
+     "sections": [
+      {
+       "title": "The three kinds",
+       "text": "Ardent armor is bought with Ascended Shards of Glory, gold, Grandmaster Marks and Shards of Glory. Glorious Hero's armor is bought with Tournament Vouchers. Mistforged Glorious Hero's armor needs PvP rank 100 and a skin you already own. A weight has 6 pieces, and each piece can be any of the three kinds, so you can mix them.",
+       "items": [
+        {
+         "id": 33,
+         "kind": "currency"
+        },
+        {
+         "id": 46,
+         "kind": "currency"
+        }
+       ]
+      },
+      {
+       "title": "Same legendary at the end",
+       "text": "You can use any of the three kinds. The legendary piece keeps the look of the piece you used. The MetaBattle PvP Legendary Armor Crafting Guide (button above) calls Ardent the easiest kind, because you can buy it at any time."
+      }
+     ]
+    },
+    {
+     "title": "Ardent",
+     "sections": [
+      {
+       "title": "Prices per piece",
+       "text": "The helm, shoulders, gloves and boots each cost 100 Ascended Shards of Glory, 2 gold, 3 Grandmaster Marks and 250 Shards of Glory. The leggings cost 150 Ascended Shards of Glory, 2 gold, 4 marks and 250 Shards of Glory. The coat costs 250 Ascended Shards of Glory, 3 gold, 4 marks and 250 Shards of Glory.",
+       "items": [
+        {
+         "id": 67141
+        },
+        {
+         "id": 33,
+         "kind": "currency"
+        },
+        {
+         "id": 70820
+        }
+       ]
+      },
+      {
+       "title": "Total for one weight",
+       "text": "Six pieces cost 800 Ascended Shards of Glory, 13 gold, 20 Grandmaster Marks and 1,500 Shards of Glory. The type of mark depends on the weight: Tailor's for light, Leatherworker's for medium and Armorsmith's for heavy.",
+       "items": [
+        {
+         "id": 80857
+        },
+        {
+         "id": 80799
+        },
+        {
+         "id": 80685
+        }
+       ]
+      },
+      {
+       "title": "Getting the marks",
+       "text": "You craft the marks yourself. The ticket costs in the steps below come on top of the 300 tickets per weight. As an example, one Grandmaster Tailor's Mark takes 1 Carbonized Mithrillium Ingot, 2 Squares of Vabbian Silk, 1 Blended Leather Sheet and 1 Bolt of Empowered Silk.",
+       "items": [
+        {
+         "id": 30,
+         "kind": "currency"
+        }
+       ],
+       "steps": [
+        "At the same vendor that sells the Ardent pieces, learn the recipe for your weight's mark for 10 League Tickets.",
+        "At the same vendor, buy the recipe book for the components for another 10 League Tickets.",
+        "Craft the marks at crafting level 500."
+       ]
+      },
+      {
+       "title": "Skin only",
+       "text": "You can also buy just the look for Ascended Shards of Glory, at 100, 150 or 250 per slot, with no gold or marks. That unlocks the skin, but it gives you no armor piece to put into the Mystic Forge."
+      }
+     ]
+    },
+    {
+     "title": "Other two kinds",
+     "sections": [
+      {
+       "title": "Glorious Hero's",
+       "text": "Lambdin the Latish sells Glorious Hero's pieces for Tournament Vouchers only, with no gold or marks. See the Automated tournaments guide for the price and how to earn vouchers.",
+       "items": [
+        {
+         "id": 67323
+        },
+        {
+         "id": 67126
+        },
+        {
+         "id": 46,
+         "kind": "currency"
+        }
+       ]
+      },
+      {
+       "title": "Mistforged Glorious Hero's",
+       "text": "You need PvP rank 100, and you must already have the matching Ardent or Glorious Hero's skin unlocked. Each piece costs the same Ascended Shards of Glory, marks and Shards of Glory as an Ardent piece, but Globs of Ectoplasm replace the gold. That is 20 Globs for the helm, shoulders, gloves and boots, 30 for the leggings and 50 for the coat. Lambdin also sells a Mistforged Glorious Victor's Armor Box for 10 vouchers, with the same rank and skin requirement.",
+       "items": [
+        {
+         "id": 19721
+        },
+        {
+         "id": 89175
+        }
+       ]
+      },
+      {
+       "title": "Mistforged total",
+       "text": "One weight costs 800 Ascended Shards of Glory, 20 marks, 1,500 Shards of Glory and 160 Globs of Ectoplasm."
+      }
+     ]
+    },
+    {
+     "title": "Where to go",
+     "sections": [
+      {
+       "title": "The vendors in Heart of the Mists",
+       "text": "Take the Market Waypoint in Heart of the Mists. The League Vendor and the two Ascended League Vendors stand together at the market. The armor one is the Ascended Armor League Vendor, and it sells all the Ardent and Mistforged pieces.",
+       "image": "guides/ardent/hotm_vendors.jpg",
+       "image_note": "Marker 1 is the Market Waypoint and marker 2 is the league vendors.",
+       "map_image": {
+        "file": "guides/ardent/hotm_vendors.jpg",
+        "map": 350,
+        "bounds": "rect",
+        "rect": [
+         5410,
+         6650,
+         5690,
+         6830
+        ],
+        "labels": true,
+        "route": false
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Market Waypoint"
+        },
+        {
+         "n": 2,
+         "npc": "League vendors",
+         "name": "League vendors",
+         "coord": [
+          5550,
+          6726
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Lambdin the Latish",
+       "text": "Lambdin is in the Hall of Memories, the main area of Heart of the Mists, near the League vendors and the Market Waypoint.",
+       "image": "guides/ardent/hotm_vendors.jpg",
+       "image_note": "Lambdin stands near the Market Waypoint (marker 1) and the league vendors (marker 2)."
+      }
+     ]
+    }
+   ],
+   "menu": "Precursor pieces"
+  },
+  {
+   "id": "weights",
+   "title": "Extra weights",
+   "group": "Start here",
+   "summary": "A weight is light, medium or heavy armor. One weight takes about 3 seasons of League Tickets, and all three take about 8, so decide early how many you want.",
+   "items": [
+    {
+     "id": 30,
+     "kind": "currency"
+    },
+    {
+     "id": 33,
+     "kind": "currency"
+    },
+    {
+     "id": 70820
+    },
+    {
+     "id": 77531
+    },
+    {
+     "id": 46,
+     "kind": "currency"
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Legendary armor",
+     "url": "https://wiki.guildwars2.com/wiki/Legendary_armor"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "PvP League Ticket",
+     "url": "https://wiki.guildwars2.com/wiki/PvP_League_Ticket"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Ascended Shards of Glory",
+     "url": "https://wiki.guildwars2.com/wiki/Ascended_Shards_of_Glory"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "One or all three?",
+     "sections": [
+      {
+       "title": "What the legendary armory does",
+       "text": "Once you bind a finished legendary piece to your account, it goes into the legendary armory. From there, every level 80 character of yours that wears that weight can use it. So one weight covers all your characters of that weight. You only need another weight for characters that wear a different one."
+      },
+      {
+       "title": "Our advice",
+       "text": "Finish one weight first, then decide. Each extra weight is the same work again, and there is no shortcut. The League Tickets are the slow part, so you can collect the other things while you wait for the next season."
+      },
+      {
+       "title": "Free stat changes",
+       "text": "A legendary piece also lets you change its stats out of combat, for free. So one set covers every build of that weight."
+      }
+     ]
+    },
+    {
+     "title": "What it costs",
+     "sections": [
+      {
+       "title": "One weight",
+       "text": "One weight needs 300 League Tickets, 3,200 Ascended Shards of Glory, 7,500 Shards of Glory and 6 Mist Core Fragments. You can only earn the tickets and the Ascended Shards of Glory through PvP play.",
+       "items": [
+        {
+         "id": 30,
+         "kind": "currency"
+        },
+        {
+         "id": 33,
+         "kind": "currency"
+        },
+        {
+         "id": 70820
+        },
+        {
+         "id": 77531
+        }
+       ]
+      },
+      {
+       "title": "Three weights",
+       "text": "For three weights, multiply everything by three. That is 900 League Tickets, 9,600 Ascended Shards of Glory, 22,500 Shards of Glory and 18 Mist Core Fragments."
+      },
+      {
+       "title": "How many seasons",
+       "text": "Three weights need 900 League Tickets, which takes about 8 seasons. See the Seasons, pips and League Tickets guide for the season cap and the short seasons.",
+       "image": "guides/ardent/diag_limits.png",
+       "image_note": "Season ticket cap and tickets per piece and per set."
+      },
+      {
+       "title": "Ascended Shards of Glory",
+       "text": "Three seasons give 1,200 of the 3,200 you need for one weight. The rest comes from about 20 extra chests that you earn by playing past the last tier of a season. Each extra chest gives 100. See the Ascended Shards of Glory guide."
+      },
+      {
+       "title": "Buying Shards of Glory",
+       "text": "Shards of Glory are sold on the Trading Post; check the price before you plan. Three weights need three times as many."
+      }
+     ]
+    },
+    {
+     "title": "Saving on precursors",
+     "sections": [
+      {
+       "title": "Vouchers instead of Ardent",
+       "text": "Glorious Hero's pieces cost only Tournament Vouchers (see the Automated tournaments guide for the price). If you use them, you skip the Ardent prices. That lowers the cost of one weight to 2,400 Ascended Shards of Glory and 6,000 Shards of Glory. The 300 League Tickets stay the same, because the gifts need them.",
+       "items": [
+        {
+         "id": 46,
+         "kind": "currency"
+        }
+       ]
+      },
+      {
+       "title": "The catch",
+       "text": "Vouchers come only from tournaments, and you need a party of five. The top places in Kormir's Clash, the top 16 of the variety tournament and the Tournament of Legends give them. Three weights would need 180 vouchers. See the Automated tournaments guide and the Ardent, Glorious Hero's and Mistforged pieces guide."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "league_tickets",
+   "title": "Seasons, pips and League Tickets",
+   "group": "Time-gated",
+   "summary": "Ranked games fill a reward track with points called pips. Each finished reward track gives a chest, and the chests give League Tickets.",
+   "items": [
+    {
+     "id": 30,
+     "kind": "currency"
+    },
+    {
+     "id": 33,
+     "kind": "currency"
+    },
+    {
+     "id": 70820
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "PvP League",
+     "url": "https://wiki.guildwars2.com/wiki/PvP_League"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "PvP League Ticket",
+     "url": "https://wiki.guildwars2.com/wiki/PvP_League_Ticket"
+    }
+   ],
+   "guide": {
+    "tickets": "How many tickets you get"
+   },
+   "tabs": [
+    {
+     "title": "Pips",
+     "sections": [
+      {
+       "title": "What pips are",
+       "text": "Pips are the points a ranked game gives toward the season's reward chests. The track starts again every season."
+      },
+      {
+       "title": "Pips per game",
+       "text": "A win gives 10 pips and a loss gives 3. You get 1 extra pip for a top stat in the match. If you lose but your team scored at least 80 percent of the winner's score, you get 2 extra pips. In the Platinum division you also get 2 extra pips per game, and in the Legendary division you get 4."
+      },
+      {
+       "title": "Losses, leaving and parties",
+       "text": "A loss never takes pips away. Leaving a match early gives you Dishonorable stacks and a timeout from ranked and unranked games. You can queue for ranked alone or in a party. In a party, everyone's rating must be close to the others'."
+      }
+     ]
+    },
+    {
+     "title": "Chests",
+     "sections": [
+      {
+       "title": "How many tickets you get",
+       "text": "There are six reward tracks, and only the last tier of each track gives its chest. The six chests give 100 League Tickets in total. Two more envelopes of 10 tickets each bring a full season to 120 tickets, which is the most you can earn. Here is how to get those two envelopes.",
+       "items": [
+        {
+         "id": 30,
+         "kind": "currency"
+        }
+       ],
+       "image": "guides/ardent/diag_league_chests.png",
+       "image_note": "Pips needed, tickets and Ascended Shards of Glory per chest.",
+       "steps": [
+        "Open the final chest. It also holds a Llama Mini Choice Box. Pick a mini pet from it, then swap that pet for an envelope of 10 tickets at the League Vendor.",
+        "Earn the League Participator achievement by playing 60 ranked matches. It gives another envelope of 10 tickets, and it starts again every season."
+       ]
+      },
+      {
+       "title": "Chest table",
+       "collapsed": true,
+       "text": "The six chests are Cerulean, Jasper, Saffron, Persimmon, Amaranth and Byzantium. In that order they need 60, 80, 100, 100, 150 and 180 pips. They give 10, 10, 15, 15, 25 and 25 League Tickets, and 25, 50, 75, 75, 75 and 100 Ascended Shards of Glory. Together that is 670 pips, 100 tickets and 400 Ascended Shards of Glory."
+      },
+      {
+       "title": "After the last chest",
+       "text": "After the sixth chest, every extra 180 pips gives another Byzantium chest. Each of these repeat chests gives 100 Ascended Shards of Glory, but no League Tickets."
+      },
+      {
+       "title": "Short seasons",
+       "text": "Between big seasons there are short one-week seasons with smaller prizes. A 2v2 season, with teams of two, gives up to 50 tickets. A 3v3 season, with teams of three, gives up to 35. Push is a third short mode with teams of five. Check the wiki for its prizes."
+      }
+     ]
+    },
+    {
+     "title": "Seasons and need",
+     "sections": [
+      {
+       "title": "Is a season running?",
+       "text": "Usually yes, with a short gap between big seasons. See the Between seasons guide to tell which season is running."
+      },
+      {
+       "title": "What you need in tickets",
+       "text": "One weight needs 300 League Tickets. That is 6 Records of League Victories at 30 each and 6 Records of League Participation at 20 each, which takes about 3 full seasons. Some crafting recipes at the Ascended Armor League Vendor also cost 10 tickets each, and these come on top.",
+       "items": [
+        {
+         "id": 82700
+        },
+        {
+         "id": 82471
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "menu": "League Tickets"
+  },
+  {
+   "id": "asog",
+   "title": "Ascended Shards of Glory",
+   "group": "Time-gated",
+   "summary": "Ascended Shards of Glory is a currency you earn in the PvP league. You spend it on Stars of Glory and on the ascended Ardent pieces.",
+   "items": [
+    {
+     "id": 33,
+     "kind": "currency"
+    },
+    {
+     "id": 83872
+    },
+    {
+     "id": 67141
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Ascended Shards of Glory",
+     "url": "https://wiki.guildwars2.com/wiki/Ascended_Shards_of_Glory"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Automated Tournaments",
+     "url": "https://wiki.guildwars2.com/wiki/Automated_Tournaments"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Ascended Armor League Vendor",
+     "url": "https://wiki.guildwars2.com/wiki/Ascended_Armor_League_Vendor"
+    }
+   ],
+   "guide": {
+    "asog": ""
+   },
+   "tabs": [
+    {
+     "title": "Where it comes from",
+     "sections": [
+      {
+       "title": "League chests",
+       "text": "A full ranked season of chests gives 400 Ascended Shards of Glory. After the first six chests, each extra Byzantium chest, which you earn every 180 pips, gives 100 more. A short 2v2 season gives 225 and a short 3v3 season gives 150.",
+       "items": [
+        {
+         "id": 33,
+         "kind": "currency"
+        }
+       ]
+      },
+      {
+       "title": "Tournaments",
+       "text": "Automated tournaments also pay Ascended Shards of Glory; see the Automated tournaments guide."
+      }
+     ]
+    },
+    {
+     "title": "What you spend it on",
+     "sections": [
+      {
+       "title": "Per weight",
+       "text": "One weight needs 3,200. Six Stars of Glory cost 400 each, which makes 2,400. The six ascended Ardent pieces cost 800 together.",
+       "items": [
+        {
+         "id": 83872
+        }
+       ]
+      },
+      {
+       "title": "Piece prices",
+       "text": "The helm, shoulders, gloves and boots cost 100 each. The leggings cost 150 and the coat costs 250. You buy them from the Ascended Armor League Vendor in Heart of the Mists, near the Market Waypoint.",
+       "items": [
+        {
+         "id": 67141
+        }
+       ]
+      },
+      {
+       "title": "How many seasons",
+       "text": "Three full seasons give 1,200. The other 2,000 needs about 20 extra Byzantium chests at 100 each. You earn these during the same seasons, because League Tickets decide the pace anyway."
+      }
+     ]
+    }
+   ],
+   "menu": "Ascended Shards"
+  },
+  {
+   "id": "tournaments",
+   "title": "Automated tournaments",
+   "group": "Time-gated",
+   "summary": "Automated tournaments are scheduled events for a full team, which is five players for most of them. They give Ascended Shards of Glory, a few League Tickets, and the vouchers that buy Glorious Hero's armor pieces.",
+   "items": [
+    {
+     "id": 33,
+     "kind": "currency"
+    },
+    {
+     "id": 30,
+     "kind": "currency"
+    },
+    {
+     "id": 46,
+     "kind": "currency"
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Automated Tournaments",
+     "url": "https://wiki.guildwars2.com/wiki/Automated_Tournaments"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "PvP Tournament Voucher",
+     "url": "https://wiki.guildwars2.com/wiki/PvP_Tournament_Voucher"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "The events",
+     "sections": [
+      {
+       "title": "How they work",
+       "text": "An automated tournament starts at a fixed time, and you sign up in the PvP panel. The events below ask for a party of five players."
+      },
+      {
+       "title": "Weekly tournament",
+       "text": "It runs every Sunday at 17:00 UTC for Europe and at 20:00 UTC for North America. Just joining gives 10 Ascended Shards of Glory. Finishing in the top 16 gives a reward box with 50 of them and 5 League Tickets.",
+       "items": [
+        {
+         "id": 33,
+         "kind": "currency"
+        },
+        {
+         "id": 30,
+         "kind": "currency"
+        },
+        {
+         "id": 103598
+        }
+       ]
+      },
+      {
+       "title": "Monthly variety tournament",
+       "text": "It runs on the second Saturday of each month at 19:00 UTC. Joining gives 25 Ascended Shards of Glory. The top 16 get a box with 50 of them, 5 League Tickets and 5 Tournament Vouchers.",
+       "items": [
+        {
+         "id": 103605
+        },
+        {
+         "id": 46,
+         "kind": "currency"
+        }
+       ]
+      },
+      {
+       "title": "Which mode is the variety tournament?",
+       "text": "The mode rotates every month between 2v2, 3v3 and Push. The PvP panel > Tournaments shows this month's format and its party rules. The teams are two, three or five players, depending on the mode."
+      },
+      {
+       "title": "Kormir's Clash",
+       "text": "This is the big monthly event. It is 5v5 Conquest on the fourth Saturday at 19:00 UTC, for a party of five. To enter you need 100 Qualifying Points. The daily tournaments give these points, between 5 and 50 each time, and they reset every month, shortly after the monthly tournament starts.",
+       "items": [
+        {
+         "id": 46,
+         "kind": "currency"
+        }
+       ]
+      },
+      {
+       "title": "Kormir's Clash prizes",
+       "text": "The prizes are Tournament Vouchers. First place gets 30, second place gets 20, and third and fourth place get 10 each. The daily tournaments and the weekly one give no vouchers."
+      },
+      {
+       "title": "Tournament of Legends",
+       "text": "It runs on the third Saturday of March and September at 19:00 UTC, for a party of five. Everyone who takes part gets a Llama Mini Choice Box, which you can turn into an Envelope of 10 League Tickets at the League Vendor. You also get Tournament Vouchers, 5 for joining and up to 30 for the best places."
+      }
+     ]
+    },
+    {
+     "title": "Vouchers and armor",
+     "sections": [
+      {
+       "title": "What the vouchers buy",
+       "text": "Lambdin the Latish sells a Glorious Victor's Armor Box for 10 vouchers. He stands in the Hall of Memories in Heart of the Mists, near the Market Waypoint. You choose one Glorious Hero's armor piece from the box. One weight has 6 pieces, so it costs 60 vouchers. The Ardent, Glorious Hero's and Mistforged pieces guide shows where he stands.",
+       "items": [
+        {
+         "id": 67323
+        },
+        {
+         "id": 46,
+         "kind": "currency"
+        }
+       ]
+      },
+      {
+       "title": "How realistic is that?",
+       "text": "Sixty vouchers could be one first place, one second place and one third or fourth place in Kormir's Clash. Probably only a strong party of five can expect to place."
+      },
+      {
+       "title": "Season limit",
+       "text": "Tickets and shards from these boxes come on top of the 120 League Tickets you can earn in a season.",
+       "collapsed": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "off_season",
+   "title": "Between seasons",
+   "group": "Time-gated",
+   "summary": "When no ranked season is running, you can still collect most of what the armor needs. Only the League Tickets mostly have to wait for the next season.",
+   "items": [
+    {
+     "id": 30,
+     "kind": "currency"
+    },
+    {
+     "id": 70820
+    },
+    {
+     "id": 77531
+    },
+    {
+     "id": 23,
+     "kind": "currency"
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "PvP League",
+     "url": "https://wiki.guildwars2.com/wiki/PvP_League"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Shards of Glory",
+     "url": "https://wiki.guildwars2.com/wiki/Shards_of_Glory"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Glorious Reward Track",
+     "url": "https://wiki.guildwars2.com/wiki/Glorious_Reward_Track"
+    },
+    {
+     "site": "MetaBattle",
+     "title": "Getting Started in PvP",
+     "updated": "2025-02-16",
+     "url": "https://metabattle.com/wiki/Guide:Getting_Started_in_PvP"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Is a season on?",
+     "sections": [
+      {
+       "title": "How to tell",
+       "text": "The game's season list shows the running season, if there is one. You can also open the PvP panel > League in the game: it shows the current season, its end date and whether the ranked queue is open."
+      },
+      {
+       "title": "What the pattern looks like",
+       "text": "A big 5v5 season lasts about 12 to 16 weeks. A short mini-season of about one week sits between two big seasons. The game's season list shows the one that is running."
+      },
+      {
+       "title": "Mini-seasons still pay",
+       "text": "A 2v2 mini-season gives 50 League Tickets and 225 Ascended Shards of Glory. A 3v3 mini-season gives 35 tickets and 150 Ascended Shards of Glory. You still need PvP rank 20 to join.",
+       "items": [
+        {
+         "id": 30,
+         "kind": "currency"
+        },
+        {
+         "id": 33,
+         "kind": "currency"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Keep earning",
+     "sections": [
+      {
+       "title": "Shards of Glory",
+       "text": "You need 7,500 per weight. Each PvP reward track gives about 15, and unranked and custom arenas also fill the tracks. You can also buy them on the Trading Post; check the price before you plan.",
+       "items": [
+        {
+         "id": 70820
+        }
+       ]
+      },
+      {
+       "title": "Mist Core Fragments",
+       "text": "You need 6 per weight. They come only from the Glorious Reward Track; see the Gift of Competitive Prosperity (Glorious Reward Track) guide.",
+       "items": [
+        {
+         "id": 77531
+        }
+       ]
+      },
+      {
+       "title": "Clovers, Condensed gifts and Spirit Shards",
+       "text": "None of these need a season. The Mystic Clovers, Spirit Shards and T6 materials guides explain how to get them. You need 900 Spirit Shards per weight. That is 300 for the 6 Eldritch Scrolls and 600 for the 6 Globs of Condensed Spirit Energy, which cost 100 each.",
+       "items": [
+        {
+         "id": 23,
+         "kind": "currency"
+        },
+        {
+         "id": 19675
+        }
+       ]
+      },
+      {
+       "title": "Tournaments",
+       "text": "The automated tournaments run all year. They give Ascended Shards of Glory and a few League Tickets. See the Automated tournaments guide.",
+       "items": [
+        {
+         "id": 33,
+         "kind": "currency"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "What has to wait",
+     "sections": [
+      {
+       "title": "League Tickets",
+       "text": "You need 300 per weight. They come from the league chests and from the Envelope of 10 League Tickets, and a few more come from tournament boxes. Without a ranked season, the mini-seasons and tournaments are the only ways to get them.",
+       "items": [
+        {
+         "id": 30,
+         "kind": "currency"
+        }
+       ]
+      },
+      {
+       "title": "Planning around it",
+       "text": "Use the time between seasons for the shards, fragments, clovers and gifts. Then put your games into the next ranked season. The tickets come from pips, and no pip limit per day or week is listed. So you can earn the 100 tickets from the tier chests as fast as you can play. It takes 670 pips, about 90 games at an even win rate (fewer if you win more), and then you can stop. The two 10-ticket envelopes bring a season to its cap of 120; see the Seasons, pips and League Tickets guide."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ardent-prosperity",
+   "title": "Gift of Competitive Prosperity (Glorious Reward Track)",
+   "group": "Materials",
+   "summary": "You need one for each armor piece, so six for a full set. You make it in the Mystic Forge from 1 Mist Core Fragment, 15 Mystic Clovers, 1 Gift of Condensed Might and 1 Gift of Condensed Magic.",
+   "items": [
+    {
+     "id": 84174
+    },
+    {
+     "id": 77531
+    },
+    {
+     "id": 19675
+    },
+    {
+     "id": 70867
+    },
+    {
+     "id": 76530
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Glorious Reward Track",
+     "url": "https://wiki.guildwars2.com/wiki/Glorious_Reward_Track"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "PvP Reward Track",
+     "url": "https://wiki.guildwars2.com/wiki/PvP_Reward_Track"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Glorious Armor Box",
+     "url": "https://wiki.guildwars2.com/wiki/Glorious_Armor_Box"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Mist Core Fragment",
+     "url": "https://wiki.guildwars2.com/wiki/Mist_Core_Fragment"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Mystic Clover",
+     "url": "https://wiki.guildwars2.com/wiki/Mystic_Clover"
+    }
+   ],
+   "guide": {
+    "mist_core": "Mist Core Fragment"
+   },
+   "tabs": [
+    {
+     "title": "Overview",
+     "sections": [
+      {
+       "title": "The forge recipe",
+       "text": "Put the four parts into the Mystic Forge to make one gift. The Mist Core Fragment is the only part that comes from PvP.",
+       "image": "guides/ardent/diag_prosperity.png",
+       "image_note": "Counts are for one Gift of Competitive Prosperity.",
+       "items": [
+        {
+         "id": 84174
+        }
+       ]
+      },
+      {
+       "title": "One piece and a full set",
+       "text": "One piece needs 1 Mist Core Fragment, 15 Mystic Clovers, 1 Gift of Condensed Might and 1 Gift of Condensed Magic. A full set of six pieces needs 6 fragments, 90 clovers, 6 Might gifts and 6 Magic gifts."
+      }
+     ]
+    },
+    {
+     "title": "Mist Core Fragment",
+     "sections": [
+      {
+       "title": "Where it comes from",
+       "text": "The only source of Mist Core Fragments is the Glorious Reward Track. A reward track is a list of prizes that fills up as you play matches. This one fills up only in PvP, and WvW does not add to it.",
+       "items": [
+        {
+         "id": 77531
+        }
+       ]
+      },
+      {
+       "title": "How to start the track",
+       "steps": [
+        "Open the PvP panel in the game.",
+        "Go to the Reward Tracks tab and choose the Glorious Reward Track.",
+        "Tick the repeat icon if you want it to start again by itself when it ends.",
+        "Play PvP matches. Only one track can be active at a time, and your progress is kept when you switch."
+       ],
+       "text": "No unlock is needed."
+      },
+      {
+       "title": "How long one run takes",
+       "text": "A full run is 20,000 points. A win in a ranked or unranked match gives 700 points and a loss gives 350, so one run is about 29 wins or 58 losses. Custom arena matches give less, 450 points for a win and 225 for a loss, and they are limited to 2 major rewards a day."
+      },
+      {
+       "title": "What the final reward gives",
+       "text": "The last reward of the track is the Glorious Armor Box. It always holds 1 Mist Core Fragment. You can also pick either a piece of Glorious armor or a second fragment. Take the second fragment, because you do not need the armor piece.",
+       "items": [
+        {
+         "id": 77531
+        }
+       ]
+      },
+      {
+       "title": "How many runs for a full set",
+       "text": "Six fragments need 3 runs if you pick the second fragment every time, which is about 87 wins. Without the second fragment it takes 6 runs, about 175 wins."
+      },
+      {
+       "title": "Ways to go faster",
+       "text": "Potions of PvP Reward add 250 points each, and Large Potions of PvP Reward add 2,500. Boosters can add up to 130 percent more. When you take the Wizard's Vault daily chest, each PvP daily objective you completed adds 250 points to the track."
+      },
+      {
+       "title": "A trap to avoid",
+       "text": "Do not combine 4 fragments into a Perfect Mist Core by double-clicking them. The core is not used for this armor, but the vendor can turn it back into 4 fragments."
+      }
+     ]
+    },
+    {
+     "title": "Clovers and Condensed gifts",
+     "sections": [
+      {
+       "title": "Mystic Clovers",
+       "text": "You need 15 for each piece, so 90 for a set. Reward tracks give only 2 each, so they are a slow way to get them. See the Mystic Clovers guide for better ways.",
+       "items": [
+        {
+         "id": 19675
+        }
+       ]
+      },
+      {
+       "title": "Gift of Condensed Might and Gift of Condensed Magic",
+       "text": "You need one of each for every piece. Both are account bound and cannot be bought on the Trading Post. Each one is made in the Mystic Forge from 4 sub-gifts. For Might, the sub-gifts are Fangs, Scales, Claws and Bones. For Magic, they are Blood, Venom, Totems and Dust.",
+       "items": [
+        {
+         "id": 70867
+        },
+        {
+         "id": 76530
+        }
+       ]
+      },
+      {
+       "title": "Not from PvP",
+       "text": "No PvP reward track or PvP vendor gives the Condensed gifts, so you get them from outside PvP."
+      }
+     ]
+    }
+   ],
+   "menu": "Competitive Prosperity"
+  },
+  {
+   "id": "ardent-prowess",
+   "title": "Gift of Competitive Prowess",
+   "group": "Materials",
+   "summary": "You need one for each armor piece, so six for a full set. You make it in the Mystic Forge from 1 Record of League Victories, 1 Eldritch Scroll, 50 Obsidian Shards and 1 Cube of Stabilized Dark Energy.",
+   "items": [
+    {
+     "id": 82350
+    },
+    {
+     "id": 82700
+    },
+    {
+     "id": 20852
+    },
+    {
+     "id": 19925
+    },
+    {
+     "id": 73137
+    },
+    {
+     "id": 30,
+     "kind": "currency"
+    },
+    {
+     "id": 23,
+     "kind": "currency"
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Ascended Armor League Vendor",
+     "url": "https://wiki.guildwars2.com/wiki/Ascended_Armor_League_Vendor"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Record of League Victories",
+     "url": "https://wiki.guildwars2.com/wiki/Record_of_League_Victories"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Eldritch Scroll",
+     "url": "https://wiki.guildwars2.com/wiki/Eldritch_Scroll"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Cube of Stabilized Dark Energy",
+     "url": "https://wiki.guildwars2.com/wiki/Cube_of_Stabilized_Dark_Energy"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "PvP League Ticket",
+     "url": "https://wiki.guildwars2.com/wiki/PvP_League_Ticket"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Overview",
+     "sections": [
+      {
+       "title": "The forge recipe",
+       "text": "Put the four parts into the Mystic Forge to make one gift. The Record of League Victories is the part that costs League Tickets.",
+       "image": "guides/ardent/diag_prowess.png",
+       "image_note": "Counts are for one Gift of Competitive Prowess.",
+       "items": [
+        {
+         "id": 82350
+        }
+       ]
+      },
+      {
+       "title": "One piece and a full set",
+       "text": "One piece needs 1 Record of League Victories, which costs 30 League Tickets, and 1 Eldritch Scroll, which costs 50 Spirit Shards. It also needs 50 Obsidian Shards and 1 Cube of Stabilized Dark Energy. A full set needs 6 records, which cost 180 tickets, 6 scrolls, which cost 300 Spirit Shards, 300 Obsidian Shards and 6 cubes."
+      }
+     ]
+    },
+    {
+     "title": "Record of League Victories",
+     "sections": [
+      {
+       "title": "Buy it",
+       "text": "Buy it at the Ascended Armor League Vendor for 30 League Tickets. League Tickets come almost only from ranked PvP seasons, so plan for them early.",
+       "image": "guides/ardent/hotm_vendors.jpg",
+       "image_note": "Marker 1 is the Market Waypoint and marker 2 is the league vendors.",
+       "items": [
+        {
+         "id": 82700
+        },
+        {
+         "id": 30,
+         "kind": "currency"
+        }
+       ],
+       "wps": [
+        {
+         "n": 1,
+         "name": "Market Waypoint",
+         "npc": "Ascended Armor League Vendor",
+         "note": "Heart of the Mists, Hall of Memories."
+        }
+       ]
+      },
+      {
+       "title": "Where the tickets come from",
+       "text": "See the Seasons, pips and League Tickets guide for how many tickets a season gives."
+      }
+     ]
+    },
+    {
+     "title": "Eldritch Scroll",
+     "sections": [
+      {
+       "title": "Buy it with Spirit Shards",
+       "text": "An Eldritch Scroll costs 50 Spirit Shards from Miyani or any Mystic Forge Attendant. See the Spirit Shards guide for how to earn them.",
+       "items": [
+        {
+         "id": 20852
+        },
+        {
+         "id": 23,
+         "kind": "currency"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Obsidian Shards and Cube",
+     "sections": [
+      {
+       "title": "Obsidian Shards",
+       "text": "You need 50 per piece, so 300 for a set. They cannot be sold, so they are not on the Trading Post. Laurel, fractal and karma vendors sell them. See the Obsidian Shards guide.",
+       "items": [
+        {
+         "id": 19925
+        }
+       ]
+      },
+      {
+       "title": "Cube of Stabilized Dark Energy",
+       "text": "You craft the cube yourself. To do it you need one of these professions at level 500: Artificer, Huntsman, Weaponsmith, Armorsmith, Leatherworker or Tailor. See the Dark Energy and Matrix guide for the parts.",
+       "items": [
+        {
+         "id": 73137
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "menu": "Competitive Prowess"
+  },
+  {
+   "id": "ardent-dedication",
+   "title": "Gift of Competitive Dedication",
+   "group": "Materials",
+   "summary": "You need one for each armor piece, so six for a full set. You make it in the Mystic Forge from 1 Record of League Participation, 1 Star of Glory, 1 Glob of Condensed Spirit Energy and 1 Jar of Distilled Glory.",
+   "items": [
+    {
+     "id": 84203
+    },
+    {
+     "id": 82471
+    },
+    {
+     "id": 83872
+    },
+    {
+     "id": 83082
+    },
+    {
+     "id": 82926
+    },
+    {
+     "id": 70820
+    },
+    {
+     "id": 30,
+     "kind": "currency"
+    },
+    {
+     "id": 33,
+     "kind": "currency"
+    },
+    {
+     "id": 23,
+     "kind": "currency"
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Ascended Armor League Vendor",
+     "url": "https://wiki.guildwars2.com/wiki/Ascended_Armor_League_Vendor"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Record of League Participation",
+     "url": "https://wiki.guildwars2.com/wiki/Record_of_League_Participation"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Star of Glory",
+     "url": "https://wiki.guildwars2.com/wiki/Star_of_Glory"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Jar of Distilled Glory",
+     "url": "https://wiki.guildwars2.com/wiki/Jar_of_Distilled_Glory"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Shards of Glory",
+     "url": "https://wiki.guildwars2.com/wiki/Shards_of_Glory"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Ascended Shards of Glory",
+     "url": "https://wiki.guildwars2.com/wiki/Ascended_Shards_of_Glory"
+    }
+   ],
+   "guide": {
+    "glory": "Shards of Glory"
+   },
+   "tabs": [
+    {
+     "title": "Overview",
+     "sections": [
+      {
+       "title": "The forge recipe",
+       "text": "Put the four parts into the Mystic Forge to make one gift. The same vendor in Heart of the Mists sells all four parts.",
+       "image": "guides/ardent/diag_dedication.png",
+       "image_note": "Counts are for one Gift of Competitive Dedication.",
+       "items": [
+        {
+         "id": 84203
+        }
+       ]
+      },
+      {
+       "title": "One piece and a full set",
+       "text": "One piece needs 20 League Tickets, 400 Ascended Shards of Glory, 100 Spirit Shards and 1,000 Shards of Glory. A full set needs 120 tickets, 2,400 Ascended Shards of Glory, 600 Spirit Shards and 6,000 Shards of Glory."
+      }
+     ]
+    },
+    {
+     "title": "Buy the parts",
+     "sections": [
+      {
+       "title": "The vendor",
+       "text": "Buy them at the Ascended Armor League Vendor.",
+       "image": "guides/ardent/hotm_vendors.jpg",
+       "image_note": "Marker 1 is the Market Waypoint and marker 2 is the league vendors.",
+       "items": [
+        {
+         "id": 82471
+        },
+        {
+         "id": 83872
+        },
+        {
+         "id": 83082
+        },
+        {
+         "id": 82926
+        }
+       ],
+       "wps": [
+        {
+         "n": 1,
+         "name": "Market Waypoint",
+         "npc": "Ascended Armor League Vendor",
+         "note": "Heart of the Mists, Hall of Memories."
+        }
+       ]
+      },
+      {
+       "title": "Prices per piece",
+       "steps": [
+        "Buy 1 Record of League Participation for 20 League Tickets.",
+        "Buy 1 Star of Glory for 400 Ascended Shards of Glory.",
+        "Buy 1 Glob of Condensed Spirit Energy for 100 Spirit Shards.",
+        "Buy 1 Jar of Distilled Glory for 1,000 Shards of Glory."
+       ],
+       "text": "For each piece, buy the four parts below. League Tickets and Ascended Shards of Glory come from ranked PvP seasons. See the Seasons, pips and League Tickets guide and the Ascended Shards of Glory guide."
+      }
+     ]
+    },
+    {
+     "title": "Shards of Glory",
+     "sections": [
+      {
+       "title": "What they are",
+       "text": "Shards of Glory are an item, not a wallet currency, so you keep them in your bags or bank. They also come from PvP reward tracks (about 15 per track) and from ranked league chests (560 in a full season).",
+       "items": [
+        {
+         "id": 70820
+        }
+       ]
+      },
+      {
+       "title": "Buying them",
+       "text": "Shards of Glory are sold on the Trading Post, which is usually the cheapest way for the large amount a set needs. Check the price before you plan. The League Vendor also sells 10 for 1 League Ticket, but tickets are the scarcest part, so do not spend them this way.",
+       "items": [
+        {
+         "id": 70820
+        }
+       ]
+      },
+      {
+       "title": "Good to know",
+       "text": "No item can be salvaged into Shards of Glory. Tickets from tournaments come on top of the season limit."
+      }
+     ]
+    }
+   ],
+   "menu": "Competitive Dedication"
+  }
+ ],
+ "mentions": [
+  {
+   "id": 24358,
+   "forms": [
+    "Ancient Bone"
+   ]
+  },
+  {
+   "id": 67131,
+   "forms": [
+    "Ardent Glorious Armguards"
+   ]
+  },
+  {
+   "id": 67143,
+   "forms": [
+    "Ardent Glorious Breastplate"
+   ]
+  },
+  {
+   "id": 67115,
+   "forms": [
+    "Ardent Glorious Brigandine"
+   ]
+  },
+  {
+   "id": 67156,
+   "forms": [
+    "Ardent Glorious Cap"
+   ]
+  },
+  {
+   "id": 67141,
+   "forms": [
+    "Ardent Glorious Crown"
+   ]
+  },
+  {
+   "id": 67152,
+   "forms": [
+    "Ardent Glorious Epaulets"
+   ]
+  },
+  {
+   "id": 67148,
+   "forms": [
+    "Ardent Glorious Footgear"
+   ]
+  },
+  {
+   "id": 67144,
+   "forms": [
+    "Ardent Glorious Gauntlets"
+   ]
+  },
+  {
+   "id": 67151,
+   "forms": [
+    "Ardent Glorious Leggings"
+   ]
+  },
+  {
+   "id": 67157,
+   "forms": [
+    "Ardent Glorious Legguards"
+   ]
+  },
+  {
+   "id": 67146,
+   "forms": [
+    "Ardent Glorious Legplates"
+   ]
+  },
+  {
+   "id": 67147,
+   "forms": [
+    "Ardent Glorious Pauldrons"
+   ]
+  },
+  {
+   "id": 67145,
+   "forms": [
+    "Ardent Glorious Plate Helm"
+   ]
+  },
+  {
+   "id": 67118,
+   "forms": [
+    "Ardent Glorious Raiment"
+   ]
+  },
+  {
+   "id": 67128,
+   "forms": [
+    "Ardent Glorious Shinplates"
+   ]
+  },
+  {
+   "id": 67158,
+   "forms": [
+    "Ardent Glorious Shoulderguards"
+   ]
+  },
+  {
+   "id": 67142,
+   "forms": [
+    "Ardent Glorious Wargreaves"
+   ]
+  },
+  {
+   "id": 67117,
+   "forms": [
+    "Ardent Glorious Wristplates"
+   ]
+  },
+  {
+   "id": 24289,
+   "forms": [
+    "Armored Scale"
+   ]
+  },
+  {
+   "id": 33,
+   "forms": [
+    "Ascended Shards of Glory"
+   ],
+   "kind": "currency"
+  },
+  {
+   "id": 71994,
+   "forms": [
+    "Ball of Dark Energy"
+   ]
+  },
+  {
+   "id": 80723,
+   "forms": [
+    "Blended Leather Sheet"
+   ]
+  },
+  {
+   "id": 80686,
+   "forms": [
+    "Bolt of Empowered Silk"
+   ]
+  },
+  {
+   "id": 80714,
+   "forms": [
+    "Carbonized Mithrillium Ingot"
+   ]
+  },
+  {
+   "id": 49960,
+   "forms": [
+    "Chests of the Mists"
+   ]
+  },
+  {
+   "id": 73137,
+   "forms": [
+    "Cube of Stabilized Dark Energy",
+    "Cubes of Stabilized Dark Energy"
+   ]
+  },
+  {
+   "id": 24300,
+   "forms": [
+    "Elaborate Totem"
+   ]
+  },
+  {
+   "id": 20852,
+   "forms": [
+    "Eldritch Scroll",
+    "Eldritch Scrolls"
+   ]
+  },
+  {
+   "id": 93022,
+   "forms": [
+    "Emblem of Victory"
+   ]
+  },
+  {
+   "id": 24363,
+   "forms": [
+    "Engraved Totem"
+   ]
+  },
+  {
+   "id": 86745,
+   "forms": [
+    "Envelope of 10 League Tickets"
+   ]
+  },
+  {
+   "id": 72606,
+   "forms": [
+    "Fractal Reliquary"
+   ]
+  },
+  {
+   "id": 24281,
+   "forms": [
+    "Full Venom Sac"
+   ]
+  },
+  {
+   "id": 71655,
+   "forms": [
+    "Gift of Blood"
+   ]
+  },
+  {
+   "id": 71123,
+   "forms": [
+    "Gift of Bones"
+   ]
+  },
+  {
+   "id": 70801,
+   "forms": [
+    "Gift of Claws"
+   ]
+  },
+  {
+   "id": 84203,
+   "forms": [
+    "Gift of Competitive Dedication"
+   ]
+  },
+  {
+   "id": 84174,
+   "forms": [
+    "Gift of Competitive Prosperity"
+   ]
+  },
+  {
+   "id": 82350,
+   "forms": [
+    "Gift of Competitive Prowess"
+   ]
+  },
+  {
+   "id": 76530,
+   "forms": [
+    "Gift of Condensed Magic",
+    "Gifts of Condensed Magic"
+   ]
+  },
+  {
+   "id": 70867,
+   "forms": [
+    "Gift of Condensed Might",
+    "Gifts of Condensed Might"
+   ]
+  },
+  {
+   "id": 73196,
+   "forms": [
+    "Gift of Dust"
+   ]
+  },
+  {
+   "id": 75744,
+   "forms": [
+    "Gift of Fangs"
+   ]
+  },
+  {
+   "id": 75299,
+   "forms": [
+    "Gift of Scales"
+   ]
+  },
+  {
+   "id": 73236,
+   "forms": [
+    "Gift of Totems"
+   ]
+  },
+  {
+   "id": 71787,
+   "forms": [
+    "Gift of Venom"
+   ]
+  },
+  {
+   "id": 83082,
+   "forms": [
+    "Glob of Condensed Spirit Energy",
+    "Globs of Condensed Spirit Energy"
+   ]
+  },
+  {
+   "id": 19721,
+   "forms": [
+    "Globs of Ectoplasm",
+    "ectoplasm"
+   ]
+  },
+  {
+   "id": 67166,
+   "forms": [
+    "Glorious Armguards"
+   ]
+  },
+  {
+   "id": 67324,
+   "forms": [
+    "Glorious Armor Box"
+   ]
+  },
+  {
+   "id": 67159,
+   "forms": [
+    "Glorious Breastplate"
+   ]
+  },
+  {
+   "id": 67140,
+   "forms": [
+    "Glorious Brigandine"
+   ]
+  },
+  {
+   "id": 67138,
+   "forms": [
+    "Glorious Cap"
+   ]
+  },
+  {
+   "id": 67167,
+   "forms": [
+    "Glorious Crown"
+   ]
+  },
+  {
+   "id": 67150,
+   "forms": [
+    "Glorious Epaulets"
+   ]
+  },
+  {
+   "id": 67164,
+   "forms": [
+    "Glorious Footgear"
+   ]
+  },
+  {
+   "id": 67160,
+   "forms": [
+    "Glorious Gauntlets"
+   ]
+  },
+  {
+   "id": 67168,
+   "forms": [
+    "Glorious Leggings"
+   ]
+  },
+  {
+   "id": 67137,
+   "forms": [
+    "Glorious Legguards"
+   ]
+  },
+  {
+   "id": 67162,
+   "forms": [
+    "Glorious Legplates"
+   ]
+  },
+  {
+   "id": 67163,
+   "forms": [
+    "Glorious Pauldrons"
+   ]
+  },
+  {
+   "id": 67161,
+   "forms": [
+    "Glorious Plate Helm"
+   ]
+  },
+  {
+   "id": 67165,
+   "forms": [
+    "Glorious Raiment"
+   ]
+  },
+  {
+   "id": 67155,
+   "forms": [
+    "Glorious Shinplates"
+   ]
+  },
+  {
+   "id": 67136,
+   "forms": [
+    "Glorious Shoulderguards"
+   ]
+  },
+  {
+   "id": 67323,
+   "forms": [
+    "Glorious Victor's Armor Box"
+   ]
+  },
+  {
+   "id": 67135,
+   "forms": [
+    "Glorious Wargreaves"
+   ]
+  },
+  {
+   "id": 67139,
+   "forms": [
+    "Glorious Wristplates"
+   ]
+  },
+  {
+   "id": 80685,
+   "forms": [
+    "Grandmaster Armorsmith's Marks"
+   ]
+  },
+  {
+   "id": 80799,
+   "forms": [
+    "Grandmaster Leatherworker's Marks"
+   ]
+  },
+  {
+   "id": 80857,
+   "forms": [
+    "Grandmaster Tailor's Mark",
+    "Grandmaster Tailor's Marks"
+   ]
+  },
+  {
+   "id": 24345,
+   "forms": [
+    "Heavy Bone"
+   ]
+  },
+  {
+   "id": 24299,
+   "forms": [
+    "Intricate Totem"
+   ]
+  },
+  {
+   "id": 82926,
+   "forms": [
+    "Jar of Distilled Glory",
+    "Jars of Distilled Glory"
+   ]
+  },
+  {
+   "id": 24341,
+   "forms": [
+    "Large Bone"
+   ]
+  },
+  {
+   "id": 24350,
+   "forms": [
+    "Large Claw"
+   ]
+  },
+  {
+   "id": 24356,
+   "forms": [
+    "Large Fang"
+   ]
+  },
+  {
+   "id": 24288,
+   "forms": [
+    "Large Scale"
+   ]
+  },
+  {
+   "id": 30,
+   "forms": [
+    "League Ticket",
+    "League Tickets"
+   ],
+   "kind": "currency"
+  },
+  {
+   "id": 80769,
+   "forms": [
+    "Llama Mini Choice Box"
+   ]
+  },
+  {
+   "id": 77531,
+   "forms": [
+    "Mist Core Fragment",
+    "Mist Core Fragments"
+   ]
+  },
+  {
+   "id": 89175,
+   "forms": [
+    "Mistforged Glorious Victor's Armor Box"
+   ]
+  },
+  {
+   "id": 19675,
+   "forms": [
+    "Mystic Clover",
+    "Mystic Clovers"
+   ]
+  },
+  {
+   "id": 19925,
+   "forms": [
+    "Obsidian Shard",
+    "Obsidian Shards"
+   ]
+  },
+  {
+   "id": 77520,
+   "forms": [
+    "Perfect Mist Core"
+   ]
+  },
+  {
+   "id": 24277,
+   "forms": [
+    "Pile of Crystalline Dust",
+    "Crystalline Dust"
+   ]
+  },
+  {
+   "id": 24276,
+   "forms": [
+    "Pile of Incandescent Dust"
+   ]
+  },
+  {
+   "id": 24275,
+   "forms": [
+    "Pile of Luminous Dust"
+   ]
+  },
+  {
+   "id": 24274,
+   "forms": [
+    "Pile of Radiant Dust"
+   ]
+  },
+  {
+   "id": 24282,
+   "forms": [
+    "Potent Venom Sac"
+   ]
+  },
+  {
+   "id": 68110,
+   "forms": [
+    "Potions of PvP Reward"
+   ]
+  },
+  {
+   "id": 24283,
+   "forms": [
+    "Powerful Venom Sac"
+   ]
+  },
+  {
+   "id": 30,
+   "forms": [
+    "PvP League Ticket",
+    "League Ticket",
+    "League Tickets"
+   ],
+   "kind": "currency"
+  },
+  {
+   "id": 46,
+   "forms": [
+    "PvP Tournament Vouchers"
+   ],
+   "kind": "currency"
+  },
+  {
+   "id": 82471,
+   "forms": [
+    "Record of League Participation",
+    "Records of League Participation"
+   ]
+  },
+  {
+   "id": 82700,
+   "forms": [
+    "Record of League Victories",
+    "Records of League Victories"
+   ]
+  },
+  {
+   "id": 70820,
+   "forms": [
+    "Shard of Glory",
+    "Shards of Glory"
+   ]
+  },
+  {
+   "id": 24349,
+   "forms": [
+    "Sharp Claw"
+   ]
+  },
+  {
+   "id": 24355,
+   "forms": [
+    "Sharp Fang"
+   ]
+  },
+  {
+   "id": 24287,
+   "forms": [
+    "Smooth Scale"
+   ]
+  },
+  {
+   "id": 23,
+   "forms": [
+    "Spirit Shard",
+    "Spirit Shards"
+   ],
+   "kind": "currency"
+  },
+  {
+   "id": 80775,
+   "forms": [
+    "Squares of Vabbian Silk"
+   ]
+  },
+  {
+   "id": 73248,
+   "forms": [
+    "Stabilizing Matrix"
+   ]
+  },
+  {
+   "id": 83872,
+   "forms": [
+    "Star of Glory",
+    "Stars of Glory"
+   ]
+  },
+  {
+   "id": 46,
+   "forms": [
+    "Tournament Vouchers"
+   ],
+   "kind": "currency"
+  },
+  {
+   "id": 24292,
+   "forms": [
+    "Vial of Blood"
+   ]
+  },
+  {
+   "id": 24294,
+   "forms": [
+    "Vial of Potent Blood"
+   ]
+  },
+  {
+   "id": 24295,
+   "forms": [
+    "Vial of Powerful Blood"
+   ]
+  },
+  {
+   "id": 24293,
+   "forms": [
+    "Vial of Thick Blood"
+   ]
+  },
+  {
+   "id": 24351,
+   "forms": [
+    "Vicious Claw"
+   ]
+  },
+  {
+   "id": 24357,
+   "forms": [
+    "Vicious Fang"
+   ]
+  }
+ ]
+}

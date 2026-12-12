@@ -1,0 +1,67 @@
+{
+  "id": "obsidian",
+  "name": "Obsidian Armor",
+  "piece_word": "Obsidian",
+  "features": [ "map_gifts", "suffused" ],
+  "piece_where": "Lyhr, Wizard's Tower",
+  "piece_note": "Lyhr crafts the piece from the four parts.",
+  "suffused": {
+    "achievement": 8064,
+    "runestone": 101882,
+    "imbued_rune": 101924,
+    "runestone_cost": [
+      {
+        "id": 100930,
+        "name": "Amalgamated Rift Essence",
+        "qty": 5
+      },
+      {
+        "id": 100267,
+        "name": "Case of Captured Lightning",
+        "qty": 2
+      },
+      {
+        "id": 99964,
+        "name": "Pouch of Stardust",
+        "qty": 2
+      },
+      {
+        "id": 100098,
+        "name": "Clot of Congealed Screams",
+        "qty": 2
+      }
+    ],
+    "tincture_cost": [
+      {
+        "id": 19925,
+        "name": "Obsidian Shard",
+        "qty": 250
+      },
+      {
+        "id": 80728,
+        "name": "Vial of Magic",
+        "qty": 50
+      },
+      {
+        "id": 80764,
+        "name": "Vial of Might",
+        "qty": 50
+      }
+    ],
+    "skin_items": {
+      "Heavy": [ 101716, 101884, 101809, 101763, 101825, 101831 ],
+      "Medium": [ 101879, 101744, 101899, 101783, 101918, 101815 ],
+      "Light": [ 101887, 101929, 101745, 101733, 101747, 101892 ]
+    },
+    "suffused_skins": {
+      "Heavy": [ 12200, 12155, 12182, 12214, 12212, 12190 ],
+      "Medium": [ 12167, 12202, 12168, 12154, 12196, 12186 ],
+      "Light": [ 12171, 12136, 12143, 12145, 12162, 12201 ]
+    },
+    "slumbering_skins": {
+      "Heavy": [ 12178, 12174, 12156, 12139, 12164, 12166 ],
+      "Medium": [ 12176, 12142, 12215, 12141, 12213, 12198 ],
+      "Light": [ 12151, 12177, 12172, 12205, 12161, 12197 ]
+    }
+  }
+}

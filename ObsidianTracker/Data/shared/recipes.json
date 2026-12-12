@@ -1,0 +1,324 @@
+{
+ "_about": "Crafting and Mystic Forge recipes, by item id, that every set uses; they are merged under each set's recipes.json, and a set's own recipe for an item wins. Compiled from public game data (GW2 API and wiki).",
+ "items": {
+  "19663": "Bottle of Elonian Wine",
+  "19675": "Mystic Clover",
+  "19721": "Glob of Ectoplasm",
+  "19925": "Obsidian Shard",
+  "19976": "Mystic Coin",
+  "20796": "Philosopher's Stone",
+  "20799": "Mystic Crystal",
+  "24274": "Pile of Radiant Dust",
+  "24275": "Pile of Luminous Dust",
+  "24276": "Pile of Incandescent Dust",
+  "24277": "Pile of Crystalline Dust",
+  "24331": "Pile of Soiled Essence",
+  "24332": "Pile of Foul Essence",
+  "24333": "Pile of Filthy Essence",
+  "24334": "Pile of Vile Essence",
+  "24335": "Pile of Putrid Essence",
+  "39090": "Mini Risen Priest of Balthazar",
+  "39125": "Mystic Binding Agent"
+ },
+ "recipes": [
+  {
+   "out": 19675,
+   "source": "Mystic Forge",
+   "disciplines": "",
+   "rating": 0,
+   "qty": 1,
+   "upper": 0,
+   "chance": 0.31,
+   "sheet": "",
+   "ings": [
+    [
+     19925,
+     1
+    ],
+    [
+     19976,
+     1
+    ],
+    [
+     19721,
+     1
+    ],
+    [
+     20796,
+     6
+    ]
+   ]
+  },
+  {
+   "out": 19675,
+   "source": "Mystic Forge",
+   "disciplines": "",
+   "rating": 0,
+   "qty": 10,
+   "upper": 0,
+   "chance": 0.31,
+   "sheet": "",
+   "ings": [
+    [
+     19925,
+     10
+    ],
+    [
+     19976,
+     10
+    ],
+    [
+     19721,
+     10
+    ],
+    [
+     20799,
+     10
+    ]
+   ]
+  },
+  {
+   "out": 19925,
+   "source": "Mystic Forge",
+   "disciplines": "",
+   "rating": 0,
+   "qty": 3,
+   "upper": 15,
+   "sheet": "",
+   "ings": [
+    [
+     19925,
+     1
+    ],
+    [
+     19976,
+     1
+    ],
+    [
+     24335,
+     1
+    ],
+    [
+     39090,
+     1
+    ]
+   ]
+  },
+  {
+   "out": 24335,
+   "source": "Mystic Forge",
+   "disciplines": "",
+   "rating": 0,
+   "qty": 1,
+   "upper": 0,
+   "sheet": "",
+   "ings": [
+    [
+     24334,
+     2
+    ],
+    [
+     19663,
+     1
+    ],
+    [
+     24277,
+     1
+    ],
+    [
+     20799,
+     1
+    ]
+   ]
+  },
+  {
+   "out": 24335,
+   "source": "Mystic Forge",
+   "disciplines": "",
+   "rating": 0,
+   "qty": 1,
+   "upper": 0,
+   "sheet": "",
+   "ings": [
+    [
+     24334,
+     2
+    ],
+    [
+     39125,
+     1
+    ],
+    [
+     24277,
+     1
+    ],
+    [
+     20799,
+     1
+    ]
+   ]
+  },
+  {
+   "out": 24334,
+   "source": "Mystic Forge",
+   "disciplines": "",
+   "rating": 0,
+   "qty": 1,
+   "upper": 0,
+   "sheet": "",
+   "ings": [
+    [
+     24333,
+     2
+    ],
+    [
+     19663,
+     1
+    ],
+    [
+     24276,
+     1
+    ],
+    [
+     20799,
+     1
+    ]
+   ]
+  },
+  {
+   "out": 24334,
+   "source": "Mystic Forge",
+   "disciplines": "",
+   "rating": 0,
+   "qty": 2,
+   "upper": 0,
+   "sheet": "",
+   "ings": [
+    [
+     24333,
+     4
+    ],
+    [
+     39125,
+     1
+    ],
+    [
+     24276,
+     1
+    ],
+    [
+     20799,
+     1
+    ]
+   ]
+  },
+  {
+   "out": 24333,
+   "source": "Mystic Forge",
+   "disciplines": "",
+   "rating": 0,
+   "qty": 1,
+   "upper": 0,
+   "sheet": "",
+   "ings": [
+    [
+     24332,
+     2
+    ],
+    [
+     19663,
+     1
+    ],
+    [
+     24275,
+     1
+    ],
+    [
+     20799,
+     1
+    ]
+   ]
+  },
+  {
+   "out": 24333,
+   "source": "Mystic Forge",
+   "disciplines": "",
+   "rating": 0,
+   "qty": 3,
+   "upper": 0,
+   "sheet": "",
+   "ings": [
+    [
+     24332,
+     6
+    ],
+    [
+     39125,
+     1
+    ],
+    [
+     24275,
+     1
+    ],
+    [
+     20799,
+     1
+    ]
+   ]
+  },
+  {
+   "out": 24332,
+   "source": "Mystic Forge",
+   "disciplines": "",
+   "rating": 0,
+   "qty": 1,
+   "upper": 0,
+   "sheet": "",
+   "ings": [
+    [
+     24331,
+     2
+    ],
+    [
+     19663,
+     1
+    ],
+    [
+     24274,
+     1
+    ],
+    [
+     20799,
+     1
+    ]
+   ]
+  },
+  {
+   "out": 24332,
+   "source": "Mystic Forge",
+   "disciplines": "",
+   "rating": 0,
+   "qty": 4,
+   "upper": 0,
+   "sheet": "",
+   "ings": [
+    [
+     24331,
+     8
+    ],
+    [
+     39125,
+     1
+    ],
+    [
+     24274,
+     1
+    ],
+    [
+     20799,
+     1
+    ]
+   ]
+  }
+ ]
+}

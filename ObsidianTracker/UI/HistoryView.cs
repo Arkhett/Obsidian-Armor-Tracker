@@ -1,0 +1,270 @@
+// History tab: the day list and the picked day's set progress, pieces, wallet and material changes.
+// Also holds the farming session line with its Start / Stop and Latest farm session buttons.
+using System;
+using System.Linq;
+using Blish_HUD.Controls;
+using Microsoft.Xna.Framework;
+using LLLA.Core;
+
+namespace LLLA.UI
+{
+    /// <summary>
+    /// The History tab: one entry per reset day the player updated (today's changes live with every update),
+    /// days listed on the left, the picked day on the right: set progress, pieces, wallet and every material
+    /// with its change since the day before, filtered by group like the Materials tab. The top line shows the set progress gained since yesterday
+    /// (the "farm only this piece" piece's progress instead, while one is ticked).
+    /// </summary>
+    internal sealed class HistoryView
+    {
+        private const int ListW = 200;
+        private const string SetTip =
+            "Progress towards the full set: the average of the six pieces. A crafted piece counts 100 %; any other piece counts " +
+            "the share of its recipe parts you hold, with materials given to the pieces in craft order (as on the Pieces tab).";
+
+        private string NeedTip => Only == null ? NeedSetTip
+            : "How many the " + Only.Slot + " needs in total (Farm only this piece), not what is left after what you hold. Always today's figure, also on older days.";
+
+        private const string NeedSetTip =
+            "How many the pieces you have not crafted yet need in total, not what is left after what you hold. " +
+            "Always today's figure, also on older days.";
+
+        private readonly Panel _root;
+        private readonly Label _since;
+        private readonly FlowPanel _days, _detail;
+        // Farming session: its line, the Start / Stop button (onFarm toggles the session) and "Latest farm session" to its right (onLastFarm opens the window).
+        private readonly Label _farmText;
+        private readonly StandardButton _farmBtn, _lastFarmBtn;
+        private string _farmKey = "";
+        private readonly int _w;
+        private TrackerModel _model;
+        // Picked day; null = today, so the live entry stays picked across updates and resets.
+        private string _day;
+        private string _group = "All";
+        private readonly SortMode _sort = new SortMode();
+
+        /// <param name="parent">The container the tab fills.</param>
+        /// <param name="onFarm">Called when Start / Stop farming is pressed.</param>
+        /// <param name="onLastFarm">Called when Latest farm session is pressed.</param>
+        /// <summary>Builds the tab inside <paramref name="parent"/>.</summary>
+        public HistoryView(Container parent, Action onFarm, Action onLastFarm)
+        {
+            _root = new Panel { Parent = parent, Size = parent.ContentRegion.Size };
+            var w = _root.Width - Ui.ScrollW;
+            new Label
+            {
+                Parent = _root, Location = new Point(0, 0), Width = w / 2, Height = 26, WrapText = true, Font = Theme.SmallFont, TextColor = Theme.Muted,
+                Text = "One entry per reset day you updated; today changes live.", VerticalAlignment = VerticalAlignment.Middle,
+            };
+            _since = new Label
+            {
+                Parent = _root, Location = new Point(w / 2, 0), Width = w - w / 2, Height = 26, Font = Theme.BodyFont, TextColor = Theme.Text,
+                HorizontalAlignment = HorizontalAlignment.Right, VerticalAlignment = VerticalAlignment.Middle, Text = "", BasicTooltipText = Ui.Tip(SetTip),
+            };
+            _farmBtn = new StandardButton { Parent = _root, Location = new Point(w - 160 - 6 - 170, 34), Width = 160, Text = "Start farming", Visible = false };
+            _farmBtn.Click += (s, e) => onFarm();
+            _lastFarmBtn = new StandardButton
+            {
+                Parent = _root, Location = new Point(w - 170, 34), Width = 170, Text = "Latest farm session", Visible = false,
+                BasicTooltipText = Ui.Tip("Opens the running session, or the last one, with gold per hour and every material gained."),
+            };
+            _lastFarmBtn.Click += (s, e) => onLastFarm();
+            _farmText = new Label
+            {
+                Parent = _root, Location = new Point(0, 30), Width = w - 346, Height = 40, WrapText = true, Font = Theme.SmallFont, TextColor = Theme.Text,
+                VerticalAlignment = VerticalAlignment.Middle, Text = "",
+            };
+            var top = 76;
+            _days = new FlowPanel
+            {
+                Parent = _root, Location = new Point(0, top), Size = new Point(ListW, _root.Height - top),
+                FlowDirection = ControlFlowDirection.SingleTopToBottom, ControlPadding = new Vector2(0, 4), CanScroll = true,
+            };
+            _detail = new FlowPanel
+            {
+                Parent = _root, Location = new Point(ListW + 12, top), Size = new Point(_root.Width - ListW - 12, _root.Height - top),
+                FlowDirection = ControlFlowDirection.SingleTopToBottom, ControlPadding = new Vector2(0, Theme.RowGap), CanScroll = true,
+            };
+            _w = _detail.Width - Ui.ScrollW;
+        }
+
+        /// <summary>The farming session line (running gains, else the last session) and its button; null hides them.</summary>
+        public void SetFarm(VendorLine v)
+        {
+            var key = v?.Signature ?? "";
+            if (key == _farmKey) return;
+            _farmKey = key;
+            _farmText.Text = v == null ? "" : Theme.Wrap(Theme.SmallFont, v.Text ?? "", _farmText.Width - 2);
+            _farmText.BasicTooltipText = v == null ? null : Ui.Tip(v.Tip);
+            FitFarmText();
+            _farmBtn.Visible = v != null;
+            _lastFarmBtn.Visible = v != null;
+            if (v == null) return;
+            _farmBtn.Text = v.Button;
+            _farmBtn.BasicTooltipText = Ui.Tip(v.ButtonTip);
+        }
+
+        /// <summary>Grows the farm line to fit its text (40 px at least) and moves the day list and detail below it.</summary>
+        private void FitFarmText()
+        {
+            var h = Math.Max(40, (int)Math.Ceiling(Theme.SmallFont.MeasureString(_farmText.Text).Height) + 4);
+            _farmText.Height = h;
+            var top = Math.Max(76, _farmText.Bottom + 6);
+            _days.Location = new Point(0, top);
+            _days.Height = _root.Height - top;
+            _detail.Location = new Point(ListW + 12, top);
+            _detail.Height = _root.Height - top;
+        }
+
+        /// <summary>Loads the model and redraws; the picked day falls back to today when it is gone.</summary>
+        public void Show(TrackerModel model)
+        {
+            _model = model;
+            if (_day != null && !model.Days.Any(d => d.Day == _day)) _day = null;
+            Redraw();
+        }
+
+        private void Pick(string day)
+        {
+            _day = day == _model?.Day ? null : day;
+            Redraw();
+        }
+
+        /// <summary>The "Farm only this piece" piece, or null for the full set.</summary>
+        private Piece Only => _model?.OnlyPiece == null ? null : _model.Req.Pieces.FirstOrDefault(p => p.Slot == _model.OnlyPiece);
+
+        /// <summary>A day's progress: the full set, or the focused piece alone.</summary>
+        private double Prog(DaySnapshot s)
+        {
+            var only = Only;
+            return only == null ? History.SetProgress(s, _model.Omitted) : History.PiecePct(_model, only, s);
+        }
+
+        // "full set" or "Chest"
+        private string Target => Only == null ? "full set" : Only.Slot;
+
+        private string ProgTip => Only == null ? SetTip
+            : "Progress of the " + Only.Slot + " alone (Farm only this piece): the share of its recipe parts you held that day, with this piece taking your materials first.";
+
+        private void Redraw()
+        {
+            var M = _model;
+            if (M == null || M.Days.Count == 0) return;
+            var days = M.Days;
+            var today = days[0];
+
+            // "Progress towards full set since yesterday: +1.2 %" (or since the last day updated, when that was earlier)
+            _since.BasicTooltipText = Ui.Tip(ProgTip);
+            var prev = History.Before(days, M.Day);
+            if (prev == null)
+            {
+                _since.Text = "Progress towards " + Target + " since yesterday: no earlier day yet";
+                _since.TextColor = Theme.Muted;
+            }
+            else
+            {
+                var d = Prog(today) - Prog(prev);
+                var when = prev.Day == History.PreviousDay(M.Day) ? "yesterday" : History.DayLabel(prev.Day, false);
+                _since.Text = "Progress towards " + Target + " since " + when + ": " + History.Delta(d);
+                _since.TextColor = d > 0.0005 ? Theme.Good : (d < -0.0005 ? Theme.Bad : Theme.Text);
+            }
+
+            // day list: today first, then older days
+            var picked = days.FirstOrDefault(x => x.Day == (_day ?? M.Day)) ?? today;
+            _days.ClearChildren();
+            foreach (var s in days)
+            {
+                var before = History.Before(days, s.Day);
+                var label = s.Day == M.Day ? "Today (live)" : History.DayLabel(s.Day, false);
+                var b = new StandardButton
+                {
+                    Parent = _days, Width = ListW - Ui.ScrollW, Text = label, Enabled = s != picked,
+                    BasicTooltipText = History.DayLabel(s.Day) + "\n" + (Only == null ? "Set" : Only.Slot) + " " + History.Pct(Prog(s)) +
+                                       (before != null ? " (" + History.Delta(Prog(s) - Prog(before)) + ")" : ""),
+                };
+                var day = s.Day;
+                b.Click += (o, e) => Pick(day);
+            }
+            ShowDay(picked, History.Before(days, picked.Day));
+        }
+
+        private void ShowDay(DaySnapshot s, DaySnapshot prev)
+        {
+            var M = _model;
+            _detail.ClearChildren();
+            var isToday = s.Day == M.Day;
+            var at = DateTimeOffset.FromUnixTimeMilliseconds(s.T).UtcDateTime;
+            Ui.Title(_detail, (isToday ? "Today" : History.DayLabel(s.Day)) + "  -  " + (isToday ? "updated " : "last update ") + Time.Local(at, M.Tz, "HH:mm"), _w);
+            var vs = prev == null ? "" : (prev.Day == History.PreviousDay(s.Day) ? "the day before" : History.DayLabel(prev.Day, false));
+
+            // summary: set bar, change, pieces crafted, wallet
+            var sum = new FlowPanel
+            {
+                Parent = _detail, Width = _w, HeightSizingMode = SizingMode.AutoSize,
+                FlowDirection = ControlFlowDirection.LeftToRight, ControlPadding = new Vector2(10, 6),
+            };
+            var p0 = Prog(s);
+            Piece(sum, Only == null ? "Full set:" : Only.Slot + " only:").BasicTooltipText = Ui.Tip(ProgTip);
+            new Bar(p0, p0 >= 1 ? Theme.Good : Theme.Accent, History.Pct(p0)) { Parent = sum, Width = 260, BasicTooltipText = Ui.Tip(ProgTip) };
+            if (prev != null)
+            {
+                var d = p0 - Prog(prev);
+                new Badge(History.Delta(d) + " vs " + vs, d > 0.0005 ? Theme.Good : (d < -0.0005 ? Theme.Bad : Theme.Muted)) { Parent = sum };
+            }
+            new Badge(s.Crafted + " / " + Math.Max(6, s.Pieces.Count) + " crafted", s.Crafted > 0 ? Theme.Good : Theme.Muted) { Parent = sum };
+            Piece(sum, "   Wallet:");
+            Ui.Coins(sum, (long)Math.Round(s.Gold * 10000), big: true);
+
+            // pieces: slot and progress
+            var pieces = new FlowPanel
+            {
+                Parent = _detail, Width = _w, HeightSizingMode = SizingMode.AutoSize,
+                FlowDirection = ControlFlowDirection.LeftToRight, ControlPadding = new Vector2(8, 6),
+            };
+            var pw = (_w - 5 * 8) / 6;
+            foreach (var p in M.Req.Pieces)
+            {
+                if (M.Omitted.Contains(p.Slot) || !s.Pieces.TryGetValue(p.Slot, out var pct)) continue;
+                if (p == Only) pct = p0;
+                var label = p.Slot + " " + (pct >= 1 ? "done" : History.Pct(pct));
+                new Bar(pct, pct >= 1 ? Theme.Good : Theme.Warn, label) { Parent = pieces, Width = pw };
+            }
+
+            // group filter, as on the Materials tab without Craft; quantities only, so Buy is a plain filter (no price switch)
+            var bar = GroupBar.Create(_detail, _w, MaterialsView.Groups.Where(x => x != "Craft"), () => _group, g => { _group = g; Redraw(); }, true, prices: false);
+            SortButton.Add(bar, _sort, Redraw);
+
+            // materials: changed ones first (Sort: Groups), or by the Sort button, at this day's amounts
+            var rows = _sort.Apply(M.Mats.Where(m => !m.Def.InfoOnly && s.V.ContainsKey(m.Key) && (_group == "All" || m.Def.Group == _group)).Select(m =>
+            {
+                var have = s.V[m.Key];
+                long? change = prev != null && prev.V.TryGetValue(m.Key, out var ph) ? have - ph : (long?)null;
+                return (m, have, change);
+            }).OrderByDescending(x => x.change.HasValue && x.change.Value != 0 ? 1 : 0).ThenByDescending(x => Math.Abs(x.change ?? 0)),
+                x => x.m.Need > 0 ? Math.Min(1, (double)x.have / x.m.Need) : 1,
+                x => x.m.Tradable && x.m.Buy.HasValue ? Math.Max(0, x.m.Need - x.have) * (double)x.m.Buy.Value : 0,
+                x => x.m.Name);
+
+            var cols = Ui.Columns(_w - 16 - ItemUi.IconSize - Ui.ColGap, 34, 14, 16, 12);
+            TableHead.Add(_detail, _w, cols, new[] { "Material", "Had", prev != null ? "Change vs " + vs : "Change", "Total needed", "Had / total needed" },
+                tipOf: i => i >= 3 ? NeedTip : null);
+            foreach (var (m, have, change) in rows)
+            {
+                var row = Ui.RowCard(_detail, _w, Theme.Group(m.Def.Group));
+                ItemUi.Icon(row, M, m);
+                ItemUi.Name(row, cols[0], M, m);
+                Ui.Cell(row, cols[1], have.ToString("N0"), Theme.TitleC);
+                if (change.HasValue && change.Value != 0)
+                    Ui.Cell(row, cols[2], (change.Value > 0 ? "+" : "") + change.Value.ToString("N0"), change.Value > 0 ? Theme.Good : Theme.Bad);
+                else Ui.Cell(row, cols[2], change.HasValue ? "0" : "-", Theme.Muted);
+                Ui.Cell(row, cols[3], m.Need.ToString("N0"), Theme.Text, NeedTip);
+                var pct = m.Need > 0 ? Math.Min(1, (double)have / m.Need) : 1;
+                Ui.Bar(row, cols[4] - 10, pct, pct >= 1 ? Theme.Good : Theme.Group(m.Def.Group), Ui.Count(have, m.Need));
+            }
+        }
+
+        private static Label Piece(Container parent, string text) => Ui.SummaryLabel(parent, text);
+
+        /// <summary>Disposes the tab.</summary>
+        public void Dispose() => _root.Dispose();
+    }
+}

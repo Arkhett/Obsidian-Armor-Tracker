@@ -1,0 +1,3529 @@
+{
+ "_about": "Guides for the Perfected Envoy armor set. The text is our own summary of the linked sources; items are listed by id and their names, icons and details come from shared/items.json. Topics shared by every set live in shared/guides.json, and a set topic with the same id wins.",
+ "notice": "Guide text: our own summaries; open the sources for the full guides. Maps and icons: official Guild Wars 2 map tiles and API icons, markers drawn by this module.\nAll information comes from the wiki, the official API, the guides and the patch notes. Some of it might not be exactly precise, because the community keeps most of this data up to date.\n© ArenaNet LLC. All rights reserved. NCSOFT, ArenaNet, Guild Wars, Guild Wars 2, GW2, Heart of Thorns, Path of Fire, End of Dragons, Secrets of the Obscure, Janthir Wilds, Visions of Eternity, and all associated logos, designs, and composite marks are trademarks or registered trademarks of NCSOFT Corporation. All other trademarks are the property of their respective owners.",
+ "topics": [
+  {
+   "id": "overview",
+   "title": "Start here: Perfected Envoy",
+   "menu": "Start here",
+   "group": "Start here",
+   "summary": "There are 18 pieces: 3 weights with 6 slots each. To make one Perfected piece, you combine a Refined piece with a Gift of Prosperity, a Gift of Prowess and a Gift of Dedication in the Mystic Forge.",
+   "items": [
+    {
+     "id": 78866
+    },
+    {
+     "id": 78989
+    },
+    {
+     "id": 78936
+    },
+    {
+     "id": 78938
+    },
+    {
+     "id": 77392
+    },
+    {
+     "id": 70,
+     "kind": "currency"
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Perfected Envoy armor",
+     "url": "https://wiki.guildwars2.com/wiki/Perfected_Envoy_armor"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Legendary Insight",
+     "url": "https://wiki.guildwars2.com/wiki/Legendary_Insight"
+    },
+    {
+     "site": "Hardstuck",
+     "title": "Envoy Armor guide",
+     "url": "https://hardstuck.gg/gw2/guides/raids/legendary-armor-guide"
+    },
+    {
+     "site": "Snow Crows",
+     "title": "Raid and strike unification",
+     "updated": "2026-02-20",
+     "url": "https://snowcrows.com/news/game/guild-wars-2-raid-strike-unification"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "The path",
+     "sections": [
+      {
+       "title": "The whole path, step by step",
+       "steps": [
+        "Get ready for raids. You need level 80. If you are new, the Getting into raids guide shows where to learn and which door to use first. Quickplay needs no group, and training groups are the easiest way into a full wing.",
+        "Start Envoy Armor I. Double-click The Lost Art of Armor Crafting. It drops in the boss chest of any raid boss (this needs Heart of Thorns) and in Old Lion's Court with challenge mode. Armor I has 18 items, and its reward is the free Chest of Experimental Armor.",
+        "In week 1, kill Gorseval for your first Spirit Thread, and repeat once every week. You need five threads, so this takes at least five weeks. Nothing speeds it up, which is why you start on day one.",
+        "Infuse each thread by killing a Legendary Chak Gerent in Tangled Depths. Then combine the five infused threads into a Spirit Weave. The Spirit Weave is one of the 18 items for Armor I.",
+        "Once Armor I is done, finish Envoy Armor II. It has 14 hearts. You begin it by talking to one of the armor crafters in Lion's Arch, at the Trader's Forum Waypoint [&BBAEAAA=].",
+        "Open the Chest of Refined Envoy Armor and pick your first weight. The Refined pieces must match the weight you want to finish, so choose carefully. Do not change the stats of a Refined piece in the Mystic Forge: it turns into plain ascended armor.",
+        "Collect Legendary Insight (LI) every week, up to 78 a week. The Gift of Prowess costs 25 LI per piece, so the first weight needs 150 LI. The Weekly raid route for max LI guide shows how to reach 78.",
+        "Build the three gifts for every piece. Six pieces need six of each gift. The gifts are the Gift of Prosperity, the Gift of Prowess and the Gift of Dedication. The gifts are explained in their own topics.",
+        "Forge each piece in the Mystic Forge at the Trader's Forum Waypoint [&BBAEAAA=]. Put in one Refined piece and the three gifts. The Refined piece must be the same slot and weight as the piece you want. Do this six times to finish your first weight.",
+        "For each extra weight, buy six Envoy Insignia. You can only buy them after Armor II. Each one costs 25 LI and 5 gold. The Extra weights: Insignia and crafting guide shows where to buy them.",
+        "Craft the six Refined pieces of that weight at crafting level 500, using one Envoy Insignia for each piece. Each extra weight needs 25 LI for the Gift of Prowess and 25 LI for the Insignia on every piece, which is 50 LI per piece and 300 LI per extra weight.",
+        "Repeat steps 7 to 9 for the gifts and forging of each extra weight. After three weights, you have all 18 pieces."
+       ],
+       "items": [
+        {
+         "id": 77392
+        },
+        {
+         "id": 78938
+        },
+        {
+         "id": 80516
+        }
+       ],
+       "wps": [
+        {
+         "n": 1,
+         "name": "Lion's Arch Aerodrome Waypoint",
+         "code": "[&BCAJAAA=]",
+         "note": "Raid portals and the Magnetite Shard Exchange."
+        },
+        {
+         "n": 2,
+         "name": "Trader's Forum Waypoint",
+         "code": "[&BBAEAAA=]",
+         "note": "Mystic Forge, Miyani, and the master crafters for step 2."
+        }
+       ]
+      },
+      {
+       "title": "How long it takes",
+       "text": "The LI cap is 78 per week. The first weight needs 150 LI, which is about two weeks. The real wait is the Spirit Thread: at least 5 weeks. The Chak Gerent infusion and Armor II can add to that. Each extra weight costs 300 LI, which is about 4 weeks. All three weights together cost 750 LI, which is about 10 weeks."
+      },
+      {
+       "title": "Pick your weight",
+       "text": "The Refined piece must match the weight you want to finish. Do not change the stats of a Refined piece in the Mystic Forge: it turns into plain ascended armor. The free Experimental set (Chest of Experimental Armor) is separate, so its weight does not affect the Refined set."
+      }
+     ]
+    },
+    {
+     "title": "Recipe tree",
+     "sections": [
+      {
+       "title": "One piece, three levels",
+       "text": "Each Perfected piece is built in three levels. The top is the Perfected piece. Below it are the Refined piece and the three gifts. Below those are the parts of each gift. The Gift of Prosperity needs Craftsmanship, clovers, Condensed Might and Condensed Magic. The Gift of Prowess needs Legendary Insight, shards, a scroll and a cube. The Gift of Dedication needs ingots, plates, eggs and the Gift of the Pact.",
+       "image": "guides/envoy/diag_recipe_tree.png",
+       "image_note": "The counts in the picture are for one piece."
+      },
+      {
+       "title": "Per set (6 pieces, one weight)",
+       "collapsed": true,
+       "text": "For one weight (6 pieces) you need 6 Gifts of Prosperity, 6 Gifts of Prowess and 6 Gifts of Dedication. That adds up to 300 Provisioner Tokens, 90 Mystic Clovers and 48 Condensed sub-gifts. The sub-gifts are 4800 T6, 12000 T5, 2400 T4 and 2400 T3 materials. You also need 150 Legendary Insight, 6 Eldritch Scrolls (300 Spirit Shards in all) and 300 Obsidian Shards. You need 6 cubes, which take 6 Balls of Dark Energy and 450 Stabilizing Matrix. Finally you need 30 Auric Ingots, 30 Reclaimed Metal Plates and 30 Chak Eggs. The Gifts of the Pact need 1500 each of Airship Parts, Ley Line Crystals and Lumps of Aurillium.",
+       "items": [
+        {
+         "id": 29,
+         "kind": "currency"
+        },
+        {
+         "id": 19675
+        },
+        {
+         "id": 70,
+         "kind": "currency"
+        },
+        {
+         "id": 20852
+        },
+        {
+         "id": 19925
+        },
+        {
+         "id": 73137
+        },
+        {
+         "id": 73537
+        },
+        {
+         "id": 74356
+        },
+        {
+         "id": 72205
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "raids_start",
+   "title": "Getting into raids",
+   "group": "Start here",
+   "summary": "Where to learn raids, how Emboldened mode and quickplay work, how to behave in group finder (LFG), and which role to pick.",
+   "items": [],
+   "links": [
+    {
+     "site": "Snow Crows",
+     "title": "Zero to Hero 15",
+     "author": "Seisan",
+     "updated": "2026-09-24",
+     "url": "https://snowcrows.com/news/community/zero-to-hero-september-2026"
+    },
+    {
+     "site": "GuildJen",
+     "title": "Beginner's guide to GW2 raids",
+     "author": "Vallun",
+     "updated": "2026-04-12",
+     "url": "https://guildjen.com/beginners-guide-to-guild-wars-2-raids/"
+    },
+    {
+     "site": "RTI",
+     "title": "Raid Beginner stream notes",
+     "url": "https://rtiguides.github.io/html/Raid%20Beginner%20Stream%20Notes.html"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "New Raider's Handbook (Clairyx)",
+     "url": "https://wiki.guildwars2.com/wiki/User:Clairyx/New_Raider%27s_Handbook"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Raid",
+     "url": "https://wiki.guildwars2.com/wiki/Raid"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Emboldened",
+     "url": "https://wiki.guildwars2.com/wiki/Emboldened"
+    },
+    {
+     "site": "Snow Crows",
+     "title": "Builds",
+     "url": "https://snowcrows.com/builds"
+    },
+    {
+     "site": "MetaBattle",
+     "title": "Builds",
+     "url": "https://metabattle.com/wiki/MetaBattle_Wiki"
+    },
+    {
+     "site": "arcdps",
+     "title": "arcdps add-on (damage meter)",
+     "url": "https://www.deltaconnected.com/arcdps/"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Overview",
+     "sections": [
+      {
+       "title": "Before you start",
+       "text": "The only hard rule is level 80. An unlocked elite specialization is recommended. Each wing needs the expansion it belongs to: Heart of Thorns, Path of Fire or Janthir Wilds. Ascended gear is not required. A full ascended set gives 9 to 15 percent more damage than a full exotic set, which is normally not worth the investment when you start. Knowing your class and your rotation will make you stronger than any gear."
+      },
+      {
+       "title": "Which door first",
+       "text": "Quickplay is the easiest first step, because it needs no group and no expansion. Wings need a squad, so start in a training group. The single encounters (the former strikes) are one boss instead of a whole wing, so learn those first."
+      }
+     ]
+    },
+    {
+     "title": "Training",
+     "sections": [
+      {
+       "title": "Training groups",
+       "text": "Zero to Hero is a free week of raid training that runs again from time to time. The Snow Crows Zero to Hero guide (button above) has the current dates and the Discord invites. In North America, use the GW2 Raid Academy Discord. In Europe, use the Raid Training Initiative (RTI) Discord. You can also look in group finder under the category \"Raids (Training)\"."
+      },
+      {
+       "title": "Special Forces Training Area",
+       "text": "The Special Forces Training Area is reached from the Lion's Arch Aerodrome. You get your own squad, a damage golem and buff consoles, so you can practise a rotation alone. Take your build and rotation from the Snow Crows or MetaBattle Builds guides (buttons above), or a similar site. The arcdps add-on is not needed, but it is recommended: it shows your damage and what it is made of, so you can see what to improve. Inside the Aerodrome, the training portal is next to the bank. If you are in Lion's Arch instead, it is the portal to the left of the Aerodrome entrances. Start at the Aerodrome Waypoint [&BCAJAAA=].",
+       "wps": [
+        {
+         "n": 1,
+         "name": "Aerodrome Waypoint",
+         "code": "[&BCAJAAA=]",
+         "npc": "Raid portals",
+         "note": "Lion's Arch Aerodrome"
+        }
+       ],
+       "image": "guides/envoy/aerodrome.jpg",
+       "image_note": "Marker 1 is the Aerodrome Waypoint.",
+       "map_image": {
+        "file": "guides/envoy/aerodrome.jpg",
+        "map": 1155,
+        "bounds": "map"
+       }
+      }
+     ]
+    },
+    {
+     "title": "Emboldened and quickplay",
+     "sections": [
+      {
+       "title": "Emboldened mode",
+       "text": "Each week, one wing is Emboldened. An arrow icon marks its portal at the Aerodrome. The bosses start with 20 percent more health and deal 10 percent more damage and healing. Every wipe adds one stack, up to 5 stacks, but an attempt must last 20 seconds to add one. Stacks reset when you kill the boss. You can vote the mode off at the Emboldened Mote. It blocks some achievements, but it does not block coffers or Legendary Insight. The Emboldened wing changes on Monday at 08:30 UTC.",
+       "items": [
+        {
+         "id": 70,
+         "kind": "currency"
+        }
+       ]
+      },
+      {
+       "title": "Quickplay",
+       "text": "Open group finder and queue for Raids. You get one random encounter from a pool of 8, alone or in a party, with a combat morale buff. Quickplay clears give no coffer, no daily bounty and no collection progress. They only count for the weekly quickplay achievement, which needs 10 clears. That achievement gives Weekly Quickplay Raid Caches (one per tier, except tiers 5 and 10). It also gives 3 LI at 5 clears and 3 LI at 10 clears. The Weekly raid route for max LI guide shows how this fits into the maximum LI.",
+       "items": [
+        {
+         "id": 70,
+         "kind": "currency"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "LFG and roles",
+     "sections": [
+      {
+       "title": "LFG etiquette",
+       "text": "Join Training groups first, or groups tagged Chill (a player tag for a relaxed run, not an official one). Skip groups tagged Exp (experienced players only) or KP (kill proof asked for) until you have kills. Read the boss guide before you join. Follow the commander tag and stack on it. Be ready to change your role if the squad lacks one."
+      },
+      {
+       "title": "Roles",
+       "text": "A raid squad has 10 players in two parties. Each party needs its own source of quickness and alacrity, and the squad needs healing. Everyone else deals damage. Pick a build from the Snow Crows Builds guide (button above), and start with your own class."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "collections",
+   "guide": {
+    "thread": "Spirit Thread weekly (Gorseval)"
+   },
+   "title": "Envoy collections: Armor I and II",
+   "menu": "Envoy collections",
+   "group": "Start here",
+   "summary": "There are two achievements, and then the Refined chest. Armor I has 18 items and rewards the Experimental chest. Armor II has 14 hearts and rewards the Chest of Refined Envoy Armor, which gives the pieces you need for the Mystic Forge.",
+   "items": [
+    {
+     "id": 77392
+    },
+    {
+     "id": 77372
+    },
+    {
+     "id": 77343
+    },
+    {
+     "id": 78797
+    },
+    {
+     "id": 78898
+    },
+    {
+     "id": 78938
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Envoy Armor I: Experimental Armor",
+     "url": "https://wiki.guildwars2.com/wiki/Envoy_Armor_I:_Experimental_Armor"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Envoy Armor II: Refined Armor",
+     "url": "https://wiki.guildwars2.com/wiki/Envoy_Armor_II:_Refined_Armor"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Spirit Thread",
+     "url": "https://wiki.guildwars2.com/wiki/Spirit_Thread"
+    },
+    {
+     "site": "Hardstuck",
+     "title": "Envoy Armor",
+     "url": "https://hardstuck.gg/gw2/guides/raids/legendary-armor-guide"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Armor I",
+     "sections": [
+      {
+       "title": "Overview",
+       "text": "Armor I is the achievement Envoy Armor I. It has 18 items and gives rewards at 6, 12 and 18 items. To unlock it, double-click The Lost Art of Armor Crafting. It drops in the boss chest of any raid boss, which needs Heart of Thorns. It also drops in Old Lion's Court with challenge mode. You do not need Heart of Thorns to get it there, but you need Heart of Thorns to make progress. The final reward is a chest where you pick a weight: Heavy, Medium or Light. Some items come from these raid bosses: Vale Guardian, Gorseval, Sabetha, Slothasor, Matthias, McLeod (the Siege Chest), Keep Construct, Xera and the Twisted Castle. The rest come from the open world or from crafting.",
+       "items": [
+        {
+         "id": 77392
+        },
+        {
+         "id": 78904
+        },
+        {
+         "id": 78930
+        },
+        {
+         "id": 78951
+        }
+       ]
+      },
+      {
+       "title": "The 18 items",
+       "text": "Here is where each item comes from, in the order of the achievement. Most items take several steps, so check the Envoy Armor I: Experimental Armor wiki page (button above) for the full hints.",
+       "steps": [
+        "Infused Living Crystal: Take a Living Crystal from the Earth Elemental in Tangled Depths. Infuse it at the pillars after Vale Guardian in Spirit Vale.",
+        "Infused Soul Mirror: Take a Soul Mirror from Burnisher Kengo in Auric Basin. Fill it at the lit ghost sconce at the Spirit Woods exit in Spirit Vale.",
+        "Auric Energy Crystal: Take an Energy Crystal from Vale Guardian. Use it in the Inner Chamber of Tarir.",
+        "Spirit Weave: Combine 5 Energized Spirit Threads. See the Spirit Thread sections below.",
+        "Coagulated Ectoplasm: Combine 10 Ectoplasmic Residues. Residue is a rare drop from hidden chests in Spirit Vale, Salvation Pass and Stronghold of the Faithful. You cannot combine it inside an instance.",
+        "Core of Flame: Take a Flame Core from the chest after Sabetha.",
+        "Arcane Dust: Powdered Aurillium is in the splendid chest at the end of the Sanctum Scramble adventure, next to the Inner Chamber in Tarir. You do not need to finish the adventure. Bloodstone Powder is guaranteed from Matthias's Coffer in the Salvation Pass raid. Double-click to combine them.",
+        "Mushroom Medley: A Noxious Mushroom Cap drops from Slothasor. Mushroom Emperor Gills drop from the Champion Mushroom Emperor in Tangled Depths, near Order of Whispers Outpost (not the one at Dragon's Stand). Orrian Truffle and Sawgill Mushroom are common materials. Double-click a Cap or Gills to combine.",
+        "Giant Beehive: Collect it from the trees high above Salvation Pass.",
+        "Vial of Forsaken Thicket Waters: Collect it from the fountains in the Temple of Salvation.",
+        "Spirit Quest Tonic: Combine the Arcane Dust, the Mushroom Medley, the Giant Beehive and the Vial.",
+        "Bloodstone Fragment: Take it from the chest after Matthias Gabrel.",
+        "Bloodstone Battery (Charged): Take the empty battery from the Siege Chest after McLeod the Silent in Stronghold of the Faithful. Charge it at the hex-shaped device on the second floor of the Rata Novus Command Center. It is the X-shaped asuran console on the north side.",
+        "Soul of the Keep: Take the Stone Soul after Keep Construct, and free it with chak goop.",
+        "Tormented Aurillium: Polished Aurillium comes from Scavenger Rakatin in Tarnished Treetop, Auric Basin, next to Wanderer's Waypoint. Use it before or during Traverse the Twisted Castle, and reach about 18 Madness stacks.",
+        "Spirit Strings: Buy Itzel Spirit Poison from Jaka Itzel. Have it active when you open the Keep Construct's Coffer.",
+        "Bloodstone-Infused Ectoplasm: Loot it from any one of the three hidden chests inside the Twisted Castle. This works in a completed instance.",
+        "White Mantle Ritual Goblet: Take it from the chest after Xera."
+       ],
+       "items": [
+        {
+         "id": 77467
+        },
+        {
+         "id": 77348
+        },
+        {
+         "id": 77290
+        },
+        {
+         "id": 77343
+        },
+        {
+         "id": 77398
+        },
+        {
+         "id": 77452
+        },
+        {
+         "id": 77433
+        },
+        {
+         "id": 77431
+        },
+        {
+         "id": 77460
+        },
+        {
+         "id": 77416
+        },
+        {
+         "id": 77402
+        },
+        {
+         "id": 77445
+        },
+        {
+         "id": 77305
+        },
+        {
+         "id": 77421
+        },
+        {
+         "id": 77336
+        },
+        {
+         "id": 77384
+        },
+        {
+         "id": 77439
+        },
+        {
+         "id": 77369
+        }
+       ],
+       "collapsed": true
+      },
+      {
+       "title": "Spirit Thread weekly (Gorseval)",
+       "text": "This is the real time gate: you need 5 Spirit Threads, and you can only get one per week.",
+       "steps": [
+        "Kill Gorseval once a week. The weekly reset is Monday at 07:30 UTC. Each kill gives 1 Spirit Thread, but only while Envoy Armor I is open and you still need threads. Gorseval is in Spirit Vale, which you reach from the Aerodrome Waypoint, the Raid Forsaken Thicket portal or Gorseval's Perch.",
+        "Infuse each thread at a Chak Gerent. The next section explains how.",
+        "When you have 5 Energized Spirit Threads, combine them into a Spirit Weave.",
+        "Start in week 1, because nothing speeds this up. It takes 5 weeks at the very least."
+       ],
+       "items": [
+        {
+         "id": 77372
+        },
+        {
+         "id": 77343
+        }
+       ],
+       "wps": [
+        {
+         "n": 1,
+         "name": "Aerodrome Waypoint",
+         "code": "[&BCAJAAA=]",
+         "note": "Raid portals. The wing 1 portal has no waypoint of its own.",
+         "map": 1155
+        },
+        {
+         "n": 2,
+         "name": "Raid Forsaken Thicket portal",
+         "code": "[&BCAIAAA=]",
+         "note": "Open-world portal to wings 1 to 3. The nearest waypoints are Shipwreck Peak [&BN4HAAA=] and Jaka Itzel [&BOAHAAA=].",
+         "map": 1052
+        },
+        {
+         "n": 3,
+         "name": "Gorseval's Perch",
+         "code": "[&BAoJAAA=]",
+         "note": "The Spirit Vale lobby has no waypoint. Gorseval's fight is inside the instance.",
+         "map": 1147
+        }
+       ]
+      },
+      {
+       "title": "Infusing at a Chak Gerent",
+       "text": "Each thread needs its own Gerent kill, and the meta event itself does not have to succeed. During the event you can switch lanes to reach another Gerent and infuse more threads. The Champion Ley Colossal also infuses a thread. It is in the Defeat the Ley Colossal event, near the Sealed Vestibule Waypoint [&BBYQAAA=]. The lane waypoints are Ogre Camp [&BMwHAAA=], Teku Nuhoch [&BAwIAAA=], Rata Novus [&BAMIAAA=] and SCAR Camp [&BAAIAAA=].",
+       "steps": [
+        "Go to the Ley-Line Confluence Waypoint [&BPUHAAA=] in Tangled Depths and join the Chak Gerent meta.",
+        "Kill a Legendary Chak Gerent while the thread is in your inventory. One Gerent infuses only one thread.",
+        "Repeat in another lane or in a later meta until all your threads are infused."
+       ],
+       "items": [
+        {
+         "id": 77372
+        }
+       ],
+       "image": "guides/envoy/chak_infusion.jpg",
+       "image_note": "Marker 1 is the Ley-Line Confluence, 2 is Rata Novus and 3 is Teku Nuhoch. These are waypoints. Marker 4 is in Leyspring Hollows.",
+       "map_image": {
+        "file": "guides/envoy/chak_infusion.jpg",
+        "map": 1045,
+        "continent": 1,
+        "bounds": "markers",
+        "route": false
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Ley-Line Confluence Waypoint",
+         "code": "[&BPUHAAA=]",
+         "coord": [
+          37246.5,
+          35515.6
+         ],
+         "map": 1045
+        },
+        {
+         "n": 2,
+         "name": "Rata Novus Waypoint",
+         "code": "[&BAMIAAA=]",
+         "coord": [
+          37716.8,
+          34709.8
+         ],
+         "map": 1045
+        },
+        {
+         "n": 3,
+         "name": "Teku Nuhoch Waypoint",
+         "code": "[&BAwIAAA=]",
+         "coord": [
+          37039.4,
+          34324.5
+         ],
+         "map": 1045
+        },
+        {
+         "n": 4,
+         "name": "Sealed Vestibule Waypoint",
+         "code": "[&BBYQAAA=]",
+         "note": "Leyspring Hollows, for the Ley Colossal; not on the map image",
+         "map": 1633
+        }
+       ]
+      },
+      {
+       "title": "Other timed steps",
+       "text": "Spirit Strings: the Itzel Spirit Poison effect must be active when you open the Keep Construct's Coffer (the boss reward, not the environmental chest). Buy the poison from the Itzel Mastery Vendor in Jaka Itzel for 100 Airship Part and 1 gold. The item has unlimited uses, but the effect lasts only 15 minutes, so use it right before you open the coffer. If the effect runs out first, use the poison again. If you already opened the coffer without the effect, wait for the next weekly reset, because boss loot drops once per week."
+      }
+     ]
+    },
+    {
+     "title": "Armor II",
+     "sections": [
+      {
+       "title": "Overview",
+       "text": "Armor II is the achievement Envoy Armor II. It has 14 hearts and gives rewards at 1, 7 and 14 hearts. First finish Envoy Armor I. Then talk to one of the armor crafters in Lion's Arch: Muireall (armorsmith), Giita (tailor) or Hamil (leatherworker). One Crystalline Heart serves the whole collection. However, its buff is lost every time you die, so apply it again before each raid attempt.",
+       "items": [
+        {
+         "id": 78797
+        },
+        {
+         "id": 78898
+        }
+       ],
+       "wps": [
+        {
+         "n": 1,
+         "name": "Trader's Forum Waypoint",
+         "code": "[&BBAEAAA=]",
+         "map": 50,
+         "note": "Muireall, Giita, Hamil"
+        }
+       ]
+      },
+      {
+       "title": "The 14 tasks",
+       "text": "The 14 hearts, in the order of the achievement list, are Crystalline, Vine, Burning, Frozen, Windy, Sodden, Ley-Infused, Cultivated, Penitent, Jade, Protected, Tormented, Demonic and Redeemed.",
+       "steps": [
+        "Crystalline Heart: You can only get it after 3012 is unlocked. Any one of the armor master crafters in Lion's Arch (Giita, Hamil or Muireall, whatever your profession) trades it for 100 Crystalline Ingots. Each ingot is made automatically at crafting level 500 from 1 Crystalline Ore, 1 Fulgurite, 1 Glob of Ectoplasm and 1 Amalgamated Gemstone. You reuse the same Heart for every step, and you can buy it again if you lose it.",
+        "Vine Heart: Infuse it with octovine essence in Auric Basin.",
+        "Burning Heart: Infuse it inside the Volcanic fractal.",
+        "Frozen Heart: Infuse it in the Snowblind fractal.",
+        "Windy Heart: Infuse it after a wyvern buffets you in Verdant Brink.",
+        "Sodden Heart: Infuse it in the Aquatic Ruins fractal.",
+        "Ley-Infused Heart: Finish Advancing on the Blighting Towers in Dragon's Stand first. The Mouth of Mordremoth does not need to die. Then double-click the Heart on the bottom-most rock under platform 5.",
+        "Cultivated Heart: Activate the Heart at the flax node farm in the Great Tree in Tangled Depths.",
+        "Penitent Heart: Infuse it inside the Bastion of the Penitent.",
+        "Jade Heart: With the Heart active, survive Cairn the Indomitable without being hit by Spatial Manipulation.",
+        "Protected Heart: Activate the Heart and receive Protect from the Overseer's defences in the Bastion of the Penitent. You must be alive when the Mursaat Overseer dies. Anyone in the group can use the skill, but surviving the sector alone is not enough.",
+        "Tormented Heart: With the Heart active, absorb energy from Rigom in the Bastion of the Penitent. Rigom is part of the Samarog fight.",
+        "Demonic Heart: With the Heart active, fight Deimos in the Bastion of the Penitent. You must deal damage to him to get credit.",
+        "Redeemed Heart: Do this one last. With the Heart active, type /kneel at the Tree of Solitude in a cleared Bastion of the Penitent."
+       ],
+       "items": [
+        {
+         "id": 78797
+        },
+        {
+         "id": 78898
+        }
+       ]
+      },
+      {
+       "title": "Infusion locations and Bastion",
+       "text": "The open-world hearts are in Auric Basin, Verdant Brink, Tangled Depths (the Great Tree) and the Dragon's Stand ley lines. Three hearts are in fractals: Volcanic, Snowblind and Aquatic Ruins. Six hearts are in raid wing 4, the Bastion of the Penitent: Penitent (at the start area before the first boss), Jade (Cairn), Protected (Mursaat Overseer), Tormented (Samarog), Demonic (Deimos) and Redeemed (the Tree of Solitude at the end). The nearest waypoint is the Depths of the Maw Waypoint [&BD8JAAA=] on Bloodstone Fen. The Bastion is its own instance.",
+       "collapsed": true,
+       "wps": [
+        {
+         "n": 1,
+         "name": "Depths of the Maw Waypoint",
+         "code": "[&BD8JAAA=]",
+         "map": 1165,
+         "coord": [
+          35511.3,
+          30577.1
+         ],
+         "note": "Bloodstone Fen. This is the nearest waypoint to the Bastion portal (our inference)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Chest and precursor",
+     "sections": [
+      {
+       "title": "Open the chest",
+       "text": "Double-click the Chest of Refined Envoy Armor and pick Heavy, Medium or Light. Do not change the stats of the Refined pieces in the Mystic Forge, because that turns them into plain ascended armor. Opening the chest also unlocks 18 Refined recipes. According to the wiki, they cost 5 gold each at master crafters, but we have not rechecked this.",
+       "items": [
+        {
+         "id": 78938
+        },
+        {
+         "id": 80594
+        },
+        {
+         "id": 80138
+        },
+        {
+         "id": 80463
+        }
+       ]
+      },
+      {
+       "title": "Which weight first",
+       "text": "Pick the weight you want as your first Perfected set. The Experimental chest from Armor I is unrelated to this one. For that chest, take a weight you will not craft, so the free set stays useful."
+      },
+      {
+       "title": "Refined pieces by weight",
+       "text": "This is what each weight chest contains.",
+       "collapsed": true,
+       "items": [
+        {
+         "id": 80387
+        },
+        {
+         "id": 80236
+        },
+        {
+         "id": 80648
+        },
+        {
+         "id": 80673
+        },
+        {
+         "id": 80427
+        },
+        {
+         "id": 80127
+        },
+        {
+         "id": 80634
+        },
+        {
+         "id": 80366
+        },
+        {
+         "id": 80607
+        },
+        {
+         "id": 80658
+        },
+        {
+         "id": 80675
+        },
+        {
+         "id": 80177
+        },
+        {
+         "id": 80441
+        },
+        {
+         "id": 80264
+        },
+        {
+         "id": 80120
+        },
+        {
+         "id": 80460
+        },
+        {
+         "id": 80275
+        },
+        {
+         "id": 80583
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "weights",
+   "title": "Extra weights: Insignia and crafting",
+   "menu": "Extra weights",
+   "group": "Start here",
+   "summary": "The Chest of Refined Envoy Armor gives you one weight for free. You craft the other two weights yourself at crafting level 500. Each crafted piece needs one Envoy Insignia, which costs 25 LI and 5 gold.",
+   "items": [
+    {
+     "id": 80516
+    },
+    {
+     "id": 49523
+    },
+    {
+     "id": 46746
+    },
+    {
+     "id": 78938
+    },
+    {
+     "id": 70,
+     "kind": "currency"
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Envoy Insignia",
+     "url": "https://wiki.guildwars2.com/wiki/Envoy_Insignia"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Gift of Prowess",
+     "url": "https://wiki.guildwars2.com/wiki/Gift_of_Prowess"
+    },
+    {
+     "site": "Hardstuck",
+     "title": "Envoy Armor guide",
+     "url": "https://hardstuck.gg/gw2/guides/raids/legendary-armor-guide"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Insignia",
+     "sections": [
+      {
+       "title": "Getting it",
+       "text": "You can buy an Envoy Insignia only after you finish Envoy Armor II. It is account-bound, and one Insignia goes into every crafted Refined piece.",
+       "steps": [
+        "Finish Envoy Armor II. Then open the Chest of Refined Envoy Armor to pick your first weight.",
+        "Clear a raid wing that has a Scholar Glenna, or use a portable Magnetite Shard Exchange. Every raid portal is at the Aerodrome Waypoint [&BCAJAAA=].",
+        "Buy one Insignia for every piece you want to craft. Each one costs 25 Legendary Insight and 5 gold."
+       ],
+       "items": [
+        {
+         "id": 80516
+        },
+        {
+         "id": 70,
+         "kind": "currency"
+        }
+       ],
+       "wps": [
+        {
+         "n": 1,
+         "name": "Aerodrome Waypoint",
+         "code": "[&BCAJAAA=]",
+         "note": "Raid portals for every wing."
+        }
+       ]
+      },
+      {
+       "title": "Where Glenna sells it",
+       "text": "Glenna sells the Insignia only in wings 1 to 4: Spirit Vale, Salvation Pass, Stronghold of the Faithful and Bastion of the Penitent. You reach wings 1 to 3 from the Shipwreck Peak Waypoint [&BN4HAAA=] and wing 4 from the Depths of the Maw Waypoint [&BD8JAAA=]. In her Boss Rewards tab, the Insignia is listed under the last boss of each wing: Sabetha, Matthias Gabrel, Xera and Deimos. That tab unlocks only after you clear that encounter. The price is 25 LI and 5 gold. The Magnetite Shard Exchange stands and the Wizard's Gobbler also sell it.",
+       "wps": [
+        {
+         "n": 1,
+         "name": "Shipwreck Peak Waypoint",
+         "code": "[&BN4HAAA=]",
+         "npc": "Scholar Glenna",
+         "note": "Wings 1 to 3, in Verdant Brink.",
+         "map": 1052
+        },
+        {
+         "n": 2,
+         "name": "Depths of the Maw Waypoint",
+         "code": "[&BD8JAAA=]",
+         "npc": "Scholar Glenna",
+         "note": "Wing 4, in Bloodstone Fen.",
+         "map": 1165
+        }
+       ],
+       "image": "guides/envoy/insignia_glenna.jpg",
+       "image_note": "Marker 1 is the Shipwreck Peak Waypoint, for wings 1 to 3. Marker 2 is the Depths of the Maw Waypoint, for wing 4.",
+       "map_image": {
+        "file": "guides/envoy/insignia_glenna.jpg",
+        "map": 1052,
+        "bounds": "map",
+        "overview": [
+         1052,
+         1165
+        ]
+       }
+      },
+      {
+       "title": "What it costs",
+       "text": "One weight needs 6 Insignia, which cost 150 LI and 30 gold. The Gift of Prowess costs another 150 LI per weight. So every extra weight costs 300 LI in total.",
+       "items": [
+        {
+         "id": 78989
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Crafting at 500",
+     "sections": [
+      {
+       "title": "Before you start",
+       "text": "Each weight has its own crafting discipline, and you need it at level 500. Heavy needs an Armorsmith, Medium needs a Leatherworker and Light needs a Tailor. You learn the Refined recipes from items. After you open the chest from Envoy Armor II, you can buy them for 5 gold each from the master crafters at the Trader's Forum Waypoint [&BBAEAAA=] in Lion's Arch. This price is from the wiki.",
+       "image": "guides/envoy/crafting_la.jpg",
+       "image_note": "Marker 1 is the Trader's Forum Waypoint. Marker 2 is the Mystic Forge.",
+       "map_image": {
+        "file": "guides/envoy/crafting_la.jpg",
+        "map": 50,
+        "bounds": "markers"
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Trader's Forum Waypoint",
+         "code": "[&BBAEAAA=]",
+         "npc": "Muireall (armorsmith), Giita (tailor), Hamil (leatherworker)",
+         "coord": [
+          49063.6,
+          30911
+         ]
+        },
+        {
+         "n": 2,
+         "name": "Mystic Forge",
+         "npc": "Mystic Plaza",
+         "note": "Mystic Plaza is the square between the bank and the crafting stations in Trader's Forum, Lion's Arch. The Mystic Forge stands beside the Trader's Forum Waypoint, with Miyani next to it.",
+         "coord": [
+          48987,
+          30985.1
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Components per piece",
+       "text": "Every piece needs 1 Envoy Insignia, 1 Lesser Vision Crystal and 2 parts for its slot. The coat is the one exception: it takes a full Vision Crystal instead of the Lesser one. We have not looked up the part prices yet.",
+       "items": [
+        {
+         "id": 80516
+        },
+        {
+         "id": 49523
+        },
+        {
+         "id": 46746
+        }
+       ]
+      },
+      {
+       "title": "Heavy (Armorsmith)",
+       "text": "Every slot needs two parts. The helm needs Deldrimor Steel Helmet Lining and Deldrimor Steel Helmet Casing. The shoulders need Deldrimor Steel Pauldron Lining and Deldrimor Steel Pauldron Casing. The coat needs Deldrimor Steel Chestplate Padding and Deldrimor Steel Chestplate Panel. The gloves need Deldrimor Steel Gauntlet Lining and Deldrimor Steel Gauntlet Plates. The leggings need Deldrimor Steel Legging Lining and Deldrimor Steel Legging Panel. The boots need Deldrimor Steel Boot Lining and Deldrimor Steel Boot Casing.",
+       "items": [
+        {
+         "id": 45874
+        },
+        {
+         "id": 45880
+        },
+        {
+         "id": 45876
+        },
+        {
+         "id": 45882
+        },
+        {
+         "id": 45872
+        },
+        {
+         "id": 45878
+        },
+        {
+         "id": 45873
+        },
+        {
+         "id": 45879
+        },
+        {
+         "id": 45875
+        },
+        {
+         "id": 45881
+        },
+        {
+         "id": 45871
+        },
+        {
+         "id": 45877
+        }
+       ],
+       "collapsed": true
+      },
+      {
+       "title": "Medium (Leatherworker)",
+       "text": "Every slot needs two parts. The helm needs Elonian Helmet Padding and Elonian Helmet Strap. The shoulders need Elonian Shoulderguard Padding and Elonian Shoulderguard Panel. The coat needs Elonian Longcoat Padding and Elonian Longcoat Panel. The gloves need Elonian Glove Lining and Elonian Glove Panel. The leggings need Elonian Trouser Padding and Elonian Trouser Panel. The boots need Elonian Boot Sole and Elonian Boot Upper.",
+       "items": [
+        {
+         "id": 45860
+        },
+        {
+         "id": 45867
+        },
+        {
+         "id": 45862
+        },
+        {
+         "id": 45869
+        },
+        {
+         "id": 45861
+        },
+        {
+         "id": 45868
+        },
+        {
+         "id": 45859
+        },
+        {
+         "id": 45866
+        },
+        {
+         "id": 45863
+        },
+        {
+         "id": 45870
+        },
+        {
+         "id": 45864
+        },
+        {
+         "id": 45865
+        }
+       ],
+       "collapsed": true
+      },
+      {
+       "title": "Light (Tailor)",
+       "text": "Every slot needs two parts. The helm needs Damask Helm Padding and Damask Helm Strap. The shoulders need Damask Epaulet Padding and Damask Epaulet Panel. The coat needs Damask Coat Lining and Damask Coat Panel. The gloves need Damask Gloves Padding and Damask Gloves Panel. The leggings need Damask Pants Lining and Damask Pants Panel. The boots need Damask Shoe Upper and Damask Shoe Sole.",
+       "items": [
+        {
+         "id": 45896
+        },
+        {
+         "id": 45897
+        },
+        {
+         "id": 45893
+        },
+        {
+         "id": 45901
+        },
+        {
+         "id": 45891
+        },
+        {
+         "id": 45892
+        },
+        {
+         "id": 45894
+        },
+        {
+         "id": 45895
+        },
+        {
+         "id": 45898
+        },
+        {
+         "id": 45899
+        },
+        {
+         "id": 45900
+        },
+        {
+         "id": 45902
+        }
+       ],
+       "collapsed": true
+      },
+      {
+       "title": "Craft them, then forge",
+       "text": "The six Refined pieces of your first weight come from the Chest of Refined Envoy Armor, so you only craft Refined pieces for your extra weights. Do the following for each extra weight.",
+       "steps": [
+        "Buy 6 Envoy Insignia, one for each piece. The Insignia tab explains where.",
+        "Gather the two slot parts for every piece, plus one Lesser Vision Crystal for each piece. The coat takes a Vision Crystal instead. The lists above show the parts for each weight.",
+        "At a crafting station for that weight, with the discipline at 500, craft all 6 Refined pieces. Each Refined recipe uses the 2 slot parts, 1 Envoy Insignia and the Vision Crystal.",
+        "Take the Refined pieces to the Mystic Forge. For each piece, combine the Refined piece with its Gift of Prosperity, Gift of Prowess and Gift of Dedication."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Plan",
+     "sections": [
+      {
+       "title": "How many weeks",
+       "text": "For your first weight, only the Gift of Prowess costs LI: 150 LI, which is about 2 weeks at 78 LI a week. For each extra weight, the Insignia add another 150 LI. That makes 300 LI per extra set, which is about 4 weeks. All three weights cost 750 LI, which is about 10 weeks. The Insignia and the Gift of Prowess use the same LI, and you can keep unspent LI in your wallet. The Weekly raid route for max LI guide shows how to reach the most LI each week."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "raids_weekly",
+   "title": "Weekly raid route for max LI",
+   "menu": "Weekly raid route",
+   "group": "Time-gated",
+   "summary": "You can earn 78 LI a week: 44 from first clears, 28 from daily bounties and 6 from quickplay. This guide shows a route that gets all three.",
+   "guide": {
+    "li": "How the cap of 78 adds up"
+   },
+   "items": [
+    {
+     "id": 70,
+     "kind": "currency"
+    },
+    {
+     "id": 78989
+    },
+    {
+     "id": 80516
+    },
+    {
+     "id": 28,
+     "kind": "currency"
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Legendary Insight",
+     "url": "https://wiki.guildwars2.com/wiki/Legendary_Insight"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Raid",
+     "url": "https://wiki.guildwars2.com/wiki/Raid"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Magnetite Shard",
+     "url": "https://wiki.guildwars2.com/wiki/Magnetite_Shard"
+    },
+    {
+     "site": "Snow Crows",
+     "title": "Raid and strike unification",
+     "author": "Seisan",
+     "updated": "2026-02-20",
+     "url": "https://snowcrows.com/news/game/guild-wars-2-raid-strike-unification"
+    },
+    {
+     "site": "ArenaNet",
+     "title": "Raid system improvements, Feb 3",
+     "url": "https://www.guildwars2.com/news/new-raid-encounter-quickplay-and-raid-system-improvements-coming-february-3/"
+    },
+    {
+     "site": "GuildJen",
+     "title": "Beginner's guide to GW2 raids",
+     "author": "Vallun",
+     "updated": "2026-04-12",
+     "url": "https://guildjen.com/beginners-guide-to-guild-wars-2-raids/"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Overview",
+     "sections": [
+      {
+       "title": "How the cap of 78 adds up",
+       "text": "The weekly cap of 78 LI is made of three parts: 44 from weekly first clears, 28 from daily bounties and 6 from quickplay. Each encounter gives 1 LI per week. Challenge modes give none. Without quickplay the cap is 72. Without the dailies it is 50. With first clears alone it is 44.",
+       "items": [
+        {
+         "id": 70,
+         "kind": "currency"
+        }
+       ],
+       "image": "guides/envoy/diag_li_cap.png",
+       "image_note": "Weekly LI by source: 44, 28 and 6."
+      },
+      {
+       "title": "What the weeks cost",
+       "text": "The first weight needs 150 LI, which is 6 Gifts of Prowess at 25 each. Each extra weight needs 300 LI, because every piece needs 25 LI for the gift and 25 LI for an Envoy Insignia. All three weights need 750 LI. At 78 LI a week, that takes about 2 weeks for the first weight, 6 weeks for two weights and 10 weeks for all three. The first weight takes longer because of the Spirit Thread: you get 1 a week and need 5, so it takes 5 weeks at the least. LI you do not spend stays in your wallet.",
+       "image": "guides/envoy/diag_limits.png",
+       "image_note": "Weekly LI cap, Spirit Thread and the weeks each weight takes.",
+       "items": [
+        {
+         "id": 78989
+        },
+        {
+         "id": 80516
+        }
+       ]
+      },
+      {
+       "title": "Resets",
+       "text": "The weekly reset is on Monday at 07:30 UTC. It resets coffers, weekly achievements and the Spirit Thread drop. The daily reset is at 00:00 UTC, and it resets the bounties. Emboldened changes on Monday at 08:30 UTC, and it does not affect LI."
+      },
+      {
+       "title": "Magnetite is not LI",
+       "text": "Magnetite Shards drop from the same bosses and from the weekly wing achievements. You can get up to 800 a week from encounter rewards; chests, achievements and exchanges do not count toward that limit. Magnetite is a different currency from the 78 LI. Envoy armor does not need it, and Glenna does not ask for it in the Prowess price.",
+       "items": [
+        {
+         "id": 28,
+         "kind": "currency"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Weekly route",
+     "sections": [
+      {
+       "title": "The 44 first clears",
+       "text": "Every encounter gives 1 LI per week, from its coffer. The 44 first clears are:",
+       "steps": [
+        "Wings 1 to 4 (Heart of Thorns) give 15. Wing 1 has Vale Guardian, Spirit Woods, Gorseval and Sabetha. Wing 2 has Slothasor, Bandit Trio and Matthias. Wing 3 has McLeod, Keep Construct, Twisted Castle and Xera. Wing 4 has Cairn, Mursaat Overseer, Samarog and Deimos.",
+        "Wings 5 to 7 (Path of Fire) give 10. Wing 5 has Soulless Horror, River of Souls, Statues of Grenth and Dhuum. Wing 6 has Conjured Amalgamate, Twin Largos and Qadim. Wing 7 has Adina, Sabir and Qadim the Peerless.",
+        "Wing 8 (Mount Balrior) gives 3: Greer, Decima and Ura.",
+        "The core game gives 1: Old Lion's Court.",
+        "The Icebrood Saga gives 7: Shiverpeaks Pass, Fraenir, Voice and Claw, Whisper, Boneskinner, Cold War and Forging Steel.",
+        "End of Dragons gives 4: Aetherblade Hideout, Xunlai Jade Junkyard, Kaineng Overlook and Harvest Temple.",
+        "Secrets of the Obscure gives 2: Cosmic Observatory and Temple of Febe.",
+        "Visions of Eternity gives 2 per week: Guardian's Glade and Nexus of Eternity."
+       ],
+       "items": [
+        {
+         "id": 70,
+         "kind": "currency"
+        }
+       ],
+       "image": "guides/envoy/raids_entrances.jpg",
+       "image_note": "Wing entrances: 1 is Verdant Brink, 2 is Bloodstone Fen, 3 is Lornar's Pass, 4 is Domain of Vabbi and 5 is Janthir Syntri.",
+       "map_image": {
+        "file": "guides/envoy/raids_entrances.jpg",
+        "map": 1052,
+        "bounds": "map",
+        "overview": [
+         1052,
+         1165,
+         27,
+         1248,
+         1554
+        ]
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Shipwreck Peak Waypoint",
+         "code": "[&BN4HAAA=]",
+         "note": "Wings 1 to 3 in Verdant Brink. The Jaka Itzel Waypoint [&BOAHAAA=] is also close."
+        },
+        {
+         "n": 2,
+         "name": "Depths of the Maw Waypoint",
+         "code": "[&BD8JAAA=]",
+         "note": "Wing 4, in Bloodstone Fen."
+        },
+        {
+         "n": 3,
+         "name": "Lamentation Waypoint",
+         "code": "[&BOoAAAA=]",
+         "note": "Wing 5, in Lornar's Pass. The portal is to the south, near Grenth's Door."
+        },
+        {
+         "n": 4,
+         "name": "Market Ruins Waypoint",
+         "code": "[&BHQKAAA=]",
+         "note": "Wing 7, in Domain of Vabbi. The portal is north-west of the Mirror of Lyss ruins.",
+         "map": 1248
+        },
+        {
+         "n": 5,
+         "name": "Stricken Plains Waypoint",
+         "code": "[&BCoPAAA=]",
+         "note": "Wing 8, in Janthir Syntri. The portal is the Path to Balrior landmark [&BCsPAAA=]."
+        }
+       ]
+      },
+      {
+       "title": "Wings 1-8 entrances",
+       "text": "The Aerodrome portal reaches every wing and encounter. Open-world portals are quicker when you are already nearby.",
+       "wps": [
+        {
+         "n": 1,
+         "name": "Shipwreck Peak Waypoint",
+         "code": "[&BN4HAAA=]",
+         "note": "Wings 1 to 3 in Verdant Brink. The Jaka Itzel Waypoint [&BOAHAAA=] is also close."
+        },
+        {
+         "n": 2,
+         "name": "Depths of the Maw Waypoint",
+         "code": "[&BD8JAAA=]",
+         "note": "Wing 4, in Bloodstone Fen."
+        },
+        {
+         "n": 3,
+         "name": "Lamentation Waypoint",
+         "code": "[&BOoAAAA=]",
+         "note": "Wing 5, in Lornar's Pass. The portal is to the south, near Grenth's Door."
+        },
+        {
+         "n": 4,
+         "name": "Market Ruins Waypoint",
+         "code": "[&BHQKAAA=]",
+         "note": "Wing 7, in Domain of Vabbi. The portal is north-west of the Mirror of Lyss ruins.",
+         "map": 1248
+        },
+        {
+         "n": 5,
+         "name": "Stricken Plains Waypoint",
+         "code": "[&BCoPAAA=]",
+         "note": "Wing 8, in Janthir Syntri. The portal is the Path to Balrior landmark [&BCsPAAA=]."
+        },
+        {
+         "n": 6,
+         "name": "Aerodrome Waypoint",
+         "code": "[&BCAJAAA=]",
+         "note": "Raid portals. The combined portal reaches all 8 wings. Wing 6 has no open-world portal."
+        }
+       ],
+       "collapsed": true
+      },
+      {
+       "title": "Single encounters (former strikes)",
+       "text": "Since 3 February 2026, these are raid encounters. They give a weekly coffer with 1 LI each. The Aerodrome also reaches all of them. The map shows Eye of the North only.",
+       "wps": [
+        {
+         "n": 1,
+         "name": "Eye of the North Waypoint",
+         "code": "[&BAkMAAA=]",
+         "note": "Icebrood encounters and Forging Steel. Shiverpeaks Pass can also be reached from here."
+        },
+        {
+         "n": 0,
+         "name": "Arborstone Waypoint",
+         "code": "[&BGMNAAA=]",
+         "note": "Old Lion's Court scrying stone. End of Dragons encounters are reached via a scrying stone or Lyra."
+        },
+        {
+         "n": 0,
+         "name": "Tower Courtyard Waypoint",
+         "code": "[&BB8OAAA=]",
+         "note": "Cosmic Observatory and Temple of Febe, to the south-east in the Hall of Gallantry."
+        },
+        {
+         "n": 0,
+         "name": "Trader's Forum Waypoint",
+         "code": "[&BBAEAAA=]",
+         "note": "Old Lion's Court scrying stone, south of the waypoint."
+        },
+        {
+         "n": 0,
+         "name": "Jora's Keep Waypoint",
+         "code": "[&BCcMAAA=]",
+         "note": "Fraenir, Voice and Claw, and Boneskinner, at Raven Pass west of the keep."
+        },
+        {
+         "n": 0,
+         "name": "Still Waters Speaking Waypoint",
+         "code": "[&BDkMAAA=]",
+         "note": "Whisper of Jormag, in Rime Glen to the south-west."
+        },
+        {
+         "n": 0,
+         "name": "Base Camp Waypoint (Drizzlewood)",
+         "code": "[&BGQMAAA=]",
+         "note": "Cold War, in Drizzlewood Coast to the north-east."
+        },
+        {
+         "n": 0,
+         "name": "Blood Keep Waypoint",
+         "code": "[&BBsMAAA=]",
+         "note": "Shiverpeaks Pass, in Grothmar Valley to the south-west."
+        },
+        {
+         "n": 0,
+         "name": "Ministry Ward Waypoint",
+         "code": "[&BBkNAAA=]",
+         "note": "Close to the Kaineng Overlook scrying stone, which is at the Ministry of Security HQ in New Kaineng City. It is in the neighbouring district. The Promenade Waypoint [&BMYMAAA=] is about as near."
+        }
+       ],
+       "image": "guides/envoy/strike_entrances.jpg",
+       "image_note": "Marker 1 is the Eye of the North Waypoint, for the Icebrood encounters.",
+       "map_image": {
+        "file": "guides/envoy/strike_entrances.jpg",
+        "map": 1370,
+        "bounds": "markers"
+       }
+      },
+      {
+       "title": "Order of a week",
+       "text": "This order is our own inference, because no source ranks the encounters.",
+       "steps": [
+        "Each day, do that day's four bounties on the same day. They are gone at 00:00 UTC.",
+        "Then do the single encounters, which are short.",
+        "Then do wings 1 to 4.",
+        "Then do wings 5 to 8, starting with the Emboldened wing.",
+        "Spread your quickplay clears over the week.",
+        "Kill Gorseval for the Spirit Thread early in the week, while the collection is open."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Daily bounties",
+     "sections": [
+      {
+       "title": "What they are",
+       "text": "There are 4 Daily Raid Bounties a day, from a pool of 36. Each bounty asks for one encounter kill that day, and it gives a coffer with 1 LI. Forging Steel and Nexus of Eternity have no bounty. Quickplay clears do not count. Four bounties on 7 days give 28 LI.",
+       "items": [
+        {
+         "id": 70,
+         "kind": "currency"
+        }
+       ]
+      },
+      {
+       "title": "Today's four",
+       "text": "The four bounties change at 00:00 UTC. The module reads them from the API. In the game, open the achievement list and look for Daily Raid Bounties."
+      },
+      {
+       "title": "12-day rotation",
+       "text": "The four bounties repeat every 12 days. The cycle restarts on 1 January, so it is not one continuous loop across New Year. Day 1 falls on 14 December 2026 (a Monday). The Today tab shows the live four. The wiki table is a formula with no end date. It warns that its new-year logic may be wrong around 1 January (and for 1 to 8 March), so check the Today tab against the game around those dates.",
+       "steps": [
+        "Day 1: Shiverpeaks Pass, Aetherblade Hideout, Slothasor and Qadim.",
+        "Day 2: Voice and Claw of the Fallen, Cardinal Sabir, Matthias and Qadim the Peerless.",
+        "Day 3: Fraenir of Jormag, Whisper of Jormag, Xera and Soulless Horror.",
+        "Day 4: Gorseval, Vale Guardian, Samarog and Harvest Temple.",
+        "Day 5: Cairn, Cosmic Observatory, Conjured Amalgamate and Dhuum.",
+        "Day 6: Mursaat Overseer, Cold War, Twin Largos and Greer.",
+        "Day 7: Shiverpeaks Pass, Boneskinner, Decima and Qadim.",
+        "Day 8: Voice and Claw of the Fallen, Sabetha, Cardinal Adina and Qadim the Peerless.",
+        "Day 9: Fraenir of Jormag, Xunlai Jade Junkyard, Old Lion's Court and Soulless Horror.",
+        "Day 10: Gorseval, Temple of Febe, Ura and Harvest Temple.",
+        "Day 11: Cairn, Keep Construct, Kaineng Overlook and Dhuum.",
+        "Day 12: Mursaat Overseer, Kela, Deimos and Greer."
+       ],
+       "collapsed": true
+      }
+     ]
+    },
+    {
+     "title": "Quickplay",
+     "sections": [
+      {
+       "title": "Quickplay tiers",
+       "text": "The weekly achievement Weekly Quickplay Raid Encounters has 10 tiers, one for each clear. At 5 clears you get 3 LI, and at 10 clears you get another 3 LI. This comes from the wiki. Quickplay gives no encounter coffer, no daily progress and no collection progress. The weekly achievement at 10 clears pays up to 8 Weekly Quickplay Raid Caches. The pool has 8 encounters: Aetherblade Hideout, Whisper of Jormag, Boneskinner, Cosmic Observatory, Temple of Febe, Xunlai Jade Junkyard, Old Lion's Court and Kaineng Overlook.",
+       "items": [
+        {
+         "id": 70,
+         "kind": "currency"
+        }
+       ]
+      },
+      {
+       "title": "Cheapest 6 LI",
+       "text": "Queue ten times, alone or in a party. You get a combat morale buff. This is the lowest-effort way to get 6 of the 78 LI."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "envoy-dedication",
+   "title": "Gift of Dedication",
+   "group": "Time-gated",
+   "summary": "Each piece needs 5 Auric Ingots, 5 Reclaimed Metal Plates, 5 Chak Eggs and 1 Gift of the Pact. A set of 6 needs 30 of each, plus 6 Pacts. The plates and eggs come from daily chests, so a set takes up to about 30 days if you rely on chests alone.",
+   "items": [
+    {
+     "id": 78936
+    },
+    {
+     "id": 78793
+    },
+    {
+     "id": 73537
+    },
+    {
+     "id": 74356
+    },
+    {
+     "id": 72205
+    },
+    {
+     "id": 19,
+     "kind": "currency"
+    },
+    {
+     "id": 20,
+     "kind": "currency"
+    },
+    {
+     "id": 22,
+     "kind": "currency"
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Gift of the Pact",
+     "url": "https://wiki.guildwars2.com/wiki/Gift_of_the_Pact"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Auric Ingot",
+     "url": "https://wiki.guildwars2.com/wiki/Auric_Ingot"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Reclaimed Metal Plate",
+     "url": "https://wiki.guildwars2.com/wiki/Reclaimed_Metal_Plate"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Chak Egg",
+     "url": "https://wiki.guildwars2.com/wiki/Chak_Egg"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Whispers Keeper (Dragon's Stand)",
+     "url": "https://wiki.guildwars2.com/wiki/Whispers_Keeper_(Dragon's_Stand)"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Event timers",
+     "url": "https://wiki.guildwars2.com/wiki/Event_timers"
+    }
+   ],
+   "guide": {
+    "ingot": "Auric Ingots",
+    "plate": "Reclaimed Metal Plates",
+    "egg": "Chak Eggs",
+    "airship": "Gift of the Pact",
+    "ley": "Gift of the Pact",
+    "aurillium": "Gift of the Pact"
+   },
+   "tabs": [
+    {
+     "title": "Overview",
+     "sections": [
+      {
+       "title": "What you need",
+       "text": "You need one Gift of Dedication for every piece. It is forged from the four parts in the diagram. For one piece you need 5 Auric Ingots, 5 Reclaimed Metal Plates, 5 Chak Eggs and 1 Gift of the Pact. For 6 pieces that is 30 of each, plus 6 Pacts. The 6 Pacts cost 1500 each of Airship Part, Ley Line Crystal and Lump of Aurillium.",
+       "image": "guides/envoy/diag_dedication.png",
+       "image_note": "The counts are for one Gift of Dedication.",
+       "items": [
+        {
+         "id": 78936
+        },
+        {
+         "id": 73537
+        },
+        {
+         "id": 74356
+        },
+        {
+         "id": 72205
+        },
+        {
+         "id": 78793
+        }
+       ]
+      },
+      {
+       "title": "Daily plan",
+       "text": "The plates and eggs are the time gate. The Verdant Brink Hero's Choice Chest gives one plate (it only drops from the five night canopy boss events). The Tangled Depths Hero's Choice Chest gives one egg (it comes from completing King of the Jungle). You get each chest once per account per day. At one chest a day, 30 plates and 30 eggs take 30 days. So run both maps every day, and fill the Pact currencies with the other metas in between. You can shorten the wait. Plates also come from salvaging Reclaimed weapons, and eggs come from the caches in the Chak Eggs tab."
+      },
+      {
+       "title": "Meta schedule (UTC)",
+       "text": "These times come from the event timers: the gw2.ninja timer, which is mirrored on the wiki Event timers page. Every event repeats every 2 hours, every day. Even hours are 00, 02, 04 and so on up to 22. Odd hours are 01, 03, 05 and so on up to 23.",
+       "steps": [
+        "Verdant Brink night bosses start at :10 past every even hour at the Pact Encampment Waypoint [&BAgIAAA=] and last 20 minutes. The night itself starts at :45 of the odd hour before.",
+        "Tangled Depths starts with a 5 minute prep at :25 past every even hour. The Chak Gerent follows at :30 and lasts 20 minutes. Go to the Ley-Line Confluence Waypoint [&BPUHAAA=].",
+        "Auric Basin Octovine starts at :00 of every odd hour at the Southwatch Waypoint [&BAIIAAA=]. It lasts 20 minutes, and then there is a 10 minute reset. Its pylon phase starts 1 hour 30 minutes earlier, at :30 of the previous odd hour. For example, the 03:00 Octovine has its pylons at 01:30. The challenges follow at :45, which is 15 minutes before the Octovine. For the 03:00 Octovine, that is 02:45.",
+        "Dragon's Stand starts at :30 past every odd hour at the Pact Base Camp Waypoint [&BBAIAAA=] and runs for up to 2 hours.",
+        "As one 2-hour chain, this is 00:10 Verdant Brink, 00:30 Tangled Depths, 01:00 Auric Basin and 01:30 Dragon's Stand. We have not measured the walking time between maps."
+       ],
+       "wps": [
+        {
+         "n": 1,
+         "name": "Pact Encampment Waypoint",
+         "code": "[&BAgIAAA=]",
+         "coord": [
+          35165.7,
+          31785.4
+         ],
+         "note": "Verdant Brink night bosses."
+        },
+        {
+         "n": 2,
+         "name": "Ley-Line Confluence Waypoint",
+         "code": "[&BPUHAAA=]",
+         "coord": [
+          37246.5,
+          35515.6
+         ],
+         "note": "Tangled Depths, Chak Gerent."
+        },
+        {
+         "n": 3,
+         "name": "Southwatch Waypoint",
+         "code": "[&BAIIAAA=]",
+         "coord": [
+          34227.8,
+          34590.9
+         ],
+         "note": "Auric Basin, Octovine."
+        },
+        {
+         "n": 4,
+         "name": "Pact Base Camp Waypoint",
+         "code": "[&BBAIAAA=]",
+         "coord": [
+          36648.9,
+          36231.5
+         ],
+         "note": "Where Dragon's Stand starts."
+        }
+       ],
+       "image": "guides/envoy/dedi_metas.jpg",
+       "image_note": "Marker 1 is Verdant Brink, 2 is Tangled Depths, 3 is Auric Basin and 4 is Dragon's Stand.",
+       "map_image": {
+        "file": "guides/envoy/dedi_metas.jpg",
+        "map": 1052,
+        "bounds": "rect",
+        "rect": [
+         33000,
+         30700,
+         38900,
+         39100
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "Auric Ingots",
+     "sections": [
+      {
+       "title": "Unlock the recipe",
+       "text": "An Auric Ingot is crafted from 30 Piles of Auric Dust and 30 Auric Slivers, at crafting rating 400. An Artificer, a Weaponsmith or a Huntsman can craft it. You learn the recipe from an item, so first consume any one Exalted weapon core recipe. There are 16 variants, for example Exalted Axe Core. Buy one from the Exalted Mastery Vendor in Tarir, Auric Basin, next to the Forgotten City waypoint. The vendor is not available during Battle in Tarir, and you need the Exalted Acceptance mastery. Axe, Dagger, Mace, Pistol, Scepter and Sword cores cost 300 Lump of Aurillium and 50 silver. Focus, Shield, Torch and Warhorn cores cost 250 Lump of Aurillium and 32 silver. Bow and two-handed cores cost 500 Lump of Aurillium and 76 silver.",
+       "items": [
+        {
+         "id": 73537
+        },
+        {
+         "id": 69432
+        },
+        {
+         "id": 68944
+        }
+       ]
+      },
+      {
+       "title": "Dust and Slivers",
+       "text": "One ingot needs 30 Dust and 30 Slivers. An armor piece takes 5 ingots (150 of each), so a set needs 900 of each. Slivers are on the Trading Post and cost about 0.2 to 0.3 gold per armor piece, or 1.3 to 1.8 gold per set. Dust is not sold. It drops from the Auric Basin Hero's Choice Chest and Commander's Choice Chest (as the chosen reward), from Veteran Saurian and Vinetooth caches (25 each) and from Exalted chests. Ingots also drop from Exalted chests.",
+       "items": [
+        {
+         "id": 69432
+        },
+        {
+         "id": 68944
+        }
+       ]
+      },
+      {
+       "title": "Auric Basin meta",
+       "text": "Battle in Tarir gives the Hero's Choice Chest. Tarir has four gates, each with an Octovine. After the first Octovine dies, the other three must die within 2 minutes. The chest is not one you walk to: it arrives as a pop-up reward when the event ends, once a day per account. Use the Northwatch Waypoint [&BN0HAAA=] for the pylons, the Eastwatch Waypoint [&BGwIAAA=] for the challenges, the Southwatch Waypoint [&BAIIAAA=] for the Octovine, and the Westwatch Waypoint [&BAYIAAA=] for the fourth gate.",
+       "image": "guides/envoy/dedi_ab.jpg",
+       "image_note": "Marker 1 is the pylons, 2 is the challenges, 3 is the Octovine and 4 is Westwatch, the fourth gate.",
+       "map_image": {
+        "file": "guides/envoy/dedi_ab.jpg",
+        "map": 1043,
+        "bounds": "markers",
+        "route": [
+         1,
+         2,
+         3
+        ]
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Northwatch Waypoint",
+         "code": "[&BN0HAAA=]",
+         "coord": [
+          34402.5,
+          33143.6
+         ],
+         "note": "Pylon phase"
+        },
+        {
+         "n": 2,
+         "name": "Eastwatch Waypoint",
+         "code": "[&BGwIAAA=]",
+         "coord": [
+          35047.7,
+          33802.8
+         ],
+         "note": "Challenges"
+        },
+        {
+         "n": 3,
+         "name": "Southwatch Waypoint",
+         "code": "[&BAIIAAA=]",
+         "coord": [
+          34227.8,
+          34590.9
+         ],
+         "note": "Octovine"
+        },
+        {
+         "n": 4,
+         "name": "Westwatch Waypoint",
+         "code": "[&BAYIAAA=]",
+         "coord": [
+          33703.9,
+          33522.1
+         ],
+         "note": "Fourth gate"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Reclaimed Metal Plates",
+     "sections": [
+      {
+       "title": "Verdant Brink Hero's Choice Chest",
+       "text": "Kill any one of the five canopy night bosses and open the chest. The bosses are Gwyllion, Cotoni and Huetzi, Wyvern Patriarch, the Mordrem champion tetrad and Wyvern Matriarch. The chest gives 5 Barbed Thorn plus one pick, and the plate is one of the picks. You get one chest per account per day. The Commander's Choice Chest is the same chest, but it costs 777 Karma at Gharr Leadclaw or the Wizard's Gobbler.",
+       "items": [
+        {
+         "id": 74356
+        },
+        {
+         "id": 78171
+        },
+        {
+         "id": 78743
+        },
+        {
+         "id": 104838
+        }
+       ]
+      },
+      {
+       "title": "Salvage",
+       "text": "Salvaging Reclaimed weapons can give a plate. Rare weapons always give one, masterwork weapons give one about 3 percent of the time, and fine weapons about 1 percent of the time. Reclaimed weapons come from Heart of Thorns chests and drops."
+      },
+      {
+       "title": "Verdant Brink route",
+       "text": "The night bosses start at :10 past every even hour at the Pact Encampment Waypoint [&BAgIAAA=]. You get one chest a day, and every one of the five canopy boss events pays it, so one kill is enough. The closest waypoints for the bosses are Faren's Flyer [&BO8HAAA=] (Axemaster Gwyllion), Jaka Itzel [&BOAHAAA=] (Cotoni and Huetzi), Mellaggan's Valor [&BNUHAAA=] (the four champions), the Pact Encampment [&BAgIAAA=] (Wyvern Matriarch) and Shipwreck Peak [&BN4HAAA=] (Wyvern Patriarch). The markers show three of them. The order of the stops is our suggestion.",
+       "image": "guides/envoy/dedi_vb.jpg",
+       "image_note": "Marker 1 is the Pact Encampment, where you start. Stops 2 to 4 are in our suggested order.",
+       "map_image": {
+        "file": "guides/envoy/dedi_vb.jpg",
+        "map": 1052,
+        "bounds": "markers",
+        "route": true
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Pact Encampment Waypoint",
+         "code": "[&BAgIAAA=]",
+         "coord": [
+          35165.7,
+          31785.4
+         ],
+         "note": "Night bosses start"
+        },
+        {
+         "n": 2,
+         "name": "Mellaggan's Valor Waypoint",
+         "code": "[&BNUHAAA=]",
+         "coord": [
+          34501.6,
+          31503.7
+         ]
+        },
+        {
+         "n": 3,
+         "name": "Jaka Itzel Waypoint",
+         "code": "[&BOAHAAA=]",
+         "coord": [
+          36032.8,
+          31135.7
+         ]
+        },
+        {
+         "n": 4,
+         "name": "Shipwreck Peak Waypoint",
+         "code": "[&BN4HAAA=]",
+         "coord": [
+          36479.7,
+          31660.6
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Chak Eggs",
+     "sections": [
+      {
+       "title": "Chest and caches",
+       "text": "The Tangled Depths Hero's Choice Chest gives 5 Leaf Fossil plus one pick, and the egg is one of the picks. You need to complete the King of the Jungle (Chak Gerent) meta, and you get one chest per account per day. There are more sources of eggs. The Gerent's Chest guarantees 1, 5 or 10 eggs, depending on your tier. The Veteran Chak Cache gives 1 egg. The Crystallized Supply Cache and Zinn's Research Supplies also give eggs. The Commander's Choice Chest costs 777 Karma extra.",
+       "items": [
+        {
+         "id": 72205
+        },
+        {
+         "id": 78332
+        },
+        {
+         "id": 78751
+        },
+        {
+         "id": 105001
+        }
+       ]
+      },
+      {
+       "title": "Tangled Depths route",
+       "text": "The prep starts at :25 and the Chak Gerent at :30 past every even hour, at the Ley-Line Confluence Waypoint [&BPUHAAA=]. The map shows four stops: Ogre Camp [&BMwHAAA=], Ley-Line Confluence, Teku Nuhoch [&BAwIAAA=] and Rata Novus [&BAMIAAA=]. The numbers are only labels, not an order. The Order of Whispers Camp Waypoint [&BA4IAAA=] is a spare.",
+       "image": "guides/envoy/dedi_td.jpg",
+       "image_note": "Markers 1 to 4 are the stops, numbered only as labels. Marker 5 is the spare waypoint.",
+       "map_image": {
+        "file": "guides/envoy/dedi_td.jpg",
+        "map": 1045,
+        "bounds": "markers",
+        "route": false
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Ogre Camp Waypoint",
+         "code": "[&BMwHAAA=]",
+         "coord": [
+          36673.7,
+          35237.7
+         ]
+        },
+        {
+         "n": 2,
+         "name": "Ley-Line Confluence Waypoint",
+         "code": "[&BPUHAAA=]",
+         "coord": [
+          37246.5,
+          35515.6
+         ],
+         "note": "Chak Gerent"
+        },
+        {
+         "n": 3,
+         "name": "Teku Nuhoch Waypoint",
+         "code": "[&BAwIAAA=]",
+         "coord": [
+          37039.4,
+          34324.5
+         ]
+        },
+        {
+         "n": 4,
+         "name": "Rata Novus Waypoint",
+         "code": "[&BAMIAAA=]",
+         "coord": [
+          37716.8,
+          34709.8
+         ]
+        },
+        {
+         "n": 5,
+         "name": "Order of Whispers Camp Waypoint",
+         "code": "[&BA4IAAA=]",
+         "coord": [
+          35826.0,
+          34605.7
+         ],
+         "note": "Spare"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Gift of the Pact",
+     "sections": [
+      {
+       "title": "The vendor",
+       "text": "The vendor is Whispers Keeper in Dragon's Stand, south of the Pact Base Camp Waypoint [&BBAIAAA=]. A Gift of the Pact costs 250 Airship Part, 250 Ley Line Crystal and 250 Lump of Aurillium. The wiki lists no weekly or daily limit on this sale.",
+       "image": "guides/envoy/dedi_ds.jpg",
+       "image_note": "Marker 1 is the Pact Base Camp, with the vendor nearby. Markers 2 to 4 are forward camps.",
+       "map_image": {
+        "file": "guides/envoy/dedi_ds.jpg",
+        "map": 1041,
+        "bounds": "markers"
+       },
+       "items": [
+        {
+         "id": 78793
+        },
+        {
+         "id": 19,
+         "kind": "currency"
+        },
+        {
+         "id": 20,
+         "kind": "currency"
+        },
+        {
+         "id": 22,
+         "kind": "currency"
+        }
+       ],
+       "wps": [
+        {
+         "n": 1,
+         "name": "Pact Base Camp Waypoint",
+         "code": "[&BBAIAAA=]",
+         "coord": [
+          36648.9,
+          36231.5
+         ],
+         "npc": "Whispers Keeper",
+         "cost": "250 Airship Part, 250 Ley Line Crystal, 250 Lump of Aurillium",
+         "note": "Vendor next to the waypoint"
+        },
+        {
+         "n": 2,
+         "name": "Central Forward Camp Waypoint",
+         "code": "[&BC4IAAA=]",
+         "coord": [
+          36204.7,
+          36974.5
+         ]
+        },
+        {
+         "n": 3,
+         "name": "Northern Forward Camp Waypoint",
+         "code": "[&BFIIAAA=]",
+         "coord": [
+          35730.2,
+          36555.7
+         ]
+        },
+        {
+         "n": 4,
+         "name": "Southern Forward Camp Waypoint",
+         "code": "[&BE8IAAA=]",
+         "coord": [
+          36986.7,
+          37143.0
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Currencies",
+       "text": "Airship Part comes from Verdant Brink events. Lump of Aurillium comes from Auric Basin events. Ley Line Crystal comes from Tangled Depths events. Each Pact needs 250 of each, so a set of 6 needs 1500 of each.",
+       "items": [
+        {
+         "id": 19,
+         "kind": "currency"
+        },
+        {
+         "id": 22,
+         "kind": "currency"
+        },
+        {
+         "id": 20,
+         "kind": "currency"
+        }
+       ]
+      },
+      {
+       "title": "Farm order",
+       "text": "No source ranks the farms, so this is a plan and not a measured rate. Chain the metas in the 2-hour schedule: they fill the currencies and also give the daily chests. Do not spend Airship Parts and Aurillium elsewhere before you have your Pacts. The Itzel and Exalted mastery vendors also take them: Obsidian Shards cost 1050 karma each, plus 25 Airship Part at Itzel or 25 Lump of Aurillium at Exalted."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "envoy-prosperity",
+   "title": "Gift of Prosperity",
+   "group": "Time-gated",
+   "summary": "You need 1 per piece, so 6 per set. It is forged from a Gift of Craftsmanship, 15 Mystic Clovers, a Gift of Condensed Might and a Gift of Condensed Magic.",
+   "items": [
+    {
+     "id": 78866
+    },
+    {
+     "id": 77451
+    },
+    {
+     "id": 19675
+    },
+    {
+     "id": 70867
+    },
+    {
+     "id": 76530
+    },
+    {
+     "id": 29,
+     "kind": "currency"
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Gift of Prosperity",
+     "url": "https://wiki.guildwars2.com/wiki/Gift_of_Prosperity"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Gift of Condensed Might",
+     "url": "https://wiki.guildwars2.com/wiki/Gift_of_Condensed_Might"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Gift of Condensed Magic",
+     "url": "https://wiki.guildwars2.com/wiki/Gift_of_Condensed_Magic"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Provisioner Token",
+     "url": "https://wiki.guildwars2.com/wiki/Provisioner_Token"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Overview",
+     "sections": [
+      {
+       "title": "The forge tree",
+       "text": "The forge takes four inputs, one of each gift. Unlike the Gift of Prosperity for Obsidian armor, this one needs both Condensed Might and Condensed Magic.",
+       "image": "guides/envoy/diag_prosperity.png",
+       "image_note": "The counts are for one Gift of Prosperity."
+      },
+      {
+       "title": "Per piece and per set",
+       "text": "For one piece you need 1 Gift of Craftsmanship (50 Provisioner Tokens), 15 Mystic Clovers, 1 Gift of Condensed Might and 1 Gift of Condensed Magic. For 6 pieces you need 6 Gifts of Craftsmanship (300 Provisioner Tokens), 90 Mystic Clovers, 6 Gifts of Condensed Might and 6 Gifts of Condensed Magic. The 12 Condensed gifts hold 48 sub-gifts for each weight."
+      }
+     ]
+    },
+    {
+     "title": "The parts",
+     "sections": [
+      {
+       "title": "Craftsmanship",
+       "text": "A Gift of Craftsmanship costs 50 Provisioner Tokens at a faction Provisioner. The Provisioner Tokens guide lists the vendors and the weekly limits.",
+       "items": [
+        {
+         "id": 77451
+        },
+        {
+         "id": 29,
+         "kind": "currency"
+        }
+       ]
+      },
+      {
+       "title": "Mystic Clovers",
+       "text": "You need 15 per piece, which is 90 per set. The Mystic Clovers guide lists the vendors and explains the Forge gamble.",
+       "items": [
+        {
+         "id": 19675
+        }
+       ]
+      },
+      {
+       "title": "Condensed gifts",
+       "text": "You need one Condensed Might and one Condensed Magic per piece. Each one is made of four sub-gifts. See the Condensed Might and Magic guide.",
+       "items": [
+        {
+         "id": 70867
+        },
+        {
+         "id": 76530
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "envoy-prowess",
+   "title": "Gift of Prowess",
+   "group": "Currencies",
+   "summary": "You need 1 per piece, so 6 per set. You buy it from Scholar Glenna for 25 LI, 50 Obsidian Shards, 1 Eldritch Scroll and 1 Cube of Stabilized Dark Energy.",
+   "items": [
+    {
+     "id": 78989
+    },
+    {
+     "id": 20852
+    },
+    {
+     "id": 73137
+    },
+    {
+     "id": 71994
+    },
+    {
+     "id": 73248
+    },
+    {
+     "id": 19925
+    },
+    {
+     "id": 70,
+     "kind": "currency"
+    },
+    {
+     "id": 23,
+     "kind": "currency"
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Gift of Prowess",
+     "url": "https://wiki.guildwars2.com/wiki/Gift_of_Prowess"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Scholar Glenna",
+     "url": "https://wiki.guildwars2.com/wiki/Scholar_Glenna"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Eldritch Scroll",
+     "url": "https://wiki.guildwars2.com/wiki/Eldritch_Scroll"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Cube of Stabilized Dark Energy",
+     "url": "https://wiki.guildwars2.com/wiki/Cube_of_Stabilized_Dark_Energy"
+    },
+    {
+     "site": "Hardstuck",
+     "title": "Envoy Armor guide",
+     "url": "https://hardstuck.gg/gw2/guides/raids/legendary-armor-guide"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Overview",
+     "sections": [
+      {
+       "title": "The price",
+       "text": "For one piece you need 25 Legendary Insight, 50 Obsidian Shards, 1 Eldritch Scroll and 1 Cube of Stabilized Dark Energy. The Mystic Forge recipe is retired, so Glenna's offer is the only way. Magnetite is not part of the price.",
+       "image": "guides/envoy/diag_prowess.png",
+       "image_note": "The counts are for one Gift of Prowess.",
+       "items": [
+        {
+         "id": 78989
+        }
+       ]
+      },
+      {
+       "title": "Per piece and per set",
+       "text": "For one piece you need 25 Legendary Insight, 50 Obsidian Shards, 1 Eldritch Scroll (50 Spirit Shards) and 1 Cube. A cube is 1 Ball of Dark Energy and 75 Stabilizing Matrices. For 6 pieces you need 150 Legendary Insight, 300 Obsidian Shards, 6 Eldritch Scrolls (300 Spirit Shards) and 6 Cubes. The 6 Cubes need 6 Balls and 450 Matrices.",
+       "items": [
+        {
+         "id": 70,
+         "kind": "currency"
+        },
+        {
+         "id": 19925
+        },
+        {
+         "id": 20852
+        },
+        {
+         "id": 73137
+        }
+       ]
+      },
+      {
+       "title": "Where each part is covered",
+       "text": "For Legendary Insight, see the Weekly raid route for max LI guide. For Obsidian Shards, see the Obsidian Shards guide. For Spirit Shards, see the Spirit Shards guide. For the Ball and the Matrix, see the Dark Energy and Matrix guide."
+      }
+     ]
+    },
+    {
+     "title": "Buy it",
+     "sections": [
+      {
+       "title": "Scholar Glenna",
+       "text": "Glenna stands in the raid wings. She lists the Prowess gift in 7 of them, which are wings 1 to 7. Portable Magnetite Shard Exchanges and the Wizard's Gobbler sell it too. Prowess is sold in Glenna's Exchanges tab (25 LI, an Eldritch Scroll, 50 Obsidian Shards and a Cube). That tab is not boss-gated. Only her Boss Rewards tab needs the encounter cleared.",
+       "items": [
+        {
+         "id": 78989
+        }
+       ]
+      },
+      {
+       "title": "Glenna per wing",
+       "text": "This lists, for each wing, whether Glenna sells Prowess and Insignia, and which waypoint is the entrance. Wing 6 has no open-world portal.",
+       "collapsed": true,
+       "steps": [
+        "Wing 1, Spirit Vale: Glenna sells Prowess and the Insignia. Enter from the Shipwreck Peak Waypoint [&BN4HAAA=].",
+        "Wing 2, Salvation Pass: Glenna sells Prowess and the Insignia. Enter from the Shipwreck Peak Waypoint [&BN4HAAA=].",
+        "Wing 3, Stronghold of the Faithful: Glenna sells Prowess and the Insignia. Enter from the Shipwreck Peak Waypoint [&BN4HAAA=].",
+        "Wing 4, Bastion of the Penitent: Glenna sells Prowess and the Insignia. Enter from the Depths of the Maw Waypoint [&BD8JAAA=].",
+        "Wing 5, Hall of Chains: Glenna sells Prowess but not the Insignia. Enter from the Lamentation Waypoint [&BOoAAAA=].",
+        "Wing 6, Mythwright Gambit: Glenna sells Prowess but not the Insignia. Enter from the Aerodrome Waypoint [&BCAJAAA=], because this wing has no open-world portal.",
+        "Wing 7, The Key of Ahdashim: Glenna sells Prowess but not the Insignia. Enter from the Market Ruins Waypoint [&BHQKAAA=].",
+        "Wing 8, Mount Balrior: Glenna does not list Prowess and does not sell the Insignia. Enter from the Stricken Plains Waypoint [&BCoPAAA=]. She is not listed as a seller there."
+       ]
+      },
+      {
+       "title": "Where",
+       "text": "The raid instances have no waypoints of their own. Use the wing's entrance waypoint, or the Aerodrome portal. Wings 1 to 3 share the Shipwreck Peak Waypoint. The Jaka Itzel Waypoint [&BOAHAAA=] is also close.",
+       "image": "guides/envoy/glenna_wings.jpg",
+       "image_note": "Markers 1 to 8 are wings 1 to 8. Wing 6 has no open-world portal, so use the Aerodrome in Lion's Arch.",
+       "map_image": {
+        "file": "guides/envoy/glenna_wings.jpg",
+        "map": 1052,
+        "bounds": "map",
+        "overview": [
+         1052,
+         1165,
+         27,
+         1248,
+         1554
+        ]
+       },
+       "wps": [
+        {
+         "n": 1,
+         "name": "Shipwreck Peak Waypoint",
+         "code": "[&BN4HAAA=]",
+         "npc": "Scholar Glenna",
+         "note": "Wing 1, Spirit Vale. Glenna sells Prowess and the Insignia."
+        },
+        {
+         "n": 2,
+         "name": "Shipwreck Peak Waypoint",
+         "code": "[&BN4HAAA=]",
+         "npc": "Scholar Glenna",
+         "note": "Wing 2, Salvation Pass. Glenna sells Prowess and the Insignia."
+        },
+        {
+         "n": 3,
+         "name": "Shipwreck Peak Waypoint",
+         "code": "[&BN4HAAA=]",
+         "npc": "Scholar Glenna",
+         "note": "Wing 3, Stronghold of the Faithful. Glenna sells Prowess and the Insignia."
+        },
+        {
+         "n": 4,
+         "name": "Depths of the Maw Waypoint",
+         "code": "[&BD8JAAA=]",
+         "npc": "Scholar Glenna",
+         "note": "Wing 4, Bastion of the Penitent. Glenna sells Prowess and the Insignia."
+        },
+        {
+         "n": 5,
+         "name": "Lamentation Waypoint",
+         "code": "[&BOoAAAA=]",
+         "npc": "Scholar Glenna",
+         "note": "Wing 5, Hall of Chains. Glenna sells Prowess."
+        },
+        {
+         "n": 0,
+         "name": "Aerodrome Waypoint",
+         "code": "[&BCAJAAA=]",
+         "npc": "Scholar Glenna",
+         "note": "Wing 6, Mythwright Gambit. Glenna sells Prowess. There is no open-world portal.",
+         "map": 1155
+        },
+        {
+         "n": 7,
+         "name": "Market Ruins Waypoint",
+         "code": "[&BHQKAAA=]",
+         "npc": "Scholar Glenna",
+         "note": "Wing 7, The Key of Ahdashim. Glenna sells Prowess.",
+         "map": 1248
+        },
+        {
+         "n": 8,
+         "name": "Stricken Plains Waypoint",
+         "code": "[&BCoPAAA=]",
+         "npc": "Scholar Glenna",
+         "note": "Wing 8, Mount Balrior. Scholar Glenna is not listed as a seller of the Prowess items."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Eldritch Scroll",
+     "sections": [
+      {
+       "title": "Miyani, Trader's Forum",
+       "text": "An Eldritch Scroll costs 50 Spirit Shards. Buy it from Miyani or any Mystic Forge Attendant, at the Trader's Forum Waypoint [&BBAEAAA=]. Six pieces need 6 scrolls, which is 300 Spirit Shards. The Spirit Shards guide shows how to earn them.",
+       "items": [
+        {
+         "id": 20852
+        },
+        {
+         "id": 23,
+         "kind": "currency"
+        }
+       ],
+       "image": "guides/shared/clovers_la.jpg",
+       "image_note": "Marker 1 is Miyani in Trader's Forum.",
+       "wps": [
+        {
+         "n": 1,
+         "name": "Trader's Forum Waypoint",
+         "code": "[&BBAEAAA=]",
+         "npc": "Miyani",
+         "cost": "50 Spirit Shards"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Cube",
+     "sections": [
+      {
+       "title": "Cube of Stabilized Dark Energy",
+       "text": "You craft the cube at level 500 in a crafting discipline that can make it. It needs 1 Ball of Dark Energy and 75 Stabilizing Matrices. Six pieces need 6 cubes. The Dark Energy and Matrix guide has the details.",
+       "items": [
+        {
+         "id": 73137
+        },
+        {
+         "id": 71994
+        },
+        {
+         "id": 73248
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "envoy-condensed",
+   "title": "Condensed Might and Magic",
+   "menu": "Condensed gifts",
+   "group": "Materials",
+   "summary": "You need 8 sub-gifts per piece: 4 for Might and 4 for Magic. Each sub-gift takes 100 T6, 250 T5, 50 T4 and 50 T3 materials, so a piece needs 3600 materials.",
+   "items": [
+    {
+     "id": 70867
+    },
+    {
+     "id": 76530
+    }
+   ],
+   "links": [
+    {
+     "site": "GW2 wiki",
+     "title": "Gift of Condensed Might",
+     "url": "https://wiki.guildwars2.com/wiki/Gift_of_Condensed_Might"
+    },
+    {
+     "site": "GW2 wiki",
+     "title": "Gift of Condensed Magic",
+     "url": "https://wiki.guildwars2.com/wiki/Gift_of_Condensed_Magic"
+    },
+    {
+     "site": "gw2efficiency",
+     "title": "Crafting calculator",
+     "url": "https://gw2efficiency.com/crafting/calculator"
+    }
+   ],
+   "tabs": [
+    {
+     "title": "Recipes",
+     "sections": [
+      {
+       "title": "Condensed Might",
+       "text": "The Might forge takes Fangs, Scales, Claws and Bones. Each sub-gift is crafted from 100 T6, 250 T5, 50 T4 and 50 T3 materials. You can craft it as an Artificer, Weaponsmith or Huntsman at rating 400.",
+       "items": [
+        {
+         "id": 75744
+        },
+        {
+         "id": 75299
+        },
+        {
+         "id": 70801
+        },
+        {
+         "id": 71123
+        }
+       ]
+      },
+      {
+       "title": "Might: materials per sub-gift",
+       "collapsed": true,
+       "steps": [
+        "Gift of Fangs uses Vicious Fang (T6), Large Fang (T5), Sharp Fang (T4) and Fang (T3).",
+        "Gift of Scales uses Armored Scale (T6), Large Scale (T5), Smooth Scale (T4) and Scale (T3).",
+        "Gift of Claws uses Vicious Claw (T6), Large Claw (T5), Sharp Claw (T4) and Claw (T3).",
+        "Gift of Bones uses Ancient Bone (T6), Large Bone (T5), Heavy Bone (T4) and Bone (T3)."
+       ]
+      },
+      {
+       "title": "Condensed Magic",
+       "text": "The Magic forge takes Blood, Venom, Totems and Dust. It has the same shape: each sub-gift needs 100 T6, 250 T5, 50 T4 and 50 T3 materials.",
+       "items": [
+        {
+         "id": 71655
+        },
+        {
+         "id": 71787
+        },
+        {
+         "id": 73236
+        },
+        {
+         "id": 73196
+        }
+       ]
+      },
+      {
+       "title": "Magic: materials per sub-gift",
+       "collapsed": true,
+       "steps": [
+        "Gift of Blood uses Vial of Powerful Blood (T6), Vial of Potent Blood (T5), Vial of Thick Blood (T4) and Vial of Blood (T3).",
+        "Gift of Venom uses Powerful Venom Sac (T6), Potent Venom Sac (T5), Full Venom Sac (T4) and Venom Sac (T3).",
+        "Gift of Totems uses Elaborate Totem (T6), Intricate Totem (T5), Engraved Totem (T4) and Totem (T3).",
+        "Gift of Dust uses Pile of Crystalline Dust (T6), Pile of Incandescent Dust (T5), Pile of Luminous Dust (T4) and Pile of Radiant Dust (T3)."
+       ]
+      },
+      {
+       "title": "Totals",
+       "text": "For one piece, 8 sub-gifts need 800 T6, 2000 T5, 400 T4 and 400 T3 materials. For a set of 6, 48 sub-gifts need 4800 T6, 12000 T5, 2400 T4 and 2400 T3 materials."
+      }
+     ]
+    },
+    {
+     "title": "Where to buy",
+     "sections": [
+      {
+       "title": "Materials and recipe sheets",
+       "text": "All the T3 to T6 materials can be traded. The T6 materials guide lists the sources and the Promotion route. T6 is the expensive part. You learn each of the 8 recipes from a recipe sheet, which Miyani or a Mystic Forge Attendant sells once per account. Each sheet costs 10 gold.",
+       "wps": [
+        {
+         "n": 1,
+         "name": "Trader's Forum Waypoint",
+         "code": "[&BBAEAAA=]",
+         "npc": "Miyani",
+         "note": "Miyani sells the recipe sheets."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Overlap",
+     "sections": [
+      {
+       "title": "Shared with Obsidian armor",
+       "text": "Obsidian armor uses one Condensed gift per piece, either Might or Magic depending on the slot. Envoy uses both. The gifts are the same items, so you can swap them between the two armors. The recipe sheets are account-wide."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mentions": [
+  {
+   "id": 19,
+   "forms": [
+    "Airship Part",
+    "Airship Parts"
+   ],
+   "kind": "currency"
+  },
+  {
+   "id": 68063,
+   "forms": [
+    "Amalgamated Gemstone"
+   ]
+  },
+  {
+   "id": 24358,
+   "forms": [
+    "Ancient Bone"
+   ]
+  },
+  {
+   "id": 77433,
+   "forms": [
+    "Arcane Dust"
+   ]
+  },
+  {
+   "id": 24289,
+   "forms": [
+    "Armored Scale"
+   ]
+  },
+  {
+   "id": 77290,
+   "forms": [
+    "Auric Energy Crystal"
+   ]
+  },
+  {
+   "id": 73537,
+   "forms": [
+    "Auric Ingot",
+    "Auric Ingots"
+   ]
+  },
+  {
+   "id": 68944,
+   "forms": [
+    "Auric Sliver",
+    "Auric Slivers"
+   ]
+  },
+  {
+   "id": 71994,
+   "forms": [
+    "Ball of Dark Energy",
+    "Balls of Dark Energy"
+   ]
+  },
+  {
+   "id": 74202,
+   "forms": [
+    "Barbed Thorn"
+   ]
+  },
+  {
+   "id": 77305,
+   "forms": [
+    "Bloodstone Battery (Charged)"
+   ]
+  },
+  {
+   "id": 77445,
+   "forms": [
+    "Bloodstone Fragment"
+   ]
+  },
+  {
+   "id": 77856,
+   "forms": [
+    "Bloodstone Powder"
+   ]
+  },
+  {
+   "id": 77439,
+   "forms": [
+    "Bloodstone-Infused Ectoplasm"
+   ]
+  },
+  {
+   "id": 72244,
+   "forms": [
+    "Chak Cache",
+    "Chak Caches"
+   ]
+  },
+  {
+   "id": 72205,
+   "forms": [
+    "Chak Egg",
+    "Chak Eggs"
+   ]
+  },
+  {
+   "id": 77392,
+   "forms": [
+    "Chest of Experimental Armor"
+   ]
+  },
+  {
+   "id": 78938,
+   "forms": [
+    "Chest of Refined Envoy Armor"
+   ]
+  },
+  {
+   "id": 49960,
+   "forms": [
+    "Chests of the Mists"
+   ]
+  },
+  {
+   "id": 77398,
+   "forms": [
+    "Coagulated Ectoplasm"
+   ]
+  },
+  {
+   "id": 77452,
+   "forms": [
+    "Core of Flame"
+   ]
+  },
+  {
+   "id": 78797,
+   "forms": [
+    "Crystalline Heart"
+   ]
+  },
+  {
+   "id": 46683,
+   "forms": [
+    "Crystalline Ingots"
+   ]
+  },
+  {
+   "id": 46682,
+   "forms": [
+    "Crystalline Ore"
+   ]
+  },
+  {
+   "id": 73137,
+   "forms": [
+    "Cube of Stabilized Dark Energy"
+   ]
+  },
+  {
+   "id": 45891,
+   "forms": [
+    "Damask Coat Lining"
+   ]
+  },
+  {
+   "id": 45892,
+   "forms": [
+    "Damask Coat Panel"
+   ]
+  },
+  {
+   "id": 45893,
+   "forms": [
+    "Damask Epaulet Padding"
+   ]
+  },
+  {
+   "id": 45901,
+   "forms": [
+    "Damask Epaulet Panel"
+   ]
+  },
+  {
+   "id": 45894,
+   "forms": [
+    "Damask Gloves Padding"
+   ]
+  },
+  {
+   "id": 45895,
+   "forms": [
+    "Damask Gloves Panel"
+   ]
+  },
+  {
+   "id": 45896,
+   "forms": [
+    "Damask Helm Padding"
+   ]
+  },
+  {
+   "id": 45897,
+   "forms": [
+    "Damask Helm Strap"
+   ]
+  },
+  {
+   "id": 45898,
+   "forms": [
+    "Damask Pants Lining"
+   ]
+  },
+  {
+   "id": 45899,
+   "forms": [
+    "Damask Pants Panel"
+   ]
+  },
+  {
+   "id": 45902,
+   "forms": [
+    "Damask Shoe Sole"
+   ]
+  },
+  {
+   "id": 45900,
+   "forms": [
+    "Damask Shoe Upper"
+   ]
+  },
+  {
+   "id": 45877,
+   "forms": [
+    "Deldrimor Steel Boot Casing"
+   ]
+  },
+  {
+   "id": 45871,
+   "forms": [
+    "Deldrimor Steel Boot Lining"
+   ]
+  },
+  {
+   "id": 45872,
+   "forms": [
+    "Deldrimor Steel Chestplate Padding"
+   ]
+  },
+  {
+   "id": 45878,
+   "forms": [
+    "Deldrimor Steel Chestplate Panel"
+   ]
+  },
+  {
+   "id": 45873,
+   "forms": [
+    "Deldrimor Steel Gauntlet Lining"
+   ]
+  },
+  {
+   "id": 45879,
+   "forms": [
+    "Deldrimor Steel Gauntlet Plates"
+   ]
+  },
+  {
+   "id": 45880,
+   "forms": [
+    "Deldrimor Steel Helmet Casing"
+   ]
+  },
+  {
+   "id": 45874,
+   "forms": [
+    "Deldrimor Steel Helmet Lining"
+   ]
+  },
+  {
+   "id": 45875,
+   "forms": [
+    "Deldrimor Steel Legging Lining"
+   ]
+  },
+  {
+   "id": 45881,
+   "forms": [
+    "Deldrimor Steel Legging Panel"
+   ]
+  },
+  {
+   "id": 45882,
+   "forms": [
+    "Deldrimor Steel Pauldron Casing"
+   ]
+  },
+  {
+   "id": 45876,
+   "forms": [
+    "Deldrimor Steel Pauldron Lining"
+   ]
+  },
+  {
+   "id": 78898,
+   "forms": [
+    "Demonic Heart"
+   ]
+  },
+  {
+   "id": 77277,
+   "forms": [
+    "Ectoplasmic Residues"
+   ]
+  },
+  {
+   "id": 24300,
+   "forms": [
+    "Elaborate Totem"
+   ]
+  },
+  {
+   "id": 20852,
+   "forms": [
+    "Eldritch Scroll",
+    "Eldritch Scrolls"
+   ]
+  },
+  {
+   "id": 45864,
+   "forms": [
+    "Elonian Boot Sole"
+   ]
+  },
+  {
+   "id": 45865,
+   "forms": [
+    "Elonian Boot Upper"
+   ]
+  },
+  {
+   "id": 45859,
+   "forms": [
+    "Elonian Glove Lining"
+   ]
+  },
+  {
+   "id": 45866,
+   "forms": [
+    "Elonian Glove Panel"
+   ]
+  },
+  {
+   "id": 84938,
+   "forms": [
+    "Elonian Helmet"
+   ]
+  },
+  {
+   "id": 45860,
+   "forms": [
+    "Elonian Helmet Padding"
+   ]
+  },
+  {
+   "id": 45867,
+   "forms": [
+    "Elonian Helmet Strap"
+   ]
+  },
+  {
+   "id": 45861,
+   "forms": [
+    "Elonian Longcoat Padding"
+   ]
+  },
+  {
+   "id": 45868,
+   "forms": [
+    "Elonian Longcoat Panel"
+   ]
+  },
+  {
+   "id": 45862,
+   "forms": [
+    "Elonian Shoulderguard Padding"
+   ]
+  },
+  {
+   "id": 45869,
+   "forms": [
+    "Elonian Shoulderguard Panel"
+   ]
+  },
+  {
+   "id": 45863,
+   "forms": [
+    "Elonian Trouser Padding"
+   ]
+  },
+  {
+   "id": 45870,
+   "forms": [
+    "Elonian Trouser Panel"
+   ]
+  },
+  {
+   "id": 77419,
+   "forms": [
+    "Energized Spirit Threads"
+   ]
+  },
+  {
+   "id": 19173,
+   "forms": [
+    "Energy Crystal"
+   ]
+  },
+  {
+   "id": 24363,
+   "forms": [
+    "Engraved Totem"
+   ]
+  },
+  {
+   "id": 80516,
+   "forms": [
+    "Envoy Insignia"
+   ]
+  },
+  {
+   "id": 76313,
+   "forms": [
+    "Exalted Axe Core"
+   ]
+  },
+  {
+   "id": 94990,
+   "forms": [
+    "Forging Steel"
+   ]
+  },
+  {
+   "id": 72606,
+   "forms": [
+    "Fractal Reliquary"
+   ]
+  },
+  {
+   "id": 24281,
+   "forms": [
+    "Full Venom Sac"
+   ]
+  },
+  {
+   "id": 77460,
+   "forms": [
+    "Giant Beehive"
+   ]
+  },
+  {
+   "id": 71655,
+   "forms": [
+    "Gift of Blood"
+   ]
+  },
+  {
+   "id": 71123,
+   "forms": [
+    "Gift of Bones"
+   ]
+  },
+  {
+   "id": 70801,
+   "forms": [
+    "Gift of Claws"
+   ]
+  },
+  {
+   "id": 76530,
+   "forms": [
+    "Gift of Condensed Magic",
+    "Gifts of Condensed Magic"
+   ]
+  },
+  {
+   "id": 70867,
+   "forms": [
+    "Gift of Condensed Might",
+    "Gifts of Condensed Might"
+   ]
+  },
+  {
+   "id": 77451,
+   "forms": [
+    "Gift of Craftsmanship",
+    "Gifts of Craftsmanship"
+   ]
+  },
+  {
+   "id": 78936,
+   "forms": [
+    "Gift of Dedication",
+    "Gifts of Dedication"
+   ]
+  },
+  {
+   "id": 73196,
+   "forms": [
+    "Gift of Dust"
+   ]
+  },
+  {
+   "id": 75744,
+   "forms": [
+    "Gift of Fangs"
+   ]
+  },
+  {
+   "id": 78866,
+   "forms": [
+    "Gift of Prosperity",
+    "Gifts of Prosperity"
+   ]
+  },
+  {
+   "id": 78989,
+   "forms": [
+    "Gift of Prowess",
+    "Gifts of Prowess"
+   ]
+  },
+  {
+   "id": 75299,
+   "forms": [
+    "Gift of Scales"
+   ]
+  },
+  {
+   "id": 73236,
+   "forms": [
+    "Gift of Totems"
+   ]
+  },
+  {
+   "id": 71787,
+   "forms": [
+    "Gift of Venom"
+   ]
+  },
+  {
+   "id": 78793,
+   "forms": [
+    "Gift of the Pact",
+    "Gifts of the Pact"
+   ]
+  },
+  {
+   "id": 19721,
+   "forms": [
+    "Glob of Ectoplasm",
+    "Globs of Ectoplasm",
+    "ectoplasm"
+   ]
+  },
+  {
+   "id": 24345,
+   "forms": [
+    "Heavy Bone"
+   ]
+  },
+  {
+   "id": 77467,
+   "forms": [
+    "Infused Living Crystal"
+   ]
+  },
+  {
+   "id": 77348,
+   "forms": [
+    "Infused Soul Mirror"
+   ]
+  },
+  {
+   "id": 24299,
+   "forms": [
+    "Intricate Totem"
+   ]
+  },
+  {
+   "id": 78920,
+   "forms": [
+    "Itzel Spirit Poison"
+   ]
+  },
+  {
+   "id": 91187,
+   "forms": [
+    "Keep Construct's Coffer"
+   ]
+  },
+  {
+   "id": 24341,
+   "forms": [
+    "Large Bone"
+   ]
+  },
+  {
+   "id": 24350,
+   "forms": [
+    "Large Claw"
+   ]
+  },
+  {
+   "id": 24356,
+   "forms": [
+    "Large Fang"
+   ]
+  },
+  {
+   "id": 24288,
+   "forms": [
+    "Large Scale"
+   ]
+  },
+  {
+   "id": 24366,
+   "forms": [
+    "Large Skulls"
+   ]
+  },
+  {
+   "id": 74328,
+   "forms": [
+    "Leaf Fossil"
+   ]
+  },
+  {
+   "id": 70,
+   "forms": [
+    "Legendary Insight"
+   ],
+   "kind": "currency"
+  },
+  {
+   "id": 49523,
+   "forms": [
+    "Lesser Vision Crystal"
+   ]
+  },
+  {
+   "id": 20,
+   "forms": [
+    "Ley Line Crystal",
+    "Ley Line Crystals"
+   ],
+   "kind": "currency"
+  },
+  {
+   "id": 77447,
+   "forms": [
+    "Living Crystal"
+   ]
+  },
+  {
+   "id": 22,
+   "forms": [
+    "Lump of Aurillium",
+    "Lumps of Aurillium"
+   ],
+   "kind": "currency"
+  },
+  {
+   "id": 28,
+   "forms": [
+    "Magnetite Shard",
+    "Magnetite Shards"
+   ],
+   "kind": "currency"
+  },
+  {
+   "id": 91252,
+   "forms": [
+    "Matthias's Coffer"
+   ]
+  },
+  {
+   "id": 71697,
+   "forms": [
+    "Mushroom Cap"
+   ]
+  },
+  {
+   "id": 77971,
+   "forms": [
+    "Mushroom Emperor Gills"
+   ]
+  },
+  {
+   "id": 77431,
+   "forms": [
+    "Mushroom Medley"
+   ]
+  },
+  {
+   "id": 19675,
+   "forms": [
+    "Mystic Clover",
+    "Mystic Clovers"
+   ]
+  },
+  {
+   "id": 77818,
+   "forms": [
+    "Noxious Mushroom Cap"
+   ]
+  },
+  {
+   "id": 19925,
+   "forms": [
+    "Obsidian Shard",
+    "Obsidian Shards"
+   ]
+  },
+  {
+   "id": 12545,
+   "forms": [
+    "Orrian Truffle"
+   ]
+  },
+  {
+   "id": 69432,
+   "forms": [
+    "Pile of Auric Dust",
+    "Piles of Auric Dust"
+   ]
+  },
+  {
+   "id": 24277,
+   "forms": [
+    "Pile of Crystalline Dust",
+    "Crystalline Dust"
+   ]
+  },
+  {
+   "id": 24276,
+   "forms": [
+    "Pile of Incandescent Dust"
+   ]
+  },
+  {
+   "id": 24275,
+   "forms": [
+    "Pile of Luminous Dust"
+   ]
+  },
+  {
+   "id": 24274,
+   "forms": [
+    "Pile of Radiant Dust"
+   ]
+  },
+  {
+   "id": 78846,
+   "forms": [
+    "Polished Aurillium"
+   ]
+  },
+  {
+   "id": 80672,
+   "forms": [
+    "Portable Magnetite Shard Exchange",
+    "Portable Magnetite Shard Exchanges"
+   ]
+  },
+  {
+   "id": 24282,
+   "forms": [
+    "Potent Venom Sac"
+   ]
+  },
+  {
+   "id": 77968,
+   "forms": [
+    "Powdered Aurillium"
+   ]
+  },
+  {
+   "id": 24283,
+   "forms": [
+    "Powerful Venom Sac"
+   ]
+  },
+  {
+   "id": 29,
+   "forms": [
+    "Provisioner Token",
+    "Provisioner Tokens"
+   ],
+   "kind": "currency"
+  },
+  {
+   "id": 74356,
+   "forms": [
+    "Reclaimed Metal Plate",
+    "Reclaimed Metal Plates"
+   ]
+  },
+  {
+   "id": 80177,
+   "forms": [
+    "Refined Envoy Boots"
+   ]
+  },
+  {
+   "id": 80648,
+   "forms": [
+    "Refined Envoy Breastplate"
+   ]
+  },
+  {
+   "id": 80441,
+   "forms": [
+    "Refined Envoy Cowl"
+   ]
+  },
+  {
+   "id": 80673,
+   "forms": [
+    "Refined Envoy Gauntlets"
+   ]
+  },
+  {
+   "id": 80460,
+   "forms": [
+    "Refined Envoy Gloves"
+   ]
+  },
+  {
+   "id": 80127,
+   "forms": [
+    "Refined Envoy Greaves"
+   ]
+  },
+  {
+   "id": 80387,
+   "forms": [
+    "Refined Envoy Helmet"
+   ]
+  },
+  {
+   "id": 80607,
+   "forms": [
+    "Refined Envoy Jerkin"
+   ]
+  },
+  {
+   "id": 80675,
+   "forms": [
+    "Refined Envoy Leggings"
+   ]
+  },
+  {
+   "id": 80264,
+   "forms": [
+    "Refined Envoy Mantle"
+   ]
+  },
+  {
+   "id": 80634,
+   "forms": [
+    "Refined Envoy Mask"
+   ]
+  },
+  {
+   "id": 80275,
+   "forms": [
+    "Refined Envoy Pants"
+   ]
+  },
+  {
+   "id": 80236,
+   "forms": [
+    "Refined Envoy Pauldrons"
+   ]
+  },
+  {
+   "id": 80583,
+   "forms": [
+    "Refined Envoy Shoes"
+   ]
+  },
+  {
+   "id": 80366,
+   "forms": [
+    "Refined Envoy Shoulderpads"
+   ]
+  },
+  {
+   "id": 80427,
+   "forms": [
+    "Refined Envoy Tassets"
+   ]
+  },
+  {
+   "id": 80658,
+   "forms": [
+    "Refined Envoy Vambraces"
+   ]
+  },
+  {
+   "id": 80120,
+   "forms": [
+    "Refined Envoy Vestments"
+   ]
+  },
+  {
+   "id": 96052,
+   "forms": [
+    "Research Notes"
+   ]
+  },
+  {
+   "id": 73504,
+   "forms": [
+    "Sawgill Mushroom"
+   ]
+  },
+  {
+   "id": 24349,
+   "forms": [
+    "Sharp Claw"
+   ]
+  },
+  {
+   "id": 24355,
+   "forms": [
+    "Sharp Fang"
+   ]
+  },
+  {
+   "id": 24287,
+   "forms": [
+    "Smooth Scale"
+   ]
+  },
+  {
+   "id": 77379,
+   "forms": [
+    "Soul Mirror"
+   ]
+  },
+  {
+   "id": 77421,
+   "forms": [
+    "Soul of the Keep"
+   ]
+  },
+  {
+   "id": 77402,
+   "forms": [
+    "Spirit Quest Tonic"
+   ]
+  },
+  {
+   "id": 23,
+   "forms": [
+    "Spirit Shard",
+    "Spirit Shards"
+   ],
+   "kind": "currency"
+  },
+  {
+   "id": 77384,
+   "forms": [
+    "Spirit Strings"
+   ]
+  },
+  {
+   "id": 77372,
+   "forms": [
+    "Spirit Thread",
+    "Spirit Threads"
+   ]
+  },
+  {
+   "id": 77343,
+   "forms": [
+    "Spirit Weave"
+   ]
+  },
+  {
+   "id": 73248,
+   "forms": [
+    "Stabilizing Matrix"
+   ]
+  },
+  {
+   "id": 78999,
+   "forms": [
+    "Stone Soul"
+   ]
+  },
+  {
+   "id": 87889,
+   "forms": [
+    "Supply Cache"
+   ]
+  },
+  {
+   "id": 78332,
+   "forms": [
+    "Tangled Depths Hero's Choice Chest"
+   ]
+  },
+  {
+   "id": 94998,
+   "forms": [
+    "The Icebrood Saga"
+   ]
+  },
+  {
+   "id": 77349,
+   "forms": [
+    "The Lost Art of Armor Crafting"
+   ]
+  },
+  {
+   "id": 77336,
+   "forms": [
+    "Tormented Aurillium"
+   ]
+  },
+  {
+   "id": 78171,
+   "forms": [
+    "Verdant Brink Hero's Choice Chest"
+   ]
+  },
+  {
+   "id": 76610,
+   "forms": [
+    "Veteran Chak Cache",
+    "Veteran Chak Caches"
+   ]
+  },
+  {
+   "id": 24292,
+   "forms": [
+    "Vial of Blood"
+   ]
+  },
+  {
+   "id": 77416,
+   "forms": [
+    "Vial of Forsaken Thicket Waters"
+   ]
+  },
+  {
+   "id": 24294,
+   "forms": [
+    "Vial of Potent Blood"
+   ]
+  },
+  {
+   "id": 24295,
+   "forms": [
+    "Vial of Powerful Blood"
+   ]
+  },
+  {
+   "id": 24293,
+   "forms": [
+    "Vial of Thick Blood"
+   ]
+  },
+  {
+   "id": 24351,
+   "forms": [
+    "Vicious Claw"
+   ]
+  },
+  {
+   "id": 24357,
+   "forms": [
+    "Vicious Fang"
+   ]
+  },
+  {
+   "id": 46746,
+   "forms": [
+    "Vision Crystal"
+   ]
+  },
+  {
+   "id": 107019,
+   "forms": [
+    "Weekly Quickplay Raid Caches"
+   ]
+  },
+  {
+   "id": 77369,
+   "forms": [
+    "White Mantle Ritual Goblet"
+   ]
+  },
+  {
+   "id": 104963,
+   "forms": [
+    "Wizard's Gobbler"
+   ]
+  }
+ ]
+}

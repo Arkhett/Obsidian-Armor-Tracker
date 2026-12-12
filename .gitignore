@@ -1,0 +1,12 @@
+﻿bin/
+obj/
+.vs/
+*.user
+*.bhm
+*.log
+
+# Runtime files the module writes next to itself
+state.json
+state.json.bad
+cache.json
+*.tmp
